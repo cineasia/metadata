@@ -1,0 +1,239 @@
+{
+  "id": "tmdb-movie-1368337",
+  "tmdbId": 1368337,
+  "mediaType": "movie",
+  "type": "movie",
+  "title": "The Odyssey",
+  "year": 2026,
+  "releaseDate": "2026-07-15",
+  "rating": "PG-13",
+  "imdbRating": 8,
+  "duration": "2h 53m",
+  "genres": [
+    "Adventure",
+    "Action",
+    "Fantasy"
+  ],
+  "director": "Christopher Nolan",
+  "directorProfileUrl": "https://image.tmdb.org/t/p/w185/xuAIuYSmsUzKlUMBFGVZaWsY3DZ.jpg",
+  "cast": [
+    "Matt Damon",
+    "Tom Holland",
+    "Anne Hathaway",
+    "Robert Pattinson",
+    "Himesh Patel",
+    "Charlize Theron",
+    "John Leguizamo",
+    "Travis Scott"
+  ],
+  "castMembers": [
+    {
+      "id": 1892,
+      "name": "Matt Damon",
+      "character": "Odysseus",
+      "profileUrl": "https://image.tmdb.org/t/p/w185/aCvBXTAR9B1qRjIRzMBYhhbm1fR.jpg"
+    },
+    {
+      "id": 1136406,
+      "name": "Tom Holland",
+      "character": "Telemachus",
+      "profileUrl": "https://image.tmdb.org/t/p/w185/xKBAaPIa1c7tzZD3Y0MhBLv4hPE.jpg"
+    },
+    {
+      "id": 1813,
+      "name": "Anne Hathaway",
+      "character": "Penelope",
+      "profileUrl": "https://image.tmdb.org/t/p/w185/s6tflSD20MGz04ZR2R1lZvhmC4Y.jpg"
+    },
+    {
+      "id": 11288,
+      "name": "Robert Pattinson",
+      "character": "Antinous",
+      "profileUrl": "https://image.tmdb.org/t/p/w185/3qZ09UE7lN6AtorfXFRYpEtSY93.jpg"
+    },
+    {
+      "id": 1227717,
+      "name": "Himesh Patel",
+      "character": "Eurylochus",
+      "profileUrl": "https://image.tmdb.org/t/p/w185/icqsXLmU0FxBGTv63kkA0GcrecO.jpg"
+    },
+    {
+      "id": 6885,
+      "name": "Charlize Theron",
+      "character": "Calypso",
+      "profileUrl": "https://image.tmdb.org/t/p/w185/gd7ShD0yt4bsR2STeQ19KQ6hvXL.jpg"
+    },
+    {
+      "id": 5723,
+      "name": "John Leguizamo",
+      "character": "Eumaeus",
+      "profileUrl": "https://image.tmdb.org/t/p/w185/kwYCdxTlDh9zauUCg4mp2XTCQTw.jpg"
+    },
+    {
+      "id": 1978406,
+      "name": "Travis Scott",
+      "character": "Bard",
+      "profileUrl": "https://image.tmdb.org/t/p/w185/eBdm7HQS6lLGg4BocgfoJ5qB9yp.jpg"
+    },
+    {
+      "id": 1154054,
+      "name": "Corey Hawkins",
+      "character": "Polybus",
+      "profileUrl": "https://image.tmdb.org/t/p/w185/habqxQgt2ouTrrrjpbTfL6YVH7C.jpg"
+    },
+    {
+      "id": 84706,
+      "name": "Jarreth J. Merz",
+      "character": "Leodes",
+      "profileUrl": "https://image.tmdb.org/t/p/w185/ze8WDEujZmTXdCLcUy0IaymwlcS.jpg"
+    },
+    {
+      "id": 1008750,
+      "name": "Niko Nicotera",
+      "character": "Peisander",
+      "profileUrl": "https://image.tmdb.org/t/p/w185/ffSAiwXMmvQP1vJuPguLznNpPOI.jpg"
+    },
+    {
+      "id": 27578,
+      "name": "Elliot Page",
+      "character": "Sinon",
+      "profileUrl": "https://image.tmdb.org/t/p/w185/nXO8DE4biVXY4UDYP0NdIY1zvXS.jpg"
+    },
+    {
+      "id": 79795,
+      "name": "Shiloh Fernandez",
+      "character": "First Trojan",
+      "profileUrl": "https://image.tmdb.org/t/p/w185/ug0p4QtE1Am7JySNClm7u8iISOB.jpg"
+    },
+    {
+      "id": 21660,
+      "name": "Rafi Gavron",
+      "character": "Second Trojan",
+      "profileUrl": "https://image.tmdb.org/t/p/w185/avCWoO9fLwEhbT6cvu0TJcSj49g.jpg"
+    },
+    {
+      "id": 78050,
+      "name": "Elyes Gabel",
+      "character": "Elatus",
+      "profileUrl": "https://image.tmdb.org/t/p/w185/z9IqYTYxhVR9ADxaksbPQwiYQns.jpg"
+    },
+    {
+      "id": 94958,
+      "name": "Iddo Goldberg",
+      "character": "Amphimedon",
+      "profileUrl": "https://image.tmdb.org/t/p/w185/dJGHbLmYKxLy87jduKGm5jDtBnR.jpg"
+    }
+  ],
+  "staffMembers": [
+    {
+      "id": 525,
+      "name": "Christopher Nolan",
+      "role": "Director",
+      "profileUrl": "https://image.tmdb.org/t/p/w185/xuAIuYSmsUzKlUMBFGVZaWsY3DZ.jpg"
+    },
+    {
+      "id": 525,
+      "name": "Christopher Nolan",
+      "role": "Writer",
+      "profileUrl": "https://image.tmdb.org/t/p/w185/xuAIuYSmsUzKlUMBFGVZaWsY3DZ.jpg"
+    },
+    {
+      "id": 9812,
+      "name": "Homer",
+      "role": "Original Story",
+      "profileUrl": "https://image.tmdb.org/t/p/w185/pdAWCPPQ4Yiv7ajt6AsT8KAnUCh.jpg"
+    },
+    {
+      "id": 928158,
+      "name": "Ludwig Göransson",
+      "role": "Original Music Composer",
+      "profileUrl": "https://image.tmdb.org/t/p/w185/3phYwmonUBcDXZ1DY5kHYjYYoor.jpg"
+    },
+    {
+      "id": 3516884,
+      "name": "Callum Armstrong",
+      "role": "Music"
+    },
+    {
+      "id": 6348256,
+      "name": "Rosa Fragorapti",
+      "role": "Music"
+    },
+    {
+      "id": 74401,
+      "name": "Hoyte van Hoytema",
+      "role": "Director of Photography",
+      "profileUrl": "https://image.tmdb.org/t/p/w185/y2HXvac1oPzciwxfdyWc5syThRk.jpg"
+    },
+    {
+      "id": 1417407,
+      "name": "Thomas Hayslip",
+      "role": "Executive Producer",
+      "profileUrl": "https://image.tmdb.org/t/p/w185/j0GdUhLhCwu0i8g5uPHArMurQtk.jpg"
+    },
+    {
+      "id": 525,
+      "name": "Christopher Nolan",
+      "role": "Producer",
+      "profileUrl": "https://image.tmdb.org/t/p/w185/xuAIuYSmsUzKlUMBFGVZaWsY3DZ.jpg"
+    },
+    {
+      "id": 556,
+      "name": "Emma Thomas",
+      "role": "Producer",
+      "profileUrl": "https://image.tmdb.org/t/p/w185/utc1PS6WVWR5tknzTJqXtnD0kBp.jpg"
+    }
+  ],
+  "posterUrl": "https://image.tmdb.org/t/p/w500/5rhTDKUhPYvpdQIijFIs5VoWsON.jpg",
+  "backdropUrl": "https://image.tmdb.org/t/p/original/c7btGYblBnfAaw713WvFM0Kimc7.jpg",
+  "logoUrl": "https://image.tmdb.org/t/p/w500/kX6ZX4GL7km04332caiOVapR2lb.png",
+  "invertLogo": false,
+  "trailerId": "AyIZ9tiiN8I",
+  "sinhalaSubtitleStatus": "Available",
+  "subtitleTranslator": "Team CineAsia",
+  "synopsis": "",
+  "highlights": [
+    {
+      "label": "Official Tagline",
+      "value": "\"Defy the gods.\""
+    },
+    {
+      "label": "Production Scope",
+      "value": "2h 53m runtime • Released (EN)."
+    },
+    {
+      "label": "Audience Reception",
+      "value": "Rated 8.0/10 across 5,725 verified TMDB community votes."
+    }
+  ],
+  "gallery": [
+    {
+      "url": "https://image.tmdb.org/t/p/original/c7btGYblBnfAaw713WvFM0Kimc7.jpg",
+      "caption": "The Odyssey — Scene Still 1"
+    },
+    {
+      "url": "https://image.tmdb.org/t/p/original/dZI4Ek4qc2Fib2G1zFkGhKKuc6j.jpg",
+      "caption": "The Odyssey — Scene Still 2"
+    },
+    {
+      "url": "https://image.tmdb.org/t/p/original/wkEZ7YmWdn7GeFBoNz2RAiLlwDB.jpg",
+      "caption": "The Odyssey — Scene Still 3"
+    },
+    {
+      "url": "https://image.tmdb.org/t/p/original/y2ZTaASXaHwqmq7hKQWyFfsufC5.jpg",
+      "caption": "The Odyssey — Scene Still 4"
+    },
+    {
+      "url": "https://image.tmdb.org/t/p/w500/5rhTDKUhPYvpdQIijFIs5VoWsON.jpg",
+      "caption": "The Odyssey — Official Theatrical Poster"
+    },
+    {
+      "url": "https://image.tmdb.org/t/p/w780/5rhTDKUhPYvpdQIijFIs5VoWsON.jpg",
+      "caption": "The Odyssey — Alternate Poster 1"
+    }
+  ],
+  "featured": false,
+  "trending": false,
+  "views": 25432,
+  "updatedAt": "2026-12-02T13:09:13.907Z"
+}
