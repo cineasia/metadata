@@ -1,0 +1,234 @@
+{
+  "id": "tmdb-movie-1339713",
+  "tmdbId": 1339713,
+  "mediaType": "movie",
+  "type": "movie",
+  "title": "Obsession",
+  "year": 2026,
+  "releaseDate": "2026-05-13",
+  "rating": "PG-13",
+  "imdbId": "tt37287335",
+  "imdbRating": 7.8,
+  "imdbVotes": 445502,
+  "duration": "1h 49m",
+  "genres": [
+    "Horror",
+    "Thriller"
+  ],
+  "director": "Curry Barker",
+  "directorProfileUrl": "https://image.tmdb.org/t/p/w185/A16CxGKlkQYryoxGpxzKj4Wxk83.jpg",
+  "cast": [
+    "Michael Johnston",
+    "Inde Navarrette",
+    "Cooper Tomlinson",
+    "Megan Lawless",
+    "Andy Richter",
+    "Haley Fitzgerald",
+    "Darin Toonder",
+    "Anthony Pavone"
+  ],
+  "castMembers": [
+    {
+      "id": 1561370,
+      "name": "Michael Johnston",
+      "character": "Bear",
+      "profileUrl": "https://image.tmdb.org/t/p/w185/fbpcCkBzu43kMdlXxEAMuLhseL8.jpg"
+    },
+    {
+      "id": 2638587,
+      "name": "Inde Navarrette",
+      "character": "Nikki",
+      "profileUrl": "https://image.tmdb.org/t/p/w185/qlNBUGON8FebgzcqVhhRSVFYSa5.jpg"
+    },
+    {
+      "id": 2823609,
+      "name": "Cooper Tomlinson",
+      "character": "Ian",
+      "profileUrl": "https://image.tmdb.org/t/p/w185/vBMQbYT1DyWPCUp11dIiqZR9zhd.jpg"
+    },
+    {
+      "id": 1519711,
+      "name": "Megan Lawless",
+      "character": "Sarah",
+      "profileUrl": "https://image.tmdb.org/t/p/w185/6qW63YEgB1qro01sM7T2HvhtFkh.jpg"
+    },
+    {
+      "id": 28637,
+      "name": "Andy Richter",
+      "character": "Carter",
+      "profileUrl": "https://image.tmdb.org/t/p/w185/5Qr7N6TzC8cI0ULxDm6EC5GpZ4C.jpg"
+    },
+    {
+      "id": 3095494,
+      "name": "Haley Fitzgerald",
+      "character": "Viola",
+      "profileUrl": "https://image.tmdb.org/t/p/w185/xbKqZ5Epz0IaSCPLXDnByDACw2X.jpg"
+    },
+    {
+      "id": 1352948,
+      "name": "Darin Toonder",
+      "character": "Harry",
+      "profileUrl": "https://image.tmdb.org/t/p/w185/bD7Y9T7Y6XwDXjGJ8Suabyt1ZGo.jpg"
+    },
+    {
+      "id": 4030428,
+      "name": "Anthony Pavone",
+      "character": "Reggie",
+      "profileUrl": "https://image.tmdb.org/t/p/w185/hxiqY9gHgwXGYnXSD11Wacm5Nmi.jpg"
+    },
+    {
+      "id": 3592074,
+      "name": "Justice",
+      "character": "Joe",
+      "profileUrl": "https://image.tmdb.org/t/p/w185/YFxKf2HHJvyavQf54NO5wXFOJX.jpg"
+    },
+    {
+      "id": 5618033,
+      "name": "Anthony Casabianca",
+      "character": "Chris",
+      "profileUrl": "https://image.tmdb.org/t/p/w185/xNJUKqKQhMeyZ74erQvETr3AqV0.jpg"
+    },
+    {
+      "id": 5423994,
+      "name": "Chloe Breen",
+      "character": "Ruthie",
+      "profileUrl": "https://image.tmdb.org/t/p/w185/oKBTQeGcQBM5aHNHwAqVWPjDVfz.jpg"
+    },
+    {
+      "id": 3729434,
+      "name": "Malcolm Kelner",
+      "character": "Bartender",
+      "profileUrl": "https://image.tmdb.org/t/p/w185/xlojlX1dlu1OY0Vf2owDWv5PV3l.jpg"
+    },
+    {
+      "id": 6242973,
+      "name": "Charles Santa Cruz",
+      "character": "Background"
+    },
+    {
+      "id": 6242975,
+      "name": "Alex Maystrik",
+      "character": "Background"
+    },
+    {
+      "id": 6242979,
+      "name": "Mariana Silva",
+      "character": "Background"
+    },
+    {
+      "id": 5657289,
+      "name": "Kyle Blumenthal",
+      "character": "Background"
+    }
+  ],
+  "staffMembers": [
+    {
+      "id": 2381985,
+      "name": "Curry Barker",
+      "role": "Director",
+      "profileUrl": "https://image.tmdb.org/t/p/w185/A16CxGKlkQYryoxGpxzKj4Wxk83.jpg"
+    },
+    {
+      "id": 2381985,
+      "name": "Curry Barker",
+      "role": "Writer",
+      "profileUrl": "https://image.tmdb.org/t/p/w185/A16CxGKlkQYryoxGpxzKj4Wxk83.jpg"
+    },
+    {
+      "id": 5673229,
+      "name": "Rock Burwell",
+      "role": "Original Music Composer",
+      "profileUrl": "https://image.tmdb.org/t/p/w185/wsI9xXhcKtZu5dRxR2inAPZh9CQ.jpg"
+    },
+    {
+      "id": 5650840,
+      "name": "Taylor Clemons",
+      "role": "Director of Photography",
+      "profileUrl": "https://image.tmdb.org/t/p/w185/xsYNnTC6YkuuAlTnkJrgfi6enxU.jpg"
+    },
+    {
+      "id": 3418212,
+      "name": "Ruzanna Kegeyan",
+      "role": "Executive Producer"
+    },
+    {
+      "id": 2389445,
+      "name": "David Haring",
+      "role": "Executive Producer"
+    },
+    {
+      "id": 3122781,
+      "name": "Leonora Darby",
+      "role": "Executive Producer"
+    },
+    {
+      "id": 84348,
+      "name": "Jason Blum",
+      "role": "Executive Producer",
+      "profileUrl": "https://image.tmdb.org/t/p/w185/oOsdVzSXyj1L1mKN3d2QcF01hkc.jpg"
+    },
+    {
+      "id": 1575766,
+      "name": "Mark Lane",
+      "role": "Executive Producer"
+    },
+    {
+      "id": 239663,
+      "name": "James Harris",
+      "role": "Producer",
+      "profileUrl": "https://image.tmdb.org/t/p/w185/saC2CiD6PUazSJEeKJODHoI5VWE.jpg"
+    }
+  ],
+  "posterUrl": "https://image.tmdb.org/t/p/w500/bRwnj8WEKBCvmfeUNOukJPwB43K.jpg",
+  "backdropUrl": "https://image.tmdb.org/t/p/original/5lTZyuBTNOfawsfPT8Q0cIg6qAF.jpg",
+  "logoUrl": "https://image.tmdb.org/t/p/w500/2y6qVk9YIPxTzO43anxUQ9iTuh4.png",
+  "invertLogo": false,
+  "trailerId": "gMC8kkwbIQQ",
+  "sinhalaSubtitleStatus": "Available",
+  "subtitleTranslator": "Team CineAsia",
+  "synopsis": "After breaking the mysterious \"One Wish Willow\" to win his crush's heart, a hopeless romantic finds himself getting exactly what he asked for but soon discovers that some desires come at a dark, sinister price.",
+  "highlights": [
+    {
+      "label": "Official Tagline",
+      "value": "\"You only get one wish.\""
+    },
+    {
+      "label": "Production Scope",
+      "value": "1h 49m runtime • Released (EN)."
+    },
+    {
+      "label": "Audience Reception",
+      "value": "Rated 7.8/10 on IMDb across 445,502 IMDb votes."
+    }
+  ],
+  "gallery": [
+    {
+      "url": "https://image.tmdb.org/t/p/original/5lTZyuBTNOfawsfPT8Q0cIg6qAF.jpg",
+      "caption": "Obsession — Scene Still 1"
+    },
+    {
+      "url": "https://image.tmdb.org/t/p/original/uoTZOIXnkcTgJe1emITpsQq7sPu.jpg",
+      "caption": "Obsession — Scene Still 2"
+    },
+    {
+      "url": "https://image.tmdb.org/t/p/original/diOZbaDnB2CIilwd0527AB1qMvW.jpg",
+      "caption": "Obsession — Scene Still 3"
+    },
+    {
+      "url": "https://image.tmdb.org/t/p/original/r013C8Me2bZ0pUi0OWJRh0h7MzT.jpg",
+      "caption": "Obsession — Scene Still 4"
+    },
+    {
+      "url": "https://image.tmdb.org/t/p/w500/bRwnj8WEKBCvmfeUNOukJPwB43K.jpg",
+      "caption": "Obsession — Official Theatrical Poster"
+    },
+    {
+      "url": "https://image.tmdb.org/t/p/w780/bRwnj8WEKBCvmfeUNOukJPwB43K.jpg",
+      "caption": "Obsession — Alternate Poster 1"
+    }
+  ],
+  "featured": false,
+  "trending": false,
+  "views": 7525,
+  "updatedAt": "2026-12-02T19:00:16.747Z"
+}
