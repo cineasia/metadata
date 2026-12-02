@@ -1,0 +1,239 @@
+{
+  "id": "tmdb-movie-1300968",
+  "tmdbId": 1300968,
+  "mediaType": "movie",
+  "type": "movie",
+  "title": "The Hunger Games: Sunrise on the Reaping",
+  "year": 2026,
+  "releaseDate": "2026-11-18",
+  "rating": "PG-13",
+  "imdbRating": 7.7,
+  "duration": "2h 39m",
+  "genres": [
+    "Sci-Fi",
+    "Action",
+    "Adventure"
+  ],
+  "director": "Francis Lawrence",
+  "directorProfileUrl": "https://image.tmdb.org/t/p/w185/pyGWo5mAwZ2Koe6leB2RjKd7vmc.jpg",
+  "cast": [
+    "Joseph Zada",
+    "Jesse Plemons",
+    "Mckenna Grace",
+    "Ralph Fiennes",
+    "Glenn Close",
+    "Whitney Peak",
+    "Elle Fanning",
+    "Kieran Culkin"
+  ],
+  "castMembers": [
+    {
+      "id": 4744857,
+      "name": "Joseph Zada",
+      "character": "Haymitch Abernathy",
+      "profileUrl": "https://image.tmdb.org/t/p/w185/9im3Kn4J41tK2j90E3YhKbjd8qg.jpg"
+    },
+    {
+      "id": 88124,
+      "name": "Jesse Plemons",
+      "character": "Plutarch Heavensbee",
+      "profileUrl": "https://image.tmdb.org/t/p/w185/v6WBJbm02mfzLhs8zeUzFRDtoly.jpg"
+    },
+    {
+      "id": 1172108,
+      "name": "Mckenna Grace",
+      "character": "Maysilee Donner / Merrilee Donner",
+      "profileUrl": "https://image.tmdb.org/t/p/w185/sK0CVa56IIpFhCDrcXSTqPWxNbx.jpg"
+    },
+    {
+      "id": 5469,
+      "name": "Ralph Fiennes",
+      "character": "President Snow",
+      "profileUrl": "https://image.tmdb.org/t/p/w185/tJr9GcmGNHhLVVEH3i7QYbj6hBi.jpg"
+    },
+    {
+      "id": 515,
+      "name": "Glenn Close",
+      "character": "Drusilla Sickle",
+      "profileUrl": "https://image.tmdb.org/t/p/w185/4VHZ1GfLwN7MUgApy0LCBzdDF9L.jpg"
+    },
+    {
+      "id": 1842860,
+      "name": "Whitney Peak",
+      "character": "Lenore Dove",
+      "profileUrl": "https://image.tmdb.org/t/p/w185/AmfuOBQkvTmSvYNdtWDjfflkgmj.jpg"
+    },
+    {
+      "id": 18050,
+      "name": "Elle Fanning",
+      "character": "Effie Trinket",
+      "profileUrl": "https://image.tmdb.org/t/p/w185/ucC5faqfEYVhoC25M6Hi3znZmab.jpg"
+    },
+    {
+      "id": 18793,
+      "name": "Kieran Culkin",
+      "character": "Caesar Flickerman",
+      "profileUrl": "https://image.tmdb.org/t/p/w185/4TiNEWVb5R0E62H9ljkY9RU4PoK.jpg"
+    },
+    {
+      "id": 1344361,
+      "name": "Kelvin Harrison Jr.",
+      "character": "Beetee Latier",
+      "profileUrl": "https://image.tmdb.org/t/p/w185/eZzlQfYpvDc649h17tXpKKQusnt.jpg"
+    },
+    {
+      "id": 1903874,
+      "name": "Maya Hawke",
+      "character": "Wiress",
+      "profileUrl": "https://image.tmdb.org/t/p/w185/7oihORN6wlSC9qKULcpVq7Kqv1l.jpg"
+    },
+    {
+      "id": 3127,
+      "name": "Lili Taylor",
+      "character": "Mags Flanagan",
+      "profileUrl": "https://image.tmdb.org/t/p/w185/vWcMUi3QyvCr3QuFbjtwyPx7WtU.jpg"
+    },
+    {
+      "id": 3033265,
+      "name": "Ben Wang",
+      "character": "Wyatt Callow",
+      "profileUrl": "https://image.tmdb.org/t/p/w185/5A6JgNR9nlFVjuzJ1oOXyj2hfJo.jpg"
+    },
+    {
+      "id": 2249889,
+      "name": "Molly McCann",
+      "character": "Louella McCoy",
+      "profileUrl": "https://image.tmdb.org/t/p/w185/bbUU9xY0DxKjytOkryqUBZlh9F8.jpg"
+    },
+    {
+      "id": 3587492,
+      "name": "Iona Bell",
+      "character": "Lou Lou",
+      "profileUrl": "https://image.tmdb.org/t/p/w185/x6qOUzkXpOzcQjNAcGavx8w1QO6.jpg"
+    },
+    {
+      "id": 88966,
+      "name": "Billy Porter",
+      "character": "Magno Stift",
+      "profileUrl": "https://image.tmdb.org/t/p/w185/3BrMhoTURtBpbPZjNxYILmxfqJP.jpg"
+    },
+    {
+      "id": 1993743,
+      "name": "Jhaleil Swaby",
+      "character": "Panache Barker",
+      "profileUrl": "https://image.tmdb.org/t/p/w185/bc1W48Ed875s0UqejA6XaRK9XZZ.jpg"
+    }
+  ],
+  "staffMembers": [
+    {
+      "id": 10943,
+      "name": "Francis Lawrence",
+      "role": "Director",
+      "profileUrl": "https://image.tmdb.org/t/p/w185/pyGWo5mAwZ2Koe6leB2RjKd7vmc.jpg"
+    },
+    {
+      "id": 21807,
+      "name": "Billy Ray",
+      "role": "Screenplay",
+      "profileUrl": "https://image.tmdb.org/t/p/w185/AuDx9rBNUqRosFqePSHjVkVZNzK.jpg"
+    },
+    {
+      "id": 1273117,
+      "name": "Michael Lesslie",
+      "role": "Screenplay",
+      "profileUrl": "https://image.tmdb.org/t/p/w185/yWVeg77Pwol0ziN3ZK2zxqJ4nq8.jpg"
+    },
+    {
+      "id": 1213,
+      "name": "James Newton Howard",
+      "role": "Original Music Composer",
+      "profileUrl": "https://image.tmdb.org/t/p/w185/qB4JgzCXCjr7NwW7UNrgBrWZDlo.jpg"
+    },
+    {
+      "id": 27576,
+      "name": "Jo Willems",
+      "role": "Director of Photography",
+      "profileUrl": "https://image.tmdb.org/t/p/w185/emzbBrf72LrFWMMYAMKIkNLsBF6.jpg"
+    },
+    {
+      "id": 189111,
+      "name": "Suzanne Collins",
+      "role": "Executive Producer",
+      "profileUrl": "https://image.tmdb.org/t/p/w185/weOQf4FEiI72G5mA0mK1gZk8H6M.jpg"
+    },
+    {
+      "id": 1449164,
+      "name": "Cameron MacConomy",
+      "role": "Executive Producer",
+      "profileUrl": "https://image.tmdb.org/t/p/w185/vt5CVhvj5TcCmBwYM6nZHwAh54N.jpg"
+    },
+    {
+      "id": 5586734,
+      "name": "Scott O'Brien",
+      "role": "Executive Producer"
+    },
+    {
+      "id": 1417408,
+      "name": "Mika Saito",
+      "role": "Executive Producer"
+    },
+    {
+      "id": 935634,
+      "name": "Nina Jacobson",
+      "role": "Producer",
+      "profileUrl": "https://image.tmdb.org/t/p/w185/sfgag0cl150pHNjnqCUoq81NnRs.jpg"
+    }
+  ],
+  "posterUrl": "https://image.tmdb.org/t/p/w500/5ffVOGY3x3Sn3jovzvycJeizpks.jpg",
+  "backdropUrl": "https://image.tmdb.org/t/p/original/oRsu3HqtGOQlPZIIT0XLYGf0Z60.jpg",
+  "logoUrl": "https://image.tmdb.org/t/p/w500/saubzsVS7BhgYx67CasOAl4r83t.png",
+  "invertLogo": false,
+  "trailerId": "Dr060OLTodE",
+  "sinhalaSubtitleStatus": "Available",
+  "subtitleTranslator": "Team CineAsia",
+  "synopsis": "Return to the world of Panem 24 years before Katniss Everdeen volunteers in her sister's place, commencing on the morning of the reaping of the 50th Hunger Games, also known as the Second Quarter Quell.",
+  "highlights": [
+    {
+      "label": "Official Tagline",
+      "value": "\"Welcome to the Second Quarter Quell.\""
+    },
+    {
+      "label": "Production Scope",
+      "value": "2h 39m runtime • Released (EN)."
+    },
+    {
+      "label": "Audience Reception",
+      "value": "Rated 7.7/10 across 524 verified TMDB community votes."
+    }
+  ],
+  "gallery": [
+    {
+      "url": "https://image.tmdb.org/t/p/original/oRsu3HqtGOQlPZIIT0XLYGf0Z60.jpg",
+      "caption": "The Hunger Games: Sunrise on the Reaping — Scene Still 1"
+    },
+    {
+      "url": "https://image.tmdb.org/t/p/original/vezToHmUsQApQKHChwz8E9LBfEA.jpg",
+      "caption": "The Hunger Games: Sunrise on the Reaping — Scene Still 2"
+    },
+    {
+      "url": "https://image.tmdb.org/t/p/original/aqFZcr2dxSZ2UwWSo1WC6C0rwDf.jpg",
+      "caption": "The Hunger Games: Sunrise on the Reaping — Scene Still 3"
+    },
+    {
+      "url": "https://image.tmdb.org/t/p/original/3JCU7NkZeljHmEVgGGhfWouuewP.jpg",
+      "caption": "The Hunger Games: Sunrise on the Reaping — Scene Still 4"
+    },
+    {
+      "url": "https://image.tmdb.org/t/p/w500/5ffVOGY3x3Sn3jovzvycJeizpks.jpg",
+      "caption": "The Hunger Games: Sunrise on the Reaping — Official Theatrical Poster"
+    },
+    {
+      "url": "https://image.tmdb.org/t/p/w780/5ffVOGY3x3Sn3jovzvycJeizpks.jpg",
+      "caption": "The Hunger Games: Sunrise on the Reaping — Alternate Poster 1"
+    }
+  ],
+  "featured": false,
+  "trending": false,
+  "views": 33239,
+  "updatedAt": "2026-12-02T15:56:38.362Z"
+}
