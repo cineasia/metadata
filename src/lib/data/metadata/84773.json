@@ -1,0 +1,192 @@
+{
+  "id": "tmdb-tv-84773",
+  "tmdbId": 84773,
+  "mediaType": "tv",
+  "type": "tv",
+  "title": "The Lord of the Rings: The Rings of Power",
+  "year": 2022,
+  "releaseDate": "2022-09-01",
+  "rating": "TV-MA",
+  "imdbId": "tt7631058",
+  "imdbRating": 6.8,
+  "imdbVotes": 455804,
+  "duration": "3 Seasons",
+  "genres": [
+    "Action",
+    "Sci-Fi"
+  ],
+  "director": "Patrick McKay",
+  "directorProfileUrl": "https://image.tmdb.org/t/p/w185/mzPLmSrqMQkQc0n8Kft07Han3zu.jpg",
+  "cast": [
+    "Charlie Vickers",
+    "Morfydd Clark",
+    "Robert Aramayo",
+    "Owain Arthur",
+    "Sophia Nomvete",
+    "Ismael Cruz Cordova",
+    "Tyroe Muhafidin",
+    "Daniel Weyman"
+  ],
+  "castMembers": [
+    {
+      "id": 2309879,
+      "name": "Charlie Vickers",
+      "character": "Sauron",
+      "profileUrl": "https://image.tmdb.org/t/p/w185/52AAfocWk3d8J3a15iznfD3cabW.jpg"
+    },
+    {
+      "id": 1321628,
+      "name": "Morfydd Clark",
+      "character": "Galadriel",
+      "profileUrl": "https://image.tmdb.org/t/p/w185/kG1Xg85F9yAggCMquo4XouAOjdo.jpg"
+    },
+    {
+      "id": 1648346,
+      "name": "Robert Aramayo",
+      "character": "Elrond",
+      "profileUrl": "https://image.tmdb.org/t/p/w185/1wqSZVvB018H2mZbemMSn6gH4zq.jpg"
+    },
+    {
+      "id": 1274938,
+      "name": "Owain Arthur",
+      "character": "Durin IV",
+      "profileUrl": "https://image.tmdb.org/t/p/w185/ljqVjVzp9pgcfTTU3oJbKtnd6im.jpg"
+    },
+    {
+      "id": 2056333,
+      "name": "Sophia Nomvete",
+      "character": "Disa",
+      "profileUrl": "https://image.tmdb.org/t/p/w185/fRglwdtHHjLGAMIoCkqXwQ9bIfd.jpg"
+    },
+    {
+      "id": 1100144,
+      "name": "Ismael Cruz Cordova",
+      "character": "Arondir",
+      "profileUrl": "https://image.tmdb.org/t/p/w185/oXcrsQGndk60iFkNB8qFnMHlNzL.jpg"
+    },
+    {
+      "id": 2510411,
+      "name": "Tyroe Muhafidin",
+      "character": "Theo",
+      "profileUrl": "https://image.tmdb.org/t/p/w185/sPDE7yH0TwbwEp12BU1g2ikS2IH.jpg"
+    },
+    {
+      "id": 1220087,
+      "name": "Daniel Weyman",
+      "character": "Gandalf",
+      "profileUrl": "https://image.tmdb.org/t/p/w185/6DjebVe6uHAt5RpZOQGt67Eryeb.jpg"
+    }
+  ],
+  "staffMembers": [
+    {
+      "id": 1276960,
+      "name": "Patrick McKay",
+      "role": "Creator",
+      "profileUrl": "https://image.tmdb.org/t/p/w185/mzPLmSrqMQkQc0n8Kft07Han3zu.jpg"
+    },
+    {
+      "id": 1276959,
+      "name": "John D. Payne",
+      "role": "Creator",
+      "profileUrl": "https://image.tmdb.org/t/p/w185/tcZE30s0wA9H85598aGFaXgvoqA.jpg"
+    },
+    {
+      "id": 59811,
+      "name": "Bear McCreary",
+      "role": "Original Music Composer",
+      "profileUrl": "https://image.tmdb.org/t/p/w185/t4Rr2p9Q5ewMgagChxK2JmrcvKx.jpg"
+    },
+    {
+      "id": 138756,
+      "name": "Charlotte Brändström",
+      "role": "Executive Producer",
+      "profileUrl": "https://image.tmdb.org/t/p/w185/z315PrTslmi0UxsOOKuBoqf1kjk.jpg"
+    },
+    {
+      "id": 1865914,
+      "name": "Kate Hazell",
+      "role": "Executive Producer"
+    },
+    {
+      "id": 1276960,
+      "name": "Patrick McKay",
+      "role": "Executive Producer",
+      "profileUrl": "https://image.tmdb.org/t/p/w185/mzPLmSrqMQkQc0n8Kft07Han3zu.jpg"
+    },
+    {
+      "id": 1276959,
+      "name": "John D. Payne",
+      "role": "Executive Producer",
+      "profileUrl": "https://image.tmdb.org/t/p/w185/tcZE30s0wA9H85598aGFaXgvoqA.jpg"
+    },
+    {
+      "id": 1301304,
+      "name": "Justin Doble",
+      "role": "Executive Producer",
+      "profileUrl": "https://image.tmdb.org/t/p/w185/7bTwDKXb8BsvI5b1b4UeKQhBCCN.jpg"
+    },
+    {
+      "id": 1636657,
+      "name": "Lindsey Weber",
+      "role": "Executive Producer",
+      "profileUrl": "https://image.tmdb.org/t/p/w185/9aN6x2W7DlPAMX8MZxcqB1Hyf8v.jpg"
+    },
+    {
+      "id": 2776198,
+      "name": "Sharon Tal Yguado",
+      "role": "Executive Producer"
+    }
+  ],
+  "posterUrl": "https://image.tmdb.org/t/p/w500/bMXWXKM9ydUmMTNvDnYo9QtCBRt.jpg",
+  "backdropUrl": "https://image.tmdb.org/t/p/original/uVOcz7JBOuZxsx9IYpx6Ah174LX.jpg",
+  "logoUrl": "https://image.tmdb.org/t/p/w500/fA1eS6rfYjS9W8AZbBVG0fpxXn1.png",
+  "invertLogo": false,
+  "trailerId": "x8UAUAuKNcU",
+  "sinhalaSubtitleStatus": "Available",
+  "subtitleTranslator": "Team CineAsia",
+  "synopsis": "Beginning in a time of relative peace, we follow an ensemble cast of characters as they confront the re-emergence of evil to Middle-earth. From the darkest depths of the Misty Mountains, to the majestic forests of Lindon, to the breathtaking island kingdom of Númenor, to the furthest reaches of the map, these kingdoms and characters will carve out legacies that live on long after they are gone.",
+  "highlights": [
+    {
+      "label": "Official Tagline",
+      "value": "\"Evil has had many names.\""
+    },
+    {
+      "label": "Series Run",
+      "value": "3 Seasons • 24 Episodes (Returning Series)."
+    },
+    {
+      "label": "Audience Reception",
+      "value": "Rated 6.8/10 on IMDb across 455,804 IMDb votes."
+    }
+  ],
+  "gallery": [
+    {
+      "url": "https://image.tmdb.org/t/p/original/4pPzwFluOzZg9nOXvECZC4bSSlx.jpg",
+      "caption": "The Lord of the Rings: The Rings of Power — Scene Still 1"
+    },
+    {
+      "url": "https://image.tmdb.org/t/p/original/uVOcz7JBOuZxsx9IYpx6Ah174LX.jpg",
+      "caption": "The Lord of the Rings: The Rings of Power — Scene Still 2"
+    },
+    {
+      "url": "https://image.tmdb.org/t/p/original/i1phX1JpaqSnHBBGta6LBFYVCZq.jpg",
+      "caption": "The Lord of the Rings: The Rings of Power — Scene Still 3"
+    },
+    {
+      "url": "https://image.tmdb.org/t/p/original/9CeFKnC6BFKmXnSLKIWcueJIkoW.jpg",
+      "caption": "The Lord of the Rings: The Rings of Power — Scene Still 4"
+    },
+    {
+      "url": "https://image.tmdb.org/t/p/w500/bMXWXKM9ydUmMTNvDnYo9QtCBRt.jpg",
+      "caption": "The Lord of the Rings: The Rings of Power — Official Theatrical Poster"
+    },
+    {
+      "url": "https://image.tmdb.org/t/p/w780/bMXWXKM9ydUmMTNvDnYo9QtCBRt.jpg",
+      "caption": "The Lord of the Rings: The Rings of Power — Alternate Poster 1"
+    }
+  ],
+  "featured": false,
+  "trending": false,
+  "views": 190105,
+  "updatedAt": "2026-12-03T07:41:13.424Z"
+}
