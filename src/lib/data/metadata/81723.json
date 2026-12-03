@@ -1,0 +1,206 @@
+{
+  "id": "tmdb-tv-81723",
+  "tmdbId": 81723,
+  "mediaType": "tv",
+  "type": "tv",
+  "title": "The Gilded Age",
+  "year": 2022,
+  "releaseDate": "2022-01-24",
+  "rating": "TV-MA",
+  "imdbId": "tt4406178",
+  "imdbRating": 8.1,
+  "imdbVotes": 57054,
+  "duration": "5 Seasons",
+  "genres": [
+    "Drama"
+  ],
+  "director": "Julian Fellowes",
+  "directorProfileUrl": "https://image.tmdb.org/t/p/w185/hRWGCVNRkeu61lh3NRmfRym9yOp.jpg",
+  "cast": [
+    "Carrie Coon",
+    "Morgan Spector",
+    "Louisa Jacobson",
+    "Denée Benton",
+    "Taissa Farmiga",
+    "Harry Richardson",
+    "Blake Ritson",
+    "Simon Jones"
+  ],
+  "castMembers": [
+    {
+      "id": 1308445,
+      "name": "Carrie Coon",
+      "character": "Bertha Russell",
+      "profileUrl": "https://image.tmdb.org/t/p/w185/vWChiHhXFjZVKC6HbACyyRFmdW4.jpg"
+    },
+    {
+      "id": 937913,
+      "name": "Morgan Spector",
+      "character": "George Russell",
+      "profileUrl": "https://image.tmdb.org/t/p/w185/u34cIKa0DMqCJYZuWZwLUiM1n2v.jpg"
+    },
+    {
+      "id": 2527631,
+      "name": "Louisa Jacobson",
+      "character": "Marian Brook",
+      "profileUrl": "https://image.tmdb.org/t/p/w185/7SM6mv5zuPr99prZ5jiFEidtW4T.jpg"
+    },
+    {
+      "id": 1631771,
+      "name": "Denée Benton",
+      "character": "Peggy Scott",
+      "profileUrl": "https://image.tmdb.org/t/p/w185/5vqfeiGT5mSehk8ppOpY508WyVh.jpg"
+    },
+    {
+      "id": 527313,
+      "name": "Taissa Farmiga",
+      "character": "Gladys Russell",
+      "profileUrl": "https://image.tmdb.org/t/p/w185/jMDY4rFh2SFINj0wzoX10Roye3n.jpg"
+    },
+    {
+      "id": 1545288,
+      "name": "Harry Richardson",
+      "character": "Larry Russell",
+      "profileUrl": "https://image.tmdb.org/t/p/w185/eS5GuxYIw7GrYTYhancUPfb2wmT.jpg"
+    },
+    {
+      "id": 80154,
+      "name": "Blake Ritson",
+      "character": "Oscar van Rhijn",
+      "profileUrl": "https://image.tmdb.org/t/p/w185/61NhsA2UEjtQVm6IvRijrgZ0W4e.jpg"
+    },
+    {
+      "id": 37891,
+      "name": "Simon Jones",
+      "character": "Alfred Bannister",
+      "profileUrl": "https://image.tmdb.org/t/p/w185/lTTlSgTfbvI27hP4og8BZMUJWMh.jpg"
+    },
+    {
+      "id": 77023,
+      "name": "Jack Gilpin",
+      "character": "Church",
+      "profileUrl": "https://image.tmdb.org/t/p/w185/xVUmXH9co9P836ZNiRIM1jpsNz2.jpg"
+    },
+    {
+      "id": 38024,
+      "name": "Cynthia Nixon",
+      "character": "Ada Brook",
+      "profileUrl": "https://image.tmdb.org/t/p/w185/sSl5zvn1R56nkbcL52JGO1BY7z0.jpg"
+    },
+    {
+      "id": 11870,
+      "name": "Christine Baranski",
+      "character": "Agnes van Rhijn",
+      "profileUrl": "https://image.tmdb.org/t/p/w185/q6Zi3BYlmoim1JXXMGgRVS5C87x.jpg"
+    }
+  ],
+  "staffMembers": [
+    {
+      "id": 10747,
+      "name": "Julian Fellowes",
+      "role": "Creator",
+      "profileUrl": "https://image.tmdb.org/t/p/w185/hRWGCVNRkeu61lh3NRmfRym9yOp.jpg"
+    },
+    {
+      "id": 5553,
+      "name": "Harry Gregson-Williams",
+      "role": "Original Music Composer",
+      "profileUrl": "https://image.tmdb.org/t/p/w185/xLuIAM22zCffnzPyKOSRQQYh03C.jpg"
+    },
+    {
+      "id": 2593,
+      "name": "Rupert Gregson-Williams",
+      "role": "Original Music Composer",
+      "profileUrl": "https://image.tmdb.org/t/p/w185/5vqYzOAWMAzkkMvnh5ZjCCgM42o.jpg"
+    },
+    {
+      "id": 3445533,
+      "name": "Elaine Aronson",
+      "role": "Executive Producer"
+    },
+    {
+      "id": 1431793,
+      "name": "Kate Churchill",
+      "role": "Executive Producer"
+    },
+    {
+      "id": 1826003,
+      "name": "Davita Scarlett",
+      "role": "Executive Producer",
+      "profileUrl": "https://image.tmdb.org/t/p/w185/fRGVzkj9Wf7gBpWnLqZF4orhNIx.jpg"
+    },
+    {
+      "id": 3026674,
+      "name": "Sonja Warfield",
+      "role": "Executive Producer"
+    },
+    {
+      "id": 1222843,
+      "name": "Robert Greenblatt",
+      "role": "Executive Producer"
+    },
+    {
+      "id": 12781,
+      "name": "David Crockett",
+      "role": "Executive Producer"
+    },
+    {
+      "id": 53918,
+      "name": "Salli Richardson-Whitfield",
+      "role": "Executive Producer",
+      "profileUrl": "https://image.tmdb.org/t/p/w185/wMQaIzY5kyRQd8UwF1lphKK6oQm.jpg"
+    }
+  ],
+  "posterUrl": "https://image.tmdb.org/t/p/w500/tdsuFe0JVLqjxfptElRA9YFJcUE.jpg",
+  "backdropUrl": "https://image.tmdb.org/t/p/original/afUVsProh46h31w2EvL7qyHXrqj.jpg",
+  "logoUrl": "https://image.tmdb.org/t/p/w500/aSeR1gVhhDQRPDpAu0tB44gXw79.png",
+  "invertLogo": false,
+  "trailerId": "wKj1cMz3yfI",
+  "sinhalaSubtitleStatus": "Available",
+  "subtitleTranslator": "Team CineAsia",
+  "synopsis": "It's 1882 and the Gilded Age is in full swing when Marian Brook moves in with her rigidly conventional aunts in New York City. With the help of Peggy Scott, an African-American woman masquerading as her maid, Marian gets caught up in the dazzling lives of her rich neighbors as she struggles to decide between adhering to the rules or forging her own path.",
+  "highlights": [
+    {
+      "label": "Official Tagline",
+      "value": "\"What's your family worth?\""
+    },
+    {
+      "label": "Series Run",
+      "value": "5 Seasons • 33 Episodes (Returning Series)."
+    },
+    {
+      "label": "Audience Reception",
+      "value": "Rated 8.1/10 on IMDb across 57,054 IMDb votes."
+    }
+  ],
+  "gallery": [
+    {
+      "url": "https://image.tmdb.org/t/p/original/afUVsProh46h31w2EvL7qyHXrqj.jpg",
+      "caption": "The Gilded Age — Scene Still 1"
+    },
+    {
+      "url": "https://image.tmdb.org/t/p/original/jPcQlhoJ3LrOfKwCvGD58P8rC5b.jpg",
+      "caption": "The Gilded Age — Scene Still 2"
+    },
+    {
+      "url": "https://image.tmdb.org/t/p/original/7vRkmTbiwVmVogvpl8fieAY22wX.jpg",
+      "caption": "The Gilded Age — Scene Still 3"
+    },
+    {
+      "url": "https://image.tmdb.org/t/p/original/bRPyNJ69m8lr7Ufx5jdVrRpA2EG.jpg",
+      "caption": "The Gilded Age — Scene Still 4"
+    },
+    {
+      "url": "https://image.tmdb.org/t/p/w500/tdsuFe0JVLqjxfptElRA9YFJcUE.jpg",
+      "caption": "The Gilded Age — Official Theatrical Poster"
+    },
+    {
+      "url": "https://image.tmdb.org/t/p/w780/tdsuFe0JVLqjxfptElRA9YFJcUE.jpg",
+      "caption": "The Gilded Age — Alternate Poster 1"
+    }
+  ],
+  "featured": false,
+  "trending": false,
+  "views": 155139,
+  "updatedAt": "2026-12-03T07:39:25.753Z"
+}
