@@ -1,0 +1,231 @@
+{
+  "id": "tmdb-movie-1269325",
+  "tmdbId": 1269325,
+  "mediaType": "movie",
+  "type": "movie",
+  "title": "Drishyam: The Conclusion",
+  "year": 2026,
+  "releaseDate": "2026-10-01",
+  "rating": "PG-13",
+  "imdbId": "tt27050858",
+  "imdbRating": 7.5,
+  "imdbVotes": 11286,
+  "duration": "2h 28m",
+  "genres": [
+    "Crime",
+    "Thriller"
+  ],
+  "director": "Abhishek Pathak",
+  "directorProfileUrl": "https://image.tmdb.org/t/p/w185/ymvu4mglmm93DYvdaCAsdGlPU1m.jpg",
+  "cast": [
+    "Ajay Devgn",
+    "Jaideep Ahlawat",
+    "Tabu",
+    "Shriya Saran",
+    "Rajat Kapoor",
+    "Prakash Raj",
+    "Ishita Dutta",
+    "Mrunal Jadhav"
+  ],
+  "castMembers": [
+    {
+      "id": 42803,
+      "name": "Ajay Devgn",
+      "character": "Vijay Salgaonkar",
+      "profileUrl": "https://image.tmdb.org/t/p/w185/vnHQQFzTjJ0sv14DGMIoKa3qTxN.jpg"
+    },
+    {
+      "id": 973402,
+      "name": "Jaideep Ahlawat",
+      "character": "SP Rajveer Singh Tomar",
+      "profileUrl": "https://image.tmdb.org/t/p/w185/uILn4y8EWbMdeu71laMsh8zHY0M.jpg"
+    },
+    {
+      "id": 55062,
+      "name": "Tabu",
+      "character": "Meera Deshmukh",
+      "profileUrl": "https://image.tmdb.org/t/p/w185/cvt5nvCHr1ICf5u8A2mlzLQ8LsV.jpg"
+    },
+    {
+      "id": 145628,
+      "name": "Shriya Saran",
+      "character": "Nandini Salgaonkar",
+      "profileUrl": "https://image.tmdb.org/t/p/w185/ioOgKBSCJhOdKoZpg86ld7zANbf.jpg"
+    },
+    {
+      "id": 78922,
+      "name": "Rajat Kapoor",
+      "character": "Mahesh Deshmukh",
+      "profileUrl": "https://image.tmdb.org/t/p/w185/8IF24mMUSspmXHbxCMMbMaz3WRj.jpg"
+    },
+    {
+      "id": 89153,
+      "name": "Prakash Raj",
+      "character": "Public Prosecutor Indrajith Shetty",
+      "profileUrl": "https://image.tmdb.org/t/p/w185/dJvFZOXmZdkYCOUcKTXQAhBcAoH.jpg"
+    },
+    {
+      "id": 1527501,
+      "name": "Ishita Dutta",
+      "character": "Anju Salgaonkar",
+      "profileUrl": "https://image.tmdb.org/t/p/w185/fO1yfVsuy5z71SFJUvNtS2rcp8m.jpg"
+    },
+    {
+      "id": 3127564,
+      "name": "Mrunal Jadhav",
+      "character": "Anu Salgaonkar",
+      "profileUrl": "https://image.tmdb.org/t/p/w185/h5zDVyqGheKpMTKY5khKsTv23Gv.jpg"
+    },
+    {
+      "id": 494552,
+      "name": "Kamlesh Sawant",
+      "character": "Laxmikant Gaitonde",
+      "profileUrl": "https://image.tmdb.org/t/p/w185/wtw6SSvi5TINvjF7q9n2yFPN37h.jpg"
+    },
+    {
+      "id": 76789,
+      "name": "Saurabh Shukla",
+      "character": "Murad Ali",
+      "profileUrl": "https://image.tmdb.org/t/p/w185/uFGVBmRIHLAQkYYSI2lSXOxMi4f.jpg"
+    },
+    {
+      "id": 2291068,
+      "name": "Samvedna Suwalka",
+      "character": "Adv. Gayatri Mohan",
+      "profileUrl": "https://image.tmdb.org/t/p/w185/rWjPUFehWY5NFiEnrI1ZzpVDVmN.jpg"
+    },
+    {
+      "id": 3851260,
+      "name": "Nishant Singh",
+      "character": "Shiv Kulkarni"
+    },
+    {
+      "id": 582494,
+      "name": "Neha Joshi",
+      "character": "Jenny Thomas",
+      "profileUrl": "https://image.tmdb.org/t/p/w185/dILuR3RU863sD6GnroCO7opx91s.jpg"
+    },
+    {
+      "id": 3851410,
+      "name": "Ramchandra Singh",
+      "character": "Savio"
+    },
+    {
+      "id": 4924665,
+      "name": "Ajeet Singh Palawat",
+      "character": "Raghu Naik"
+    },
+    {
+      "id": 3437107,
+      "name": "Akashdeep Sabir",
+      "character": "Judge Joseph Mathews"
+    }
+  ],
+  "staffMembers": [
+    {
+      "id": 1323051,
+      "name": "Abhishek Pathak",
+      "role": "Director",
+      "profileUrl": "https://image.tmdb.org/t/p/w185/ymvu4mglmm93DYvdaCAsdGlPU1m.jpg"
+    },
+    {
+      "id": 1323051,
+      "name": "Abhishek Pathak",
+      "role": "Screenplay",
+      "profileUrl": "https://image.tmdb.org/t/p/w185/ymvu4mglmm93DYvdaCAsdGlPU1m.jpg"
+    },
+    {
+      "id": 3466278,
+      "name": "Aamil Keyan Khan",
+      "role": "Screenplay",
+      "profileUrl": "https://image.tmdb.org/t/p/w185/z093pEEqi1zYiTK57Dyz7BvH807.jpg"
+    },
+    {
+      "id": 1488388,
+      "name": "Parveez Shaikh",
+      "role": "Screenplay"
+    },
+    {
+      "id": 1323051,
+      "name": "Abhishek Pathak",
+      "role": "Story",
+      "profileUrl": "https://image.tmdb.org/t/p/w185/ymvu4mglmm93DYvdaCAsdGlPU1m.jpg"
+    },
+    {
+      "id": 1130914,
+      "name": "Jeethu Joseph",
+      "role": "Original Story",
+      "profileUrl": "https://image.tmdb.org/t/p/w185/47Hqs5fHKFU0uRb0qIJOncAcqNl.jpg"
+    },
+    {
+      "id": 2006306,
+      "name": "Ravi Basrur",
+      "role": "Original Music Composer",
+      "profileUrl": "https://image.tmdb.org/t/p/w185/mlHRC8r4J3ZND7w80B59x3WeX1I.jpg"
+    },
+    {
+      "id": 1174417,
+      "name": "Rochak Kohli",
+      "role": "Original Music Composer",
+      "profileUrl": "https://image.tmdb.org/t/p/w185/bJ77Ut5e1dwVsTXjEYFgtJFR8A6.jpg"
+    },
+    {
+      "id": 1032979,
+      "name": "Amar Mohile",
+      "role": "Original Music Composer"
+    },
+    {
+      "id": 6537088,
+      "name": "Karma",
+      "role": "Original Music Composer"
+    }
+  ],
+  "posterUrl": "https://image.tmdb.org/t/p/w500/6IEboqn0dKnUbu1AlWPuXLzgEtu.jpg",
+  "backdropUrl": "https://image.tmdb.org/t/p/original/slSC0xYHynkHAwIdLPqfW9Blcow.jpg",
+  "logoUrl": "https://image.tmdb.org/t/p/w500/hBTaiMxMFXZuaSVaVmihrkaima6.png",
+  "invertLogo": false,
+  "trailerId": "MFQFxsDWbA8",
+  "sinhalaSubtitleStatus": "Available",
+  "subtitleTranslator": "Team CineAsia",
+  "synopsis": "Years after outsmarting the police, Vijay Salgaonkar's past resurfaces when a new evidence threatens to expose his secret. As the investigation reopens, he must outwit the system once again to save his family.",
+  "highlights": [
+    {
+      "label": "Genre Profile",
+      "value": "Blends Crime, Thriller storytelling."
+    },
+    {
+      "label": "Production Scope",
+      "value": "2h 28m runtime • Released (HI)."
+    },
+    {
+      "label": "Audience Reception",
+      "value": "Rated 7.5/10 on IMDb across 11,286 IMDb votes."
+    }
+  ],
+  "gallery": [
+    {
+      "url": "https://image.tmdb.org/t/p/original/slSC0xYHynkHAwIdLPqfW9Blcow.jpg",
+      "caption": "Drishyam: The Conclusion — Scene Still 1"
+    },
+    {
+      "url": "https://image.tmdb.org/t/p/original/nq73eRdEooripf3k0XHLtX14zyC.jpg",
+      "caption": "Drishyam: The Conclusion — Scene Still 2"
+    },
+    {
+      "url": "https://image.tmdb.org/t/p/original/fs7dK009O3xmFpaTAn8G1qKuUNz.jpg",
+      "caption": "Drishyam: The Conclusion — Scene Still 3"
+    },
+    {
+      "url": "https://image.tmdb.org/t/p/original/4KUE2clXjQtCHPF83G9dvC4gp3M.jpg",
+      "caption": "Drishyam: The Conclusion — Scene Still 4"
+    },
+    {
+      "url": "https://image.tmdb.org/t/p/w500/6IEboqn0dKnUbu1AlWPuXLzgEtu.jpg",
+      "caption": "Drishyam: The Conclusion — Official Theatrical Poster"
+    }
+  ],
+  "featured": false,
+  "trending": false,
+  "views": 4152,
+  "updatedAt": "2026-12-04T07:35:01.983Z"
+}
