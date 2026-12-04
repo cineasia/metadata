@@ -1,0 +1,134 @@
+{
+  "id": "tmdb-tv-103540",
+  "tmdbId": 103540,
+  "mediaType": "tv",
+  "type": "tv",
+  "title": "Percy Jackson and the Olympians",
+  "year": 2023,
+  "releaseDate": "2023-12-19",
+  "rating": "TV-MA",
+  "imdbId": "tt12324366",
+  "imdbRating": 7,
+  "imdbVotes": 57741,
+  "duration": "3 Seasons",
+  "genres": [
+    "Action",
+    "Sci-Fi",
+    "Drama",
+    "Family"
+  ],
+  "director": "Rick Riordan",
+  "directorProfileUrl": "https://image.tmdb.org/t/p/w185/5PDgtTiVjnBXt086fmPLneJf8vx.jpg",
+  "cast": [
+    "Walker Scobell",
+    "Leah Sava Jeffries",
+    "Aryan Simhadri",
+    "Charlie Bushnell",
+    "Tamara Smart",
+    "Levi Chrisopulos"
+  ],
+  "castMembers": [
+    {
+      "id": 2867506,
+      "name": "Walker Scobell",
+      "character": "Percy Jackson",
+      "profileUrl": "https://image.tmdb.org/t/p/w185/gfIZFH6SpwpOU8zc04e5MkeJcj2.jpg"
+    },
+    {
+      "id": 1438277,
+      "name": "Leah Sava Jeffries",
+      "character": "Annabeth Chase",
+      "profileUrl": "https://image.tmdb.org/t/p/w185/gczWuKCPNedwFJ1gyj2LF2Whm3c.jpg"
+    },
+    {
+      "id": 2426324,
+      "name": "Aryan Simhadri",
+      "character": "Grover Underwood",
+      "profileUrl": "https://image.tmdb.org/t/p/w185/sK32LsmxWLeLGqcN7WojSjVfMp5.jpg"
+    },
+    {
+      "id": 2438219,
+      "name": "Charlie Bushnell",
+      "character": "Luke Castellan",
+      "profileUrl": "https://image.tmdb.org/t/p/w185/msxgfKUvJsOb2ZxSbMdYzLcQAcM.jpg"
+    },
+    {
+      "id": 1996906,
+      "name": "Tamara Smart",
+      "character": "Thalia Grace",
+      "profileUrl": "https://image.tmdb.org/t/p/w185/nAtAApI6VJ6hlE8ND0qcrX4UoZv.jpg"
+    },
+    {
+      "id": 4901852,
+      "name": "Levi Chrisopulos",
+      "character": "Nico di Angelo",
+      "profileUrl": "https://image.tmdb.org/t/p/w185/gq0hzgJgkxF0CXE3dJKzZ1A4yp2.jpg"
+    }
+  ],
+  "staffMembers": [
+    {
+      "id": 109514,
+      "name": "Rick Riordan",
+      "role": "Creator",
+      "profileUrl": "https://image.tmdb.org/t/p/w185/5PDgtTiVjnBXt086fmPLneJf8vx.jpg"
+    },
+    {
+      "id": 1215822,
+      "name": "Jonathan E. Steinberg",
+      "role": "Creator",
+      "profileUrl": "https://image.tmdb.org/t/p/w185/vI3o4bfRkabbJiNcbBPtiRVKVfR.jpg"
+    }
+  ],
+  "posterUrl": "https://image.tmdb.org/t/p/w500/zofPiEpwCRYaezOncTlQwXebHFU.jpg",
+  "backdropUrl": "https://image.tmdb.org/t/p/original/dLIKNqBi9L1cVbwuniXkaNOsIXg.jpg",
+  "logoUrl": "https://image.tmdb.org/t/p/w500/j5OaQGyQti1cUSFBo0d4tWFiCQa.png",
+  "invertLogo": false,
+  "trailerId": "yT1ng2tiwLA",
+  "sinhalaSubtitleStatus": "Available",
+  "subtitleTranslator": "Team CineAsia",
+  "synopsis": "Percy Jackson is on a dangerous quest. Outrunning monsters and outwitting gods, he must journey across America to return Zeus's master bolt and stop an all-out war. With the help of his friends Annabeth and Grover, Percy's journey will lead him closer to the answers he seeks: how to fit into a world where he feels out of place, and who he's destined to be.",
+  "highlights": [
+    {
+      "label": "Official Tagline",
+      "value": "\"A Titan's curse. A hero's destiny.\""
+    },
+    {
+      "label": "Series Run",
+      "value": "3 Seasons • 24 Episodes (Returning Series)."
+    },
+    {
+      "label": "Audience Reception",
+      "value": "Rated 7.0/10 on IMDb across 57,741 IMDb votes."
+    }
+  ],
+  "gallery": [
+    {
+      "url": "https://image.tmdb.org/t/p/original/dLIKNqBi9L1cVbwuniXkaNOsIXg.jpg",
+      "caption": "Percy Jackson and the Olympians — Scene Still 1"
+    },
+    {
+      "url": "https://image.tmdb.org/t/p/original/sAxx25ijwYQ8xsT56wu2IzvIRss.jpg",
+      "caption": "Percy Jackson and the Olympians — Scene Still 2"
+    },
+    {
+      "url": "https://image.tmdb.org/t/p/original/u521j5gnVbOdv4214MgLim64z3o.jpg",
+      "caption": "Percy Jackson and the Olympians — Scene Still 3"
+    },
+    {
+      "url": "https://image.tmdb.org/t/p/original/nI8uQAU8KFXYIIRz6jdL0pmC3eL.jpg",
+      "caption": "Percy Jackson and the Olympians — Scene Still 4"
+    },
+    {
+      "url": "https://image.tmdb.org/t/p/w500/zofPiEpwCRYaezOncTlQwXebHFU.jpg",
+      "caption": "Percy Jackson and the Olympians — Official Theatrical Poster"
+    },
+    {
+      "url": "https://image.tmdb.org/t/p/w780/zofPiEpwCRYaezOncTlQwXebHFU.jpg",
+      "caption": "Percy Jackson and the Olympians — Alternate Poster 1"
+    }
+  ],
+  "featured": false,
+  "trending": false,
+  "views": 10607,
+  "updatedAt": "2026-12-04T15:02:26.131Z"
+}
