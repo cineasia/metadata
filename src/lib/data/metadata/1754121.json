@@ -1,0 +1,138 @@
+{
+  "id": "tmdb-movie-1754121",
+  "tmdbId": 1754121,
+  "mediaType": "movie",
+  "type": "movie",
+  "title": "Spark",
+  "year": 2026,
+  "releaseDate": "2026-09-25",
+  "rating": "PG-13",
+  "imdbId": "tt40846748",
+  "imdbRating": 7.9,
+  "imdbVotes": 1025,
+  "duration": "2h 29m",
+  "genres": [
+    "Crime",
+    "Drama",
+    "Thriller",
+    "Action"
+  ],
+  "director": "Mahantesh Handral",
+  "cast": [
+    "Rachana Inder",
+    "Ramesh Indira",
+    "Dharmanna Kadur",
+    "Sadhu Kokila",
+    "Prem Kumar",
+    "Bala Rajwadi",
+    "Ganesh Rao",
+    "Niranjan Sudhindra"
+  ],
+  "castMembers": [
+    {
+      "id": 3350005,
+      "name": "Rachana Inder",
+      "profileUrl": "https://image.tmdb.org/t/p/w185/3WPohrscRZv8tHwtezNNv53Fkfm.jpg"
+    },
+    {
+      "id": 2262422,
+      "name": "Ramesh Indira",
+      "profileUrl": "https://image.tmdb.org/t/p/w185/5Vq2jrYVPviTqe7s7DcLrrq57Rx.jpg"
+    },
+    {
+      "id": 2252711,
+      "name": "Dharmanna Kadur"
+    },
+    {
+      "id": 1298330,
+      "name": "Sadhu Kokila",
+      "profileUrl": "https://image.tmdb.org/t/p/w185/wy1kpfqGoxja5469Ft4HZoU2QHw.jpg"
+    },
+    {
+      "id": 1111250,
+      "name": "Prem Kumar",
+      "profileUrl": "https://image.tmdb.org/t/p/w185/efvfYOKZU4n0i3HWCfXY4EbROGP.jpg"
+    },
+    {
+      "id": 2274346,
+      "name": "Bala Rajwadi",
+      "profileUrl": "https://image.tmdb.org/t/p/w185/4wUeTa2NuqNBx4AcKxWlKbjnH4B.jpg"
+    },
+    {
+      "id": 4530324,
+      "name": "Ganesh Rao"
+    },
+    {
+      "id": 3205669,
+      "name": "Niranjan Sudhindra",
+      "profileUrl": "https://image.tmdb.org/t/p/w185/MCHfwPePDcgYG7RcJv1EZ3OfnQ.jpg"
+    },
+    {
+      "id": 238006,
+      "name": "Bhavana",
+      "profileUrl": "https://image.tmdb.org/t/p/w185/yUyyqZTi2qbIYSget6n9Ll5Z2aS.jpg"
+    },
+    {
+      "id": 6428426,
+      "name": "Abhay Vashistha"
+    }
+  ],
+  "staffMembers": [
+    {
+      "id": 6428427,
+      "name": "Mahantesh Handral",
+      "role": "Director"
+    },
+    {
+      "id": 2583566,
+      "name": "Sachin Basrur",
+      "role": "Original Music Composer"
+    },
+    {
+      "id": 3037099,
+      "name": "Swamy J Gowda",
+      "role": "Director of Photography"
+    },
+    {
+      "id": 6428428,
+      "name": "Garima Avinash Vashistha",
+      "role": "Producer"
+    }
+  ],
+  "posterUrl": "https://image.tmdb.org/t/p/w500/xPp9T3UAGetdfuUVxe1yEujUF4a.jpg",
+  "backdropUrl": "https://image.tmdb.org/t/p/original/yxjtZOYV9toUc7Ew2ipZYFDh5Dv.jpg",
+  "logoUrl": "",
+  "invertLogo": false,
+  "trailerId": "BeqnHmTBJ7E",
+  "sinhalaSubtitleStatus": "Available",
+  "subtitleTranslator": "Team CineAsia",
+  "synopsis": "An investigative journalist takes on a massive bank scam, challenging a powerful cop in the process. As he digs deeper , he uncovers a deadly conspiracy that leads straight to the hidden mastermind behind it all.",
+  "highlights": [
+    {
+      "label": "Official Tagline",
+      "value": "\"★★★   SPARK INSIDE US\""
+    },
+    {
+      "label": "Production Scope",
+      "value": "2h 29m runtime • Released (KN)."
+    },
+    {
+      "label": "Audience Reception",
+      "value": "Rated 7.9/10 on IMDb across 1,025 IMDb votes."
+    }
+  ],
+  "gallery": [
+    {
+      "url": "https://image.tmdb.org/t/p/original/yxjtZOYV9toUc7Ew2ipZYFDh5Dv.jpg",
+      "caption": "Spark — Scene Still 1"
+    },
+    {
+      "url": "https://image.tmdb.org/t/p/w500/xPp9T3UAGetdfuUVxe1yEujUF4a.jpg",
+      "caption": "Spark — Official Theatrical Poster"
+    }
+  ],
+  "featured": false,
+  "trending": false,
+  "views": 116,
+  "updatedAt": "2026-12-04T14:58:30.882Z"
+}
