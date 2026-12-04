@@ -1,0 +1,193 @@
+{
+  "id": "tmdb-movie-1379537",
+  "tmdbId": 1379537,
+  "mediaType": "movie",
+  "type": "movie",
+  "title": "The Gallerist",
+  "year": 2026,
+  "releaseDate": "2026-12-04",
+  "rating": "PG-13",
+  "imdbId": "tt34382912",
+  "imdbRating": 5.1,
+  "imdbVotes": 396,
+  "duration": "1h 34m",
+  "genres": [
+    "Comedy",
+    "Drama"
+  ],
+  "director": "Cathy Yan",
+  "directorProfileUrl": "https://image.tmdb.org/t/p/w185/H6Y2WxO59lXgfTCictR0fhQ4DA.jpg",
+  "cast": [
+    "Natalie Portman",
+    "Jenna Ortega",
+    "Sterling K. Brown",
+    "Daniel Brühl",
+    "Charli xcx",
+    "Zach Galifianakis",
+    "Da'Vine Joy Randolph",
+    "Catherine Zeta-Jones"
+  ],
+  "castMembers": [
+    {
+      "id": 524,
+      "name": "Natalie Portman",
+      "character": "Polina Polinski",
+      "profileUrl": "https://image.tmdb.org/t/p/w185/edPU5HxncLWa1YkgRPNkSd68ONG.jpg"
+    },
+    {
+      "id": 974169,
+      "name": "Jenna Ortega",
+      "character": "Kiki",
+      "profileUrl": "https://image.tmdb.org/t/p/w185/yiL1tWLHwYrJznkjT2NKmR2YLMs.jpg"
+    },
+    {
+      "id": 1225953,
+      "name": "Sterling K. Brown",
+      "character": "Tom",
+      "profileUrl": "https://image.tmdb.org/t/p/w185/uq4kBHad6mOA4iXpX8f16PQJBEA.jpg"
+    },
+    {
+      "id": 3872,
+      "name": "Daniel Brühl",
+      "character": "Cristos",
+      "profileUrl": "https://image.tmdb.org/t/p/w185/3YlmTfiy5qZXkrdKGjaM1uMjGKP.jpg"
+    },
+    {
+      "id": 1529997,
+      "name": "Charli xcx",
+      "character": "Alex Moreau",
+      "profileUrl": "https://image.tmdb.org/t/p/w185/xnYIKjdP2anSMmDlFbJN3zZQMkC.jpg"
+    },
+    {
+      "id": 58225,
+      "name": "Zach Galifianakis",
+      "character": "Dalton Hardberry",
+      "profileUrl": "https://image.tmdb.org/t/p/w185/qsDfoUlRnXHUiqZeBPWHzmgmKGX.jpg"
+    },
+    {
+      "id": 1180099,
+      "name": "Da'Vine Joy Randolph",
+      "character": "Stella Burgess",
+      "profileUrl": "https://image.tmdb.org/t/p/w185/7RuYeGxTwFRt2q8fkT8nuEz1nIC.jpg"
+    },
+    {
+      "id": 1922,
+      "name": "Catherine Zeta-Jones",
+      "character": "Marianne Gorman",
+      "profileUrl": "https://image.tmdb.org/t/p/w185/2fAo0jWy8zPl9jgR4DH5nLyL8Xa.jpg"
+    },
+    {
+      "id": 5792255,
+      "name": "Paula Puro",
+      "character": "Influencer",
+      "profileUrl": "https://image.tmdb.org/t/p/w185/97Cx9XJqhxtTBzJTSBJBkInIl5t.jpg"
+    }
+  ],
+  "staffMembers": [
+    {
+      "id": 1936668,
+      "name": "Cathy Yan",
+      "role": "Director",
+      "profileUrl": "https://image.tmdb.org/t/p/w185/H6Y2WxO59lXgfTCictR0fhQ4DA.jpg"
+    },
+    {
+      "id": 1936668,
+      "name": "Cathy Yan",
+      "role": "Screenplay",
+      "profileUrl": "https://image.tmdb.org/t/p/w185/H6Y2WxO59lXgfTCictR0fhQ4DA.jpg"
+    },
+    {
+      "id": 3674051,
+      "name": "James Pedersen",
+      "role": "Screenplay"
+    },
+    {
+      "id": 1117030,
+      "name": "Federico Cesca",
+      "role": "Director of Photography"
+    },
+    {
+      "id": 5029984,
+      "name": "Rae Baron",
+      "role": "Executive Producer"
+    },
+    {
+      "id": 2808687,
+      "name": "Yann Henric",
+      "role": "Executive Producer"
+    },
+    {
+      "id": 11268,
+      "name": "Roberto Malerba",
+      "role": "Executive Producer"
+    },
+    {
+      "id": 2029425,
+      "name": "Jonathan King",
+      "role": "Executive Producer"
+    },
+    {
+      "id": 1722532,
+      "name": "Sophie Mas",
+      "role": "Producer",
+      "profileUrl": "https://image.tmdb.org/t/p/w185/8HUihlwlGrm5JOVMFNAshKnrLNx.jpg"
+    },
+    {
+      "id": 3079452,
+      "name": "Zola Elgart Glassman",
+      "role": "Producer"
+    }
+  ],
+  "posterUrl": "https://image.tmdb.org/t/p/w500/i6UlG5u8BTsbsSnjFvcoqy68gDH.jpg",
+  "backdropUrl": "https://image.tmdb.org/t/p/original/u4CvavtqC4kDAcnyZ1TBJ6Ne2Cm.jpg",
+  "logoUrl": "https://image.tmdb.org/t/p/w500/vkdQvTWf5VYYIhAz6nHLBaGWI87.png",
+  "invertLogo": false,
+  "trailerId": "2ZW9QDB_PHA",
+  "sinhalaSubtitleStatus": "Available",
+  "subtitleTranslator": "Team CineAsia",
+  "synopsis": "Desperate to save her career, an opportunistic gallerist passes off a corpse as art at Art Basel Miami, drawing the attention of influencers and police.",
+  "highlights": [
+    {
+      "label": "Official Tagline",
+      "value": "\"Lie, cheat and deal.\""
+    },
+    {
+      "label": "Production Scope",
+      "value": "1h 34m runtime • Released (EN)."
+    },
+    {
+      "label": "Audience Reception",
+      "value": "Rated 5.1/10 on IMDb across 396 IMDb votes."
+    }
+  ],
+  "gallery": [
+    {
+      "url": "https://image.tmdb.org/t/p/original/u4CvavtqC4kDAcnyZ1TBJ6Ne2Cm.jpg",
+      "caption": "The Gallerist — Scene Still 1"
+    },
+    {
+      "url": "https://image.tmdb.org/t/p/original/4dGu39VdavPOURlL1T8tNlOlLMr.jpg",
+      "caption": "The Gallerist — Scene Still 2"
+    },
+    {
+      "url": "https://image.tmdb.org/t/p/original/4uDXO60HkXiDMgMgmC2zzHvOW6k.jpg",
+      "caption": "The Gallerist — Scene Still 3"
+    },
+    {
+      "url": "https://image.tmdb.org/t/p/original/xEEFImXZnBwOhZmMcu8KK7no6ce.jpg",
+      "caption": "The Gallerist — Scene Still 4"
+    },
+    {
+      "url": "https://image.tmdb.org/t/p/w500/i6UlG5u8BTsbsSnjFvcoqy68gDH.jpg",
+      "caption": "The Gallerist — Official Theatrical Poster"
+    },
+    {
+      "url": "https://image.tmdb.org/t/p/w780/tvHAwLIZyTos8GmFi3OKIeCBQKC.jpg",
+      "caption": "The Gallerist — Alternate Poster 1"
+    }
+  ],
+  "featured": false,
+  "trending": false,
+  "views": 1232,
+  "updatedAt": "2026-12-04T11:27:40.239Z"
+}
