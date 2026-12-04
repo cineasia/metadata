@@ -1,0 +1,220 @@
+{
+  "id": "tmdb-movie-1402181",
+  "tmdbId": 1402181,
+  "mediaType": "movie",
+  "type": "movie",
+  "title": "Scene",
+  "year": 2026,
+  "releaseDate": "2026-11-05",
+  "rating": "PG-13",
+  "imdbId": "tt38192494",
+  "imdbRating": 8.1,
+  "imdbVotes": 5898,
+  "duration": "2h 29m",
+  "genres": [
+    "Comedy",
+    "Romance",
+    "Crime",
+    "Action"
+  ],
+  "director": "Jithu Madhavan",
+  "directorProfileUrl": "https://image.tmdb.org/t/p/w185/hw3v8VDPlMBdVDweSKH5IcLgdGP.jpg",
+  "cast": [
+    "Suriya",
+    "Nazriya Nazim",
+    "Naslen",
+    "Anandaraj",
+    "Suresh Mathiyalagan",
+    "Lal",
+    "Raj Priyan",
+    "Thilagavathi"
+  ],
+  "castMembers": [
+    {
+      "id": 85720,
+      "name": "Suriya",
+      "character": "Inbaraj",
+      "profileUrl": "https://image.tmdb.org/t/p/w185/tgHFBhOfaV0Wck48y8BFhAlVvQx.jpg"
+    },
+    {
+      "id": 1171339,
+      "name": "Nazriya Nazim",
+      "character": "Maya",
+      "profileUrl": "https://image.tmdb.org/t/p/w185/lCOt0IeB7AeTrJqRZA66x29dScl.jpg"
+    },
+    {
+      "id": 3037048,
+      "name": "Naslen",
+      "character": "Eeswaran",
+      "profileUrl": "https://image.tmdb.org/t/p/w185/8cAVtELGh2ZL5DhyijYBiAQF2Zt.jpg"
+    },
+    {
+      "id": 581072,
+      "name": "Anandaraj",
+      "character": "Irudhayaraj",
+      "profileUrl": "https://image.tmdb.org/t/p/w185/gZxzckfurzV0oQOME8b1ATNoMHD.jpg"
+    },
+    {
+      "id": 4547585,
+      "name": "Suresh Mathiyalagan",
+      "character": "Vinoth",
+      "profileUrl": "https://image.tmdb.org/t/p/w185/mVyXRlH7XAKDtkKde0ehiUy0MQi.jpg"
+    },
+    {
+      "id": 182174,
+      "name": "Lal",
+      "character": "Stephen",
+      "profileUrl": "https://image.tmdb.org/t/p/w185/ds3eeWA56YFeeuWP6WUs1ok58FK.jpg"
+    },
+    {
+      "id": 6307483,
+      "name": "Raj Priyan",
+      "character": "Sibi",
+      "profileUrl": "https://image.tmdb.org/t/p/w185/ss6VaBehRdfWYbELImrxynCXfcF.jpg"
+    },
+    {
+      "id": 6616686,
+      "name": "Thilagavathi",
+      "character": "Mami",
+      "profileUrl": "https://image.tmdb.org/t/p/w185/t8A0HWJMmkF8dwwAN0NhO0jqDFJ.jpg"
+    },
+    {
+      "id": 6625548,
+      "name": "Rajalakshmi",
+      "character": "Selvi Irudhayaraj",
+      "profileUrl": "https://image.tmdb.org/t/p/w185/l6wHHyCDzidwBApyBAlGC7ZRjMY.jpg"
+    },
+    {
+      "id": 1336123,
+      "name": "Gajaraj",
+      "character": "Manohar",
+      "profileUrl": "https://image.tmdb.org/t/p/w185/gCne3VndSODoFuqAfmW4xxizSty.jpg"
+    },
+    {
+      "id": 6616799,
+      "name": "Sudalaimani",
+      "character": "Auto Driver 'Mama'"
+    },
+    {
+      "id": 6616710,
+      "name": "Panneerselvam",
+      "character": "Shiva"
+    },
+    {
+      "id": 6609559,
+      "name": "Tanishka Mohan",
+      "character": "Jr Maya"
+    },
+    {
+      "id": 6633316,
+      "name": "Manisaran",
+      "character": "Maaran"
+    },
+    {
+      "id": 6606496,
+      "name": "Saranya Ar",
+      "character": "Sujatha",
+      "profileUrl": "https://image.tmdb.org/t/p/w185/hJjrBRSuRLXmwFATKc5oaRbAi4n.jpg"
+    },
+    {
+      "id": 1263974,
+      "name": "Tovino Thomas",
+      "character": "Victor",
+      "profileUrl": "https://image.tmdb.org/t/p/w185/uySCXY4TZxEDcVJD8WOjDQmMHc9.jpg"
+    }
+  ],
+  "staffMembers": [
+    {
+      "id": 3550698,
+      "name": "Jithu Madhavan",
+      "role": "Director",
+      "profileUrl": "https://image.tmdb.org/t/p/w185/hw3v8VDPlMBdVDweSKH5IcLgdGP.jpg"
+    },
+    {
+      "id": 3550698,
+      "name": "Jithu Madhavan",
+      "role": "Writer",
+      "profileUrl": "https://image.tmdb.org/t/p/w185/hw3v8VDPlMBdVDweSKH5IcLgdGP.jpg"
+    },
+    {
+      "id": 1757792,
+      "name": "Sushin Shyam",
+      "role": "Original Music Composer",
+      "profileUrl": "https://image.tmdb.org/t/p/w185/d9gCNGQGmQIfbPl8cDcbVe13AsN.jpg"
+    },
+    {
+      "id": 2030820,
+      "name": "Vineeth Augustian",
+      "role": "Director of Photography"
+    },
+    {
+      "id": 5319069,
+      "name": "M. P. Senthel",
+      "role": "Executive Producer"
+    },
+    {
+      "id": 85720,
+      "name": "Suriya",
+      "role": "Producer",
+      "profileUrl": "https://image.tmdb.org/t/p/w185/tgHFBhOfaV0Wck48y8BFhAlVvQx.jpg"
+    },
+    {
+      "id": 147324,
+      "name": "Jyothika",
+      "role": "Producer",
+      "profileUrl": "https://image.tmdb.org/t/p/w185/n8JVr2ToMbTz3XsJ7uo95J3hgCj.jpg"
+    }
+  ],
+  "posterUrl": "https://image.tmdb.org/t/p/w500/kfc4w3OX8QsFm8f9MPUdmGheNl3.jpg",
+  "backdropUrl": "https://image.tmdb.org/t/p/original/vSZYVmxI810mMdDMCfksI0ZRNVN.jpg",
+  "logoUrl": "https://image.tmdb.org/t/p/w500/1163bJ32ptjPVyZo7hgnvAQQhBP.png",
+  "invertLogo": false,
+  "trailerId": "",
+  "sinhalaSubtitleStatus": "Available",
+  "subtitleTranslator": "Team CineAsia",
+  "synopsis": "Inbaraj, a police officer, is forced to come back from retirement when a new case resembles one he closed years ago. This time, he must solve it with a chaotic and troublesome team. As they struggle to work together and deal with the twists and turns of the case, the investigation takes them on a chaotic and unpredictable ride.",
+  "highlights": [
+    {
+      "label": "Genre Profile",
+      "value": "Blends Comedy, Romance, Crime, Action storytelling."
+    },
+    {
+      "label": "Production Scope",
+      "value": "2h 29m runtime • Released (TA)."
+    },
+    {
+      "label": "Audience Reception",
+      "value": "Rated 8.1/10 on IMDb across 5,898 IMDb votes."
+    }
+  ],
+  "gallery": [
+    {
+      "url": "https://image.tmdb.org/t/p/original/vSZYVmxI810mMdDMCfksI0ZRNVN.jpg",
+      "caption": "Scene — Scene Still 1"
+    },
+    {
+      "url": "https://image.tmdb.org/t/p/original/zYiUafcGC7JqK01GYbkimBYNaUR.jpg",
+      "caption": "Scene — Scene Still 2"
+    },
+    {
+      "url": "https://image.tmdb.org/t/p/original/xhBaF3bpEnZhf61klsWaFKkNZF.jpg",
+      "caption": "Scene — Scene Still 3"
+    },
+    {
+      "url": "https://image.tmdb.org/t/p/original/a1nsfMzXavGWe7zyDL4HrlQcLwO.jpg",
+      "caption": "Scene — Scene Still 4"
+    },
+    {
+      "url": "https://image.tmdb.org/t/p/w500/kfc4w3OX8QsFm8f9MPUdmGheNl3.jpg",
+      "caption": "Scene — Official Theatrical Poster"
+    },
+    {
+      "url": "https://image.tmdb.org/t/p/w780/f7FFHDlftxO59zoCYA5sVVc2wvK.jpg",
+      "caption": "Scene — Alternate Poster 1"
+    }
+  ],
+  "featured": false,
+  "trending": false,
+  "views": 4193,
+  "updatedAt": "2026-12-04T05:25:40.026Z"
+}
