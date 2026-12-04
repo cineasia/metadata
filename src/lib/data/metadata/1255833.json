@@ -1,0 +1,223 @@
+{
+  "id": "tmdb-movie-1255833",
+  "tmdbId": 1255833,
+  "mediaType": "movie",
+  "type": "movie",
+  "title": "Whalefall",
+  "year": 2026,
+  "releaseDate": "2026-10-14",
+  "rating": "PG-13",
+  "imdbId": "tt28535715",
+  "imdbRating": 6.5,
+  "imdbVotes": 13296,
+  "duration": "1h 46m",
+  "genres": [
+    "Thriller"
+  ],
+  "director": "Brian Duffield",
+  "directorProfileUrl": "https://image.tmdb.org/t/p/w185/sNFeU2PGn8FULqQcqf73sBiL34i.jpg",
+  "cast": [
+    "Austin Abrams",
+    "Josh Brolin",
+    "Elisabeth Shue",
+    "John Ortiz",
+    "Jane Levy",
+    "Emily Rudd",
+    "Kamy D. Bruder",
+    "Mark Meloro Jr."
+  ],
+  "castMembers": [
+    {
+      "id": 148992,
+      "name": "Austin Abrams",
+      "character": "Jay Gardiner",
+      "profileUrl": "https://image.tmdb.org/t/p/w185/nvbJNwyhIICUFcS4lhxj9mGvL5z.jpg"
+    },
+    {
+      "id": 16851,
+      "name": "Josh Brolin",
+      "character": "Mitt Gardiner",
+      "profileUrl": "https://image.tmdb.org/t/p/w185/7QpneI3HoZCCDVPyWx3p3t7yeo7.jpg"
+    },
+    {
+      "id": 1951,
+      "name": "Elisabeth Shue",
+      "character": "Zara Gardiner",
+      "profileUrl": "https://image.tmdb.org/t/p/w185/1pmjDSLvOuqKW1P2KRPlpFMeUFe.jpg"
+    },
+    {
+      "id": 40543,
+      "name": "John Ortiz",
+      "character": "Hewey",
+      "profileUrl": "https://image.tmdb.org/t/p/w185/o2SOFI53N6Gv5S3fDEBNbeimbzY.jpg"
+    },
+    {
+      "id": 530618,
+      "name": "Jane Levy",
+      "character": "Eva Gardiner",
+      "profileUrl": "https://image.tmdb.org/t/p/w185/iYyWPOOpZgAqZK6IddSaD4R9QW3.jpg"
+    },
+    {
+      "id": 1568101,
+      "name": "Emily Rudd",
+      "character": "Nan Gardiner",
+      "profileUrl": "https://image.tmdb.org/t/p/w185/vVl4ABlqUuh5n1M2B9AOOa9r6kV.jpg"
+    },
+    {
+      "id": 2356114,
+      "name": "Kamy D. Bruder",
+      "character": "Whale Watcher Man",
+      "profileUrl": "https://image.tmdb.org/t/p/w185/zClbeBZWyCogpRZz9zRQnBSl5X9.jpg"
+    },
+    {
+      "id": 5586848,
+      "name": "Mark Meloro Jr.",
+      "character": "Whale Watcher Man"
+    },
+    {
+      "id": 4232760,
+      "name": "Sam Franich",
+      "character": "Jay at 10"
+    },
+    {
+      "id": 5254327,
+      "name": "Nicholas Gould",
+      "character": "US Coast Guard Petty Officer Third Class Whaley"
+    },
+    {
+      "id": 6556532,
+      "name": "Laurel Lane Bowen",
+      "character": "Cafe Patron"
+    },
+    {
+      "id": 1821369,
+      "name": "Sam Skolnik",
+      "character": "Employee",
+      "profileUrl": "https://image.tmdb.org/t/p/w185/wTqS6v4AIa1X3T9bNv3dRhpZynW.jpg"
+    },
+    {
+      "id": 6035656,
+      "name": "Grayson Paul Solomine",
+      "character": "Young Jay",
+      "profileUrl": "https://image.tmdb.org/t/p/w185/6hdRpVJbq1ER0sAqvG4oQ3u5ai2.jpg"
+    },
+    {
+      "id": 1660435,
+      "name": "Shauna Duggins",
+      "character": "Whale Watcher Joy",
+      "profileUrl": "https://image.tmdb.org/t/p/w185/wlfEakoNbtKGzkcxaI5WYjhYxJK.jpg"
+    }
+  ],
+  "staffMembers": [
+    {
+      "id": 1295292,
+      "name": "Brian Duffield",
+      "role": "Director",
+      "profileUrl": "https://image.tmdb.org/t/p/w185/sNFeU2PGn8FULqQcqf73sBiL34i.jpg"
+    },
+    {
+      "id": 1295292,
+      "name": "Brian Duffield",
+      "role": "Screenplay",
+      "profileUrl": "https://image.tmdb.org/t/p/w185/sNFeU2PGn8FULqQcqf73sBiL34i.jpg"
+    },
+    {
+      "id": 1050132,
+      "name": "Daniel Kraus",
+      "role": "Screenplay",
+      "profileUrl": "https://image.tmdb.org/t/p/w185/puDtVAss5qprwxt9byt2gTTQ3bL.jpg"
+    },
+    {
+      "id": 1098740,
+      "name": "Joseph Trapanese",
+      "role": "Original Music Composer",
+      "profileUrl": "https://image.tmdb.org/t/p/w185/3jh3094X5Usrsvd0QGMLP7EqwfI.jpg"
+    },
+    {
+      "id": 1155982,
+      "name": "Aaron Morton",
+      "role": "Director of Photography",
+      "profileUrl": "https://image.tmdb.org/t/p/w185/ejgOlILvDF5NMKrTKPU4HeXOYNW.jpg"
+    },
+    {
+      "id": 1626072,
+      "name": "Richard Abate",
+      "role": "Executive Producer"
+    },
+    {
+      "id": 1327832,
+      "name": "Will Rowbotham",
+      "role": "Executive Producer"
+    },
+    {
+      "id": 1113479,
+      "name": "Douglas C. Merrifield",
+      "role": "Executive Producer",
+      "profileUrl": "https://image.tmdb.org/t/p/w185/erSl87IA2pl0uSg1Ts1uj2WCXJe.jpg"
+    },
+    {
+      "id": 339,
+      "name": "Brian Grazer",
+      "role": "Producer",
+      "profileUrl": "https://image.tmdb.org/t/p/w185/rNFUflKlpTEbnWDHd2Of293E4lx.jpg"
+    },
+    {
+      "id": 6159,
+      "name": "Ron Howard",
+      "role": "Producer",
+      "profileUrl": "https://image.tmdb.org/t/p/w185/tDKn6gAgvARdQRfuem2JwyNcP3B.jpg"
+    }
+  ],
+  "posterUrl": "https://image.tmdb.org/t/p/w500/vjTYUTgh9nO88i6HZ4YPRhiFL05.jpg",
+  "backdropUrl": "https://image.tmdb.org/t/p/original/uCA9Uz9Iq7PxCc21S5cRrjyEn2x.jpg",
+  "logoUrl": "https://image.tmdb.org/t/p/w500/xOqGqHiv8USQMR94A8RjiLsQOTY.png",
+  "invertLogo": false,
+  "trailerId": "1dyCLoB0-nA",
+  "sinhalaSubtitleStatus": "Available",
+  "subtitleTranslator": "Team CineAsia",
+  "synopsis": "Following the death of his father, Jay Gardiner goes diving off the central Coast of California in search of his remains, but is swallowed by a massive sperm whale. While trapped inside its belly with only one hour of oxygen left, Jay comes to realize that the hard-earned lessons his father imparted may be the key to his escape.",
+  "highlights": [
+    {
+      "label": "Official Tagline",
+      "value": "\"Hold your breath.\""
+    },
+    {
+      "label": "Production Scope",
+      "value": "1h 46m runtime • Released (EN)."
+    },
+    {
+      "label": "Audience Reception",
+      "value": "Rated 6.5/10 on IMDb across 13,296 IMDb votes."
+    }
+  ],
+  "gallery": [
+    {
+      "url": "https://image.tmdb.org/t/p/original/uCA9Uz9Iq7PxCc21S5cRrjyEn2x.jpg",
+      "caption": "Whalefall — Scene Still 1"
+    },
+    {
+      "url": "https://image.tmdb.org/t/p/original/dUzzwJpX4Fiet2QJy5P1TxpW1Qa.jpg",
+      "caption": "Whalefall — Scene Still 2"
+    },
+    {
+      "url": "https://image.tmdb.org/t/p/original/91YzpW8dA5IUj3rsTdsxtC1OVvQ.jpg",
+      "caption": "Whalefall — Scene Still 3"
+    },
+    {
+      "url": "https://image.tmdb.org/t/p/original/svfHop8LVC3bJeWygf3X5FibG4G.jpg",
+      "caption": "Whalefall — Scene Still 4"
+    },
+    {
+      "url": "https://image.tmdb.org/t/p/w500/vjTYUTgh9nO88i6HZ4YPRhiFL05.jpg",
+      "caption": "Whalefall — Official Theatrical Poster"
+    },
+    {
+      "url": "https://image.tmdb.org/t/p/w780/vjTYUTgh9nO88i6HZ4YPRhiFL05.jpg",
+      "caption": "Whalefall — Alternate Poster 1"
+    }
+  ],
+  "featured": false,
+  "trending": false,
+  "views": 16943,
+  "updatedAt": "2026-12-04T07:07:35.102Z"
+}
