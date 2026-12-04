@@ -1,0 +1,240 @@
+{
+  "id": "tmdb-movie-1153576",
+  "tmdbId": 1153576,
+  "mediaType": "movie",
+  "type": "movie",
+  "title": "Street Fighter",
+  "year": 2026,
+  "releaseDate": "2026-10-13",
+  "rating": "PG-13",
+  "imdbId": "tt27419420",
+  "imdbRating": 5.9,
+  "imdbVotes": 30047,
+  "duration": "2h 0m",
+  "genres": [
+    "Action",
+    "Fantasy"
+  ],
+  "director": "Kitao Sakurai",
+  "directorProfileUrl": "https://image.tmdb.org/t/p/w185/9uaITTRb3OOdkV9ujcUTd9f9cp7.jpg",
+  "cast": [
+    "Andrew Koji",
+    "Noah Centineo",
+    "Callina Liang",
+    "David Dastmalchian",
+    "Andrew Schulz",
+    "Cody Rhodes",
+    "Mel Jarnson",
+    "Roman Reigns"
+  ],
+  "castMembers": [
+    {
+      "id": 1658375,
+      "name": "Andrew Koji",
+      "character": "Ryu",
+      "profileUrl": "https://image.tmdb.org/t/p/w185/oU53nWLQ6wFHzERwSi1fD53LxZB.jpg"
+    },
+    {
+      "id": 1253353,
+      "name": "Noah Centineo",
+      "character": "Ken Masters",
+      "profileUrl": "https://image.tmdb.org/t/p/w185/p1bcst401RyxfDGykx2iQLI7CV5.jpg"
+    },
+    {
+      "id": 3775598,
+      "name": "Callina Liang",
+      "character": "Chun-Li",
+      "profileUrl": "https://image.tmdb.org/t/p/w185/kEJw8CSNyH3PTGVPOEhDJ1BIMB6.jpg"
+    },
+    {
+      "id": 83854,
+      "name": "David Dastmalchian",
+      "character": "M. Bison",
+      "profileUrl": "https://image.tmdb.org/t/p/w185/eLafwcpL64CqzwjjSgKpO7Rv4ae.jpg"
+    },
+    {
+      "id": 1880755,
+      "name": "Andrew Schulz",
+      "character": "Dan Hibiki",
+      "profileUrl": "https://image.tmdb.org/t/p/w185/ioK3vQ8JkL9lqzXKUCua64ixuEm.jpg"
+    },
+    {
+      "id": 222912,
+      "name": "Cody Rhodes",
+      "character": "Guile",
+      "profileUrl": "https://image.tmdb.org/t/p/w185/m9hfLcsQuESprcb7dJUj5lQLWCv.jpg"
+    },
+    {
+      "id": 2637828,
+      "name": "Mel Jarnson",
+      "character": "Cammy",
+      "profileUrl": "https://image.tmdb.org/t/p/w185/8m0gnlADmLXkMkvSzDR2OhBfsCB.jpg"
+    },
+    {
+      "id": 1170011,
+      "name": "Roman Reigns",
+      "character": "Akuma",
+      "profileUrl": "https://image.tmdb.org/t/p/w185/6BKc77eAUBQdL9MmgBorBc4SMdE.jpg"
+    },
+    {
+      "id": 117642,
+      "name": "Jason Momoa",
+      "character": "Blanka",
+      "profileUrl": "https://image.tmdb.org/t/p/w185/rsdpJXHtKDq4oAlWQyF01N4neBV.jpg"
+    },
+    {
+      "id": 934159,
+      "name": "Eric André",
+      "character": "Don Sauvage",
+      "profileUrl": "https://image.tmdb.org/t/p/w185/e9XlcFnZQiBSQ1vISQVyTOrkIaq.jpg"
+    },
+    {
+      "id": 62644,
+      "name": "50 Cent",
+      "character": "Balrog",
+      "profileUrl": "https://image.tmdb.org/t/p/w185/7VfwFIwBxy7qBUErosWRDQOovl9.jpg"
+    },
+    {
+      "id": 1024395,
+      "name": "Don Lee",
+      "character": "Gouken",
+      "profileUrl": "https://image.tmdb.org/t/p/w185/xqnARIEzfyr3BalhFBWHmCusLKH.jpg"
+    },
+    {
+      "id": 3135936,
+      "name": "Orville Peck",
+      "character": "Vega",
+      "profileUrl": "https://image.tmdb.org/t/p/w185/oW989m8J8gWGCBDkjplkqQoMob6.jpg"
+    },
+    {
+      "id": 1281805,
+      "name": "Hirooki Goto",
+      "character": "E. Honda",
+      "profileUrl": "https://image.tmdb.org/t/p/w185/uzqLC7AbKClQzcDPHZVRCyxacLx.jpg"
+    },
+    {
+      "id": 1118194,
+      "name": "Vidyut Jammwal",
+      "character": "Dhalsim",
+      "profileUrl": "https://image.tmdb.org/t/p/w185/9iBEIKvn1GGzymF3kVPBHtaMkWy.jpg"
+    },
+    {
+      "id": 2074238,
+      "name": "Olivier Richters",
+      "character": "Zangief",
+      "profileUrl": "https://image.tmdb.org/t/p/w185/1SP6FMTy6OlllD08hoqkrtJUPEe.jpg"
+    }
+  ],
+  "staffMembers": [
+    {
+      "id": 922344,
+      "name": "Kitao Sakurai",
+      "role": "Director",
+      "profileUrl": "https://image.tmdb.org/t/p/w185/9uaITTRb3OOdkV9ujcUTd9f9cp7.jpg"
+    },
+    {
+      "id": 1355889,
+      "name": "T.J. Fixman",
+      "role": "Screenplay",
+      "profileUrl": "https://image.tmdb.org/t/p/w185/dMHXWV0WjuY9yVCKS7kHmZCr1qK.jpg"
+    },
+    {
+      "id": 922344,
+      "name": "Kitao Sakurai",
+      "role": "Screenplay",
+      "profileUrl": "https://image.tmdb.org/t/p/w185/9uaITTRb3OOdkV9ujcUTd9f9cp7.jpg"
+    },
+    {
+      "id": 1437638,
+      "name": "Dalan Musson",
+      "role": "Story",
+      "profileUrl": "https://image.tmdb.org/t/p/w185/pMVjJ3aNFc6tqvLO0tQvVLrU75O.jpg"
+    },
+    {
+      "id": 1338249,
+      "name": "Gary Dauberman",
+      "role": "Story",
+      "profileUrl": "https://image.tmdb.org/t/p/w185/iQvToa3ShnLoEPMomwNt7SNnOjm.jpg"
+    },
+    {
+      "id": 1272997,
+      "name": "Leo Birenberg",
+      "role": "Original Music Composer",
+      "profileUrl": "https://image.tmdb.org/t/p/w185/dQ9tGEuLaDDoIxijfiUmdXfogiD.jpg"
+    },
+    {
+      "id": 1433463,
+      "name": "Zach Robinson",
+      "role": "Original Music Composer",
+      "profileUrl": "https://image.tmdb.org/t/p/w185/zp5CKwVNtTJqqmybxDdcJuvQrfD.jpg"
+    },
+    {
+      "id": 959274,
+      "name": "Ken Seng",
+      "role": "Director of Photography",
+      "profileUrl": "https://image.tmdb.org/t/p/w185/x4zfGuwfjbuChQGPh22SFk4m9Si.jpg"
+    },
+    {
+      "id": 2271245,
+      "name": "Jay Ashenfelter",
+      "role": "Executive Producer"
+    },
+    {
+      "id": 934720,
+      "name": "Haruhiro Tsujimoto",
+      "role": "Executive Producer"
+    }
+  ],
+  "posterUrl": "https://image.tmdb.org/t/p/w500/dJPT2Uf12X6aFg8i5N67NTpIZ9t.jpg",
+  "backdropUrl": "https://image.tmdb.org/t/p/original/4ZQoQ5OeTHI2gsKMwRhb6UStG6y.jpg",
+  "logoUrl": "https://image.tmdb.org/t/p/w500/qoyIWgvedhBFmoRFSoCPIFF3as8.png",
+  "invertLogo": false,
+  "trailerId": "U6sbm1OaJb8",
+  "sinhalaSubtitleStatus": "Available",
+  "subtitleTranslator": "Team CineAsia",
+  "synopsis": "In 1993, estranged Street Fighters Ryu and Ken Masters are thrown back into combat when the mysterious Chun-Li recruits them for the next World Warrior Tournament: a brutal clash of fists, fate, and fury. But behind this battle royale lies a deadly conspiracy that forces them to face off against each other and the demons of their past. And if they don't, it's GAME OVER!",
+  "highlights": [
+    {
+      "label": "Official Tagline",
+      "value": "\"Ready. Set. Fight.\""
+    },
+    {
+      "label": "Production Scope",
+      "value": "2h 0m runtime • Released (EN)."
+    },
+    {
+      "label": "Audience Reception",
+      "value": "Rated 5.9/10 on IMDb across 30,047 IMDb votes."
+    }
+  ],
+  "gallery": [
+    {
+      "url": "https://image.tmdb.org/t/p/original/4ZQoQ5OeTHI2gsKMwRhb6UStG6y.jpg",
+      "caption": "Street Fighter — Scene Still 1"
+    },
+    {
+      "url": "https://image.tmdb.org/t/p/original/zDE9hd1SG9695YncbZGjSf7Z9Jk.jpg",
+      "caption": "Street Fighter — Scene Still 2"
+    },
+    {
+      "url": "https://image.tmdb.org/t/p/original/3BBjkQmdGacKYZtpmK2vIfuDmON.jpg",
+      "caption": "Street Fighter — Scene Still 3"
+    },
+    {
+      "url": "https://image.tmdb.org/t/p/original/9vNW8ysMKIbefbEQOFEZIKpMqwZ.jpg",
+      "caption": "Street Fighter — Scene Still 4"
+    },
+    {
+      "url": "https://image.tmdb.org/t/p/w500/dJPT2Uf12X6aFg8i5N67NTpIZ9t.jpg",
+      "caption": "Street Fighter — Official Theatrical Poster"
+    },
+    {
+      "url": "https://image.tmdb.org/t/p/w780/dJPT2Uf12X6aFg8i5N67NTpIZ9t.jpg",
+      "caption": "Street Fighter — Alternate Poster 1"
+    }
+  ],
+  "featured": false,
+  "trending": false,
+  "views": 26191,
+  "updatedAt": "2026-12-04T01:56:15.838Z"
+}
