@@ -1,0 +1,238 @@
+{
+  "id": "tmdb-movie-1137888",
+  "tmdbId": 1137888,
+  "mediaType": "movie",
+  "type": "movie",
+  "title": "The Man with the Bag",
+  "year": 2026,
+  "releaseDate": "2026-12-02",
+  "rating": "PG-13",
+  "imdbId": "tt16995302",
+  "imdbRating": 6,
+  "duration": "1h 54m",
+  "genres": [
+    "Family",
+    "Comedy",
+    "Action",
+    "Fantasy"
+  ],
+  "director": "Adam Shankman",
+  "directorProfileUrl": "https://image.tmdb.org/t/p/w185/6Eu0BNd8rMuXaIXkF7nPD7qYYW2.jpg",
+  "cast": [
+    "Alan Ritchson",
+    "Arnold Schwarzenegger",
+    "Awkwafina",
+    "Michael Cyril Creighton",
+    "Liza Koshy",
+    "Kyle Mooney",
+    "Berkeley James",
+    "Jesmille Darbouze"
+  ],
+  "castMembers": [
+    {
+      "id": 64295,
+      "name": "Alan Ritchson",
+      "character": "Vance",
+      "profileUrl": "https://image.tmdb.org/t/p/w185/92YNEEpCyugkTzPprJwZpvVtvuK.jpg"
+    },
+    {
+      "id": 1100,
+      "name": "Arnold Schwarzenegger",
+      "character": "Kris / Santa",
+      "profileUrl": "https://image.tmdb.org/t/p/w185/4jM3vsHIEQVeNFifiTAUDVAmiUo.jpg"
+    },
+    {
+      "id": 1625558,
+      "name": "Awkwafina",
+      "character": "Swizzle",
+      "profileUrl": "https://image.tmdb.org/t/p/w185/l5AKkg3H1QhMuXmTTmq1EyjyiRb.jpg"
+    },
+    {
+      "id": 1325715,
+      "name": "Michael Cyril Creighton",
+      "character": "Tinker",
+      "profileUrl": "https://image.tmdb.org/t/p/w185/nQ5CDkwEpLoscUNKq2xbu0u1UvD.jpg"
+    },
+    {
+      "id": 1700631,
+      "name": "Liza Koshy",
+      "character": "JJ",
+      "profileUrl": "https://image.tmdb.org/t/p/w185/1Xs1DqpZTUCPyhHdjFhyFQaajg1.jpg"
+    },
+    {
+      "id": 1180698,
+      "name": "Kyle Mooney",
+      "character": "Vinny",
+      "profileUrl": "https://image.tmdb.org/t/p/w185/xywmFOt1OkUGa2Ex2YnmjI6gyd7.jpg"
+    },
+    {
+      "id": 4074551,
+      "name": "Berkeley James",
+      "character": "Emma",
+      "profileUrl": "https://image.tmdb.org/t/p/w185/9zbstt5C8lEMq148SutkTunxCDn.jpg"
+    },
+    {
+      "id": 1990646,
+      "name": "Jesmille Darbouze",
+      "character": "Penelope",
+      "profileUrl": "https://image.tmdb.org/t/p/w185/aGcliJHApiHwYkAH2pDTrwYldqE.jpg"
+    },
+    {
+      "id": 13636,
+      "name": "Jane Krakowski",
+      "character": "Self",
+      "profileUrl": "https://image.tmdb.org/t/p/w185/hT9IGSgsE8VoWllOTtxR9JAoiK.jpg"
+    },
+    {
+      "id": 83586,
+      "name": "Ken Jeong",
+      "character": "Tommy Choi",
+      "profileUrl": "https://image.tmdb.org/t/p/w185/dfuDZ2m2A8nBb0TdyeqmlPOobJA.jpg"
+    },
+    {
+      "id": 45566,
+      "name": "Roger Bart",
+      "character": "Nutcracker Director",
+      "profileUrl": "https://image.tmdb.org/t/p/w185/cliL3nZpi0di8wkNK9VBznd99lg.jpg"
+    },
+    {
+      "id": 20739,
+      "name": "Adam Shankman",
+      "character": "Voice of Frau Perchta (voice) / Donation Santa",
+      "profileUrl": "https://image.tmdb.org/t/p/w185/6Eu0BNd8rMuXaIXkF7nPD7qYYW2.jpg"
+    },
+    {
+      "id": 3159583,
+      "name": "Blair Ross",
+      "character": "Party Guest",
+      "profileUrl": "https://image.tmdb.org/t/p/w185/eQrfkb9FG55NYvh8FhtkIUYPAdp.jpg"
+    },
+    {
+      "id": 1343477,
+      "name": "Anita Sabherwal",
+      "character": "Party Guest",
+      "profileUrl": "https://image.tmdb.org/t/p/w185/qoqjnbPx8jPKqMfvKSBk74iqRtJ.jpg"
+    },
+    {
+      "id": 1228150,
+      "name": "Sara Gettelfinger",
+      "character": "Katarina Popov"
+    },
+    {
+      "id": 2594857,
+      "name": "Gabi Samels",
+      "character": "Party Waitress",
+      "profileUrl": "https://image.tmdb.org/t/p/w185/rh5GiTWE8zUzD8L49xpkwQh8gcA.jpg"
+    }
+  ],
+  "staffMembers": [
+    {
+      "id": 20739,
+      "name": "Adam Shankman",
+      "role": "Director",
+      "profileUrl": "https://image.tmdb.org/t/p/w185/6Eu0BNd8rMuXaIXkF7nPD7qYYW2.jpg"
+    },
+    {
+      "id": 1236676,
+      "name": "Allan Rice",
+      "role": "Writer"
+    },
+    {
+      "id": 4500,
+      "name": "John Debney",
+      "role": "Original Music Composer",
+      "profileUrl": "https://image.tmdb.org/t/p/w185/iUwBpunUEdknzkRpgAyodwIEh4n.jpg"
+    },
+    {
+      "id": 12033,
+      "name": "Jonathan Sela",
+      "role": "Director of Photography",
+      "profileUrl": "https://image.tmdb.org/t/p/w185/vjR46R01jK9XpmfLPmvgRr75b5p.jpg"
+    },
+    {
+      "id": 29206,
+      "name": "Garrett Grant",
+      "role": "Executive Producer"
+    },
+    {
+      "id": 20739,
+      "name": "Adam Shankman",
+      "role": "Executive Producer",
+      "profileUrl": "https://image.tmdb.org/t/p/w185/6Eu0BNd8rMuXaIXkF7nPD7qYYW2.jpg"
+    },
+    {
+      "id": 1514418,
+      "name": "Lawrence Grey",
+      "role": "Producer",
+      "profileUrl": "https://image.tmdb.org/t/p/w185/5lXFJqnI2JFLhbsilGmSUbYLBTp.jpg"
+    },
+    {
+      "id": 2022017,
+      "name": "Ben Everard",
+      "role": "Producer"
+    },
+    {
+      "id": 1354654,
+      "name": "Reg Tigerman",
+      "role": "Producer"
+    },
+    {
+      "id": 62212,
+      "name": "Dan Spilo",
+      "role": "Producer",
+      "profileUrl": "https://image.tmdb.org/t/p/w185/buwr5s1b2TZUMaEVV9Nd1SD9ROe.jpg"
+    }
+  ],
+  "posterUrl": "https://image.tmdb.org/t/p/w500/s5nq2q5tB9N0nUYsZE9LR1BuQw6.jpg",
+  "backdropUrl": "https://image.tmdb.org/t/p/original/zSF3Rp1n4NRwI0tn91WXBJQxnXa.jpg",
+  "logoUrl": "https://image.tmdb.org/t/p/w500/cxNapqIxbpCRssRJckLb9YnQ4LA.png",
+  "invertLogo": false,
+  "trailerId": "PEVkJHLq4rQ",
+  "sinhalaSubtitleStatus": "Available",
+  "subtitleTranslator": "Team CineAsia",
+  "synopsis": "When Santa's iconic red bag is stolen by a rogue elf with a grudge, Christmas is suddenly at risk. With his biggest night of the year fast-approaching, Santa recruits a thief from his 'Naughty List' who quickly assembles a crew of criminally skilled misfits - with a little help from elves and reindeer - to pull off the most unexpected heist of their lives.",
+  "highlights": [
+    {
+      "label": "Official Tagline",
+      "value": "\"Naughty, meet nice.\""
+    },
+    {
+      "label": "Production Scope",
+      "value": "1h 54m runtime • Released (EN)."
+    },
+    {
+      "label": "Audience Reception",
+      "value": "Rated 6.0/10 across 81 verified TMDB community votes."
+    }
+  ],
+  "gallery": [
+    {
+      "url": "https://image.tmdb.org/t/p/original/oxYK7kX7Vq9BaheUIJVHlap2Vfb.jpg",
+      "caption": "The Man with the Bag — Scene Still 1"
+    },
+    {
+      "url": "https://image.tmdb.org/t/p/original/zSF3Rp1n4NRwI0tn91WXBJQxnXa.jpg",
+      "caption": "The Man with the Bag — Scene Still 2"
+    },
+    {
+      "url": "https://image.tmdb.org/t/p/original/7SGz2lSS2JC2vIsoyfjX9ubYntD.jpg",
+      "caption": "The Man with the Bag — Scene Still 3"
+    },
+    {
+      "url": "https://image.tmdb.org/t/p/original/1YB8jAjC1EaYmmvc1aXB2BSYYih.jpg",
+      "caption": "The Man with the Bag — Scene Still 4"
+    },
+    {
+      "url": "https://image.tmdb.org/t/p/w500/s5nq2q5tB9N0nUYsZE9LR1BuQw6.jpg",
+      "caption": "The Man with the Bag — Official Theatrical Poster"
+    },
+    {
+      "url": "https://image.tmdb.org/t/p/w780/s5nq2q5tB9N0nUYsZE9LR1BuQw6.jpg",
+      "caption": "The Man with the Bag — Alternate Poster 1"
+    }
+  ],
+  "featured": false,
+  "trending": false,
+  "views": 18020,
+  "updatedAt": "2026-12-04T07:18:16.084Z"
+}
