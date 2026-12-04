@@ -1,0 +1,225 @@
+{
+  "id": "tmdb-movie-1078446",
+  "tmdbId": 1078446,
+  "mediaType": "movie",
+  "type": "movie",
+  "title": "Violent Night 2",
+  "year": 2026,
+  "releaseDate": "2026-12-02",
+  "rating": "PG-13",
+  "imdbId": "tt32432428",
+  "imdbRating": 6.7,
+  "duration": "1h 50m",
+  "genres": [
+    "Action",
+    "Comedy"
+  ],
+  "director": "Tommy Wirkola",
+  "directorProfileUrl": "https://image.tmdb.org/t/p/w185/lhvD0FltdzJqrI5xr5IN90nyh6f.jpg",
+  "cast": [
+    "David Harbour",
+    "Kristen Bell",
+    "Daniela Melchior",
+    "Jared Harris",
+    "Joe Pantoliano",
+    "Maxwell Jacob Friedman",
+    "Andrew Bachelor",
+    "Maggie Robertson"
+  ],
+  "castMembers": [
+    {
+      "id": 35029,
+      "name": "David Harbour",
+      "character": "Santa Claus",
+      "profileUrl": "https://image.tmdb.org/t/p/w185/qMFtMWlYVtFVyBoBhX5IoA5sN5a.jpg"
+    },
+    {
+      "id": 40462,
+      "name": "Kristen Bell",
+      "character": "Mrs. Claus",
+      "profileUrl": "https://image.tmdb.org/t/p/w185/rP74dJXl7EjinGM0shQtUOlH5s2.jpg"
+    },
+    {
+      "id": 1784612,
+      "name": "Daniela Melchior",
+      "character": "Erica",
+      "profileUrl": "https://image.tmdb.org/t/p/w185/wsKvisvBIGEgFvdxNHu9vRo6NKF.jpg"
+    },
+    {
+      "id": 15440,
+      "name": "Jared Harris",
+      "character": "Mason",
+      "profileUrl": "https://image.tmdb.org/t/p/w185/r9nIq0jPz1oBm4WwtlZhqlsX8p0.jpg"
+    },
+    {
+      "id": 532,
+      "name": "Joe Pantoliano",
+      "character": "Hartman",
+      "profileUrl": "https://image.tmdb.org/t/p/w185/3OHUI3nX4SYGGItDk3xqeIvWtIf.jpg"
+    },
+    {
+      "id": 2026155,
+      "name": "Maxwell Jacob Friedman",
+      "character": "Denny",
+      "profileUrl": "https://image.tmdb.org/t/p/w185/aeSCM8zH8ga8Wu7lPNTxur6FEZw.jpg"
+    },
+    {
+      "id": 1350469,
+      "name": "Andrew Bachelor",
+      "character": "Greg",
+      "profileUrl": "https://image.tmdb.org/t/p/w185/dReXjimiVOydELw2ASQwRcStkbo.jpg"
+    },
+    {
+      "id": 4327121,
+      "name": "Maggie Robertson",
+      "character": "Duff",
+      "profileUrl": "https://image.tmdb.org/t/p/w185/q4ZLrqW0pEoCJw8cC9zwdaiOHUN.jpg"
+    },
+    {
+      "id": 55616,
+      "name": "David Lawrence Brown",
+      "character": "Chief Burrowes",
+      "profileUrl": "https://image.tmdb.org/t/p/w185/aQEVuW5IWam68nWajc7ij6xTyoN.jpg"
+    },
+    {
+      "id": 2862934,
+      "name": "Sarah Luby",
+      "character": "Lexi",
+      "profileUrl": "https://image.tmdb.org/t/p/w185/AtrHWSVfZsgkugqsqgUZ34Skzsb.jpg"
+    },
+    {
+      "id": 5687969,
+      "name": "Samuel Clark",
+      "character": "Young Punk",
+      "profileUrl": "https://image.tmdb.org/t/p/w185/qXdgnWYvZMD0mKM77H9ej7VfhhW.jpg"
+    },
+    {
+      "id": 1331115,
+      "name": "Karl Thordarson",
+      "character": "Husband",
+      "profileUrl": "https://image.tmdb.org/t/p/w185/mtk166AEFslykiAyRZAbCPPkv1M.jpg"
+    },
+    {
+      "id": 3944659,
+      "name": "Ashton Cressman",
+      "character": "Walker",
+      "profileUrl": "https://image.tmdb.org/t/p/w185/9IDvgPAfss7mfMPe9TI7bPixd0M.jpg"
+    },
+    {
+      "id": 1224890,
+      "name": "David MacInnis",
+      "character": "Norwegian #1",
+      "profileUrl": "https://image.tmdb.org/t/p/w185/sIqdonn5NvUvJoWQbTWO7NDCgE3.jpg"
+    },
+    {
+      "id": 1747095,
+      "name": "Aidan Ritchie",
+      "character": "Norwegian #2"
+    }
+  ],
+  "staffMembers": [
+    {
+      "id": 76927,
+      "name": "Tommy Wirkola",
+      "role": "Director",
+      "profileUrl": "https://image.tmdb.org/t/p/w185/lhvD0FltdzJqrI5xr5IN90nyh6f.jpg"
+    },
+    {
+      "id": 63453,
+      "name": "Pat Casey",
+      "role": "Writer",
+      "profileUrl": "https://image.tmdb.org/t/p/w185/tAhWI0rojGBVf9ikPcCRCMRLzBu.jpg"
+    },
+    {
+      "id": 63449,
+      "name": "Josh Miller",
+      "role": "Writer",
+      "profileUrl": "https://image.tmdb.org/t/p/w185/k8nVhTH4AFQvN1uZrXMdNIv48bM.jpg"
+    },
+    {
+      "id": 1404094,
+      "name": "Dominic Lewis",
+      "role": "Original Music Composer",
+      "profileUrl": "https://image.tmdb.org/t/p/w185/8r3uR9LxtCG72l9JS4fjfVc3wdZ.jpg"
+    },
+    {
+      "id": 1412466,
+      "name": "Korey Budd",
+      "role": "Executive Producer"
+    },
+    {
+      "id": 1686001,
+      "name": "Matt Reilly",
+      "role": "Executive Producer"
+    },
+    {
+      "id": 2980660,
+      "name": "Tony Ducret",
+      "role": "Executive Producer"
+    },
+    {
+      "id": 40684,
+      "name": "David Leitch",
+      "role": "Producer",
+      "profileUrl": "https://image.tmdb.org/t/p/w185/aWDxGlWkFVhs80DQMEE5A7c7YBr.jpg"
+    },
+    {
+      "id": 1030590,
+      "name": "Kelly McCormick",
+      "role": "Producer",
+      "profileUrl": "https://image.tmdb.org/t/p/w185/vg6wi9jYG1rZsdm1nvJii4aO1xy.jpg"
+    }
+  ],
+  "posterUrl": "https://image.tmdb.org/t/p/w500/t0zYMWVgI04TaPfKRmsDWzHkwJ2.jpg",
+  "backdropUrl": "https://image.tmdb.org/t/p/original/1YOXsFT9UUZxs1R5j6RGjueI3G6.jpg",
+  "logoUrl": "https://image.tmdb.org/t/p/w500/pSgertcFBwVeF9ihdfhdbHueekz.png",
+  "invertLogo": false,
+  "trailerId": "FmM2giDwLAE",
+  "sinhalaSubtitleStatus": "Available",
+  "subtitleTranslator": "Team CineAsia",
+  "synopsis": "When Santa forgets the true meaning of Christmas, he finds himself in the heart of a lively mall community in desperate need of his help. Sapped of his magic, he’ll need another way to take on the goons threatening the mall, and time is running out. Santa has to rediscover his faith in goodness and call in some last-minute reinforcements from the one person no baddie wants to tangle with: Mrs. Claus.",
+  "highlights": [
+    {
+      "label": "Official Tagline",
+      "value": "\"...and to all a good fight.\""
+    },
+    {
+      "label": "Production Scope",
+      "value": "1h 50m runtime • Released (EN)."
+    },
+    {
+      "label": "Audience Reception",
+      "value": "Rated 6.7/10 across 12 verified TMDB community votes."
+    }
+  ],
+  "gallery": [
+    {
+      "url": "https://image.tmdb.org/t/p/original/hYwevWQFTbA7ZNbfTomd6bWpfBh.jpg",
+      "caption": "Violent Night 2 — Scene Still 1"
+    },
+    {
+      "url": "https://image.tmdb.org/t/p/original/1YOXsFT9UUZxs1R5j6RGjueI3G6.jpg",
+      "caption": "Violent Night 2 — Scene Still 2"
+    },
+    {
+      "url": "https://image.tmdb.org/t/p/original/78dChJs7doULSEhIiOvGUcXQRGU.jpg",
+      "caption": "Violent Night 2 — Scene Still 3"
+    },
+    {
+      "url": "https://image.tmdb.org/t/p/original/uvYnQE4I40J5vtj2acWYWSlv672.jpg",
+      "caption": "Violent Night 2 — Scene Still 4"
+    },
+    {
+      "url": "https://image.tmdb.org/t/p/w500/t0zYMWVgI04TaPfKRmsDWzHkwJ2.jpg",
+      "caption": "Violent Night 2 — Official Theatrical Poster"
+    },
+    {
+      "url": "https://image.tmdb.org/t/p/w780/cIyZfwZvjeXWsikxfDdDusDnGAC.jpg",
+      "caption": "Violent Night 2 — Alternate Poster 1"
+    }
+  ],
+  "featured": false,
+  "trending": false,
+  "views": 4780,
+  "updatedAt": "2026-12-04T01:55:38.190Z"
+}
