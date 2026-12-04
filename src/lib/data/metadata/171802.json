@@ -1,0 +1,160 @@
+{
+  "id": "tmdb-tv-171802",
+  "tmdbId": 171802,
+  "mediaType": "tv",
+  "type": "tv",
+  "title": "Blade Runner 2099",
+  "year": 2026,
+  "releaseDate": "2026-11-24",
+  "rating": "TV-MA",
+  "imdbId": "tt18224594",
+  "imdbRating": 6.2,
+  "imdbVotes": 12339,
+  "duration": "1 Season",
+  "genres": [
+    "Sci-Fi",
+    "Drama"
+  ],
+  "director": "Silka Luisa",
+  "cast": [
+    "Michelle Yeoh",
+    "Hunter Schafer",
+    "Dimitri Abold",
+    "Lewis Gribben"
+  ],
+  "castMembers": [
+    {
+      "id": 1620,
+      "name": "Michelle Yeoh",
+      "character": "Olwen Resch",
+      "profileUrl": "https://image.tmdb.org/t/p/w185/klATAW2KEfV2Glm5uhWAhJWt2ip.jpg"
+    },
+    {
+      "id": 2340180,
+      "name": "Hunter Schafer",
+      "character": "Cora",
+      "profileUrl": "https://image.tmdb.org/t/p/w185/AilBKow2NuvPBQbvGRx69RxKUBi.jpg"
+    },
+    {
+      "id": 2478417,
+      "name": "Dimitri Abold",
+      "character": "Bebeto Dawkins",
+      "profileUrl": "https://image.tmdb.org/t/p/w185/fkjrNLpVywV5y9hxOW1QwPaDGel.jpg"
+    },
+    {
+      "id": 2240655,
+      "name": "Lewis Gribben",
+      "character": "Elias",
+      "profileUrl": "https://image.tmdb.org/t/p/w185/EpYHJL9DlxVpPDMSwi2wFZwaBd.jpg"
+    }
+  ],
+  "staffMembers": [
+    {
+      "id": 2720614,
+      "name": "Silka Luisa",
+      "role": "Creator"
+    },
+    {
+      "id": 968471,
+      "name": "Leopold Ross",
+      "role": "Original Music Composer",
+      "profileUrl": "https://image.tmdb.org/t/p/w185/1RkgxbxmI9AyvfNsba3UJED73lW.jpg"
+    },
+    {
+      "id": 2720614,
+      "name": "Silka Luisa",
+      "role": "Executive Producer"
+    },
+    {
+      "id": 578,
+      "name": "Ridley Scott",
+      "role": "Executive Producer",
+      "profileUrl": "https://image.tmdb.org/t/p/w185/zABJmN9opmqD4orWl3KSdCaSo7Q.jpg"
+    },
+    {
+      "id": 47286,
+      "name": "Andrew A. Kosove",
+      "role": "Executive Producer",
+      "profileUrl": "https://image.tmdb.org/t/p/w185/kkH3S2KsRd3XSH91GpeQmr7Raq0.jpg"
+    },
+    {
+      "id": 47285,
+      "name": "Broderick Johnson",
+      "role": "Executive Producer",
+      "profileUrl": "https://image.tmdb.org/t/p/w185/lACnKu6Mxx5fGpWLt8qh0oevaQU.jpg"
+    },
+    {
+      "id": 1218831,
+      "name": "David W. Zucker",
+      "role": "Executive Producer"
+    },
+    {
+      "id": 1962333,
+      "name": "Clayton Krueger",
+      "role": "Executive Producer"
+    },
+    {
+      "id": 191937,
+      "name": "Michael Green",
+      "role": "Executive Producer",
+      "profileUrl": "https://image.tmdb.org/t/p/w185/imI2KBGCmeHrCNuCtf6o9qWCsuc.jpg"
+    },
+    {
+      "id": 2300967,
+      "name": "Ben Roberts",
+      "role": "Executive Producer"
+    }
+  ],
+  "posterUrl": "https://image.tmdb.org/t/p/w500/d8IKBDXQvj3d6clsjqydT4xcw14.jpg",
+  "backdropUrl": "https://image.tmdb.org/t/p/original/rACaCUxa8WAxkqdpZl0vGqBmIJg.jpg",
+  "logoUrl": "https://image.tmdb.org/t/p/w500/xrnSOdILRxW10kORaO0ynlEV4mm.png",
+  "invertLogo": false,
+  "trailerId": "1d4x_eSdqNc",
+  "sinhalaSubtitleStatus": "Available",
+  "subtitleTranslator": "Team CineAsia",
+  "synopsis": "Fifty years after the events of Blade Runner 2049, Los Angeles has been reborn, just not by humanity. Cora, a fugitive in a final bid to stop running, takes on one last identity: a Blade Runner. Forced to partner with Olwen, a Replicant days from dying, she hunts down a runaway hiding a truth that could collapse their fragile city.",
+  "highlights": [
+    {
+      "label": "Official Tagline",
+      "value": "\"Welcome to a future we no longer control.\""
+    },
+    {
+      "label": "Series Run",
+      "value": "1 Season • 8 Episodes (Ended)."
+    },
+    {
+      "label": "Audience Reception",
+      "value": "Rated 6.2/10 on IMDb across 12,339 IMDb votes."
+    }
+  ],
+  "gallery": [
+    {
+      "url": "https://image.tmdb.org/t/p/original/rACaCUxa8WAxkqdpZl0vGqBmIJg.jpg",
+      "caption": "Blade Runner 2099 — Scene Still 1"
+    },
+    {
+      "url": "https://image.tmdb.org/t/p/original/uOlIq21Rx0Sl7y39b1znTfQYGb7.jpg",
+      "caption": "Blade Runner 2099 — Scene Still 2"
+    },
+    {
+      "url": "https://image.tmdb.org/t/p/original/nuLUxzJ4bVVxafru5lgWfmcPOm7.jpg",
+      "caption": "Blade Runner 2099 — Scene Still 3"
+    },
+    {
+      "url": "https://image.tmdb.org/t/p/original/7UAUa3qQBtm7Z07d2BwiBPGBGbe.jpg",
+      "caption": "Blade Runner 2099 — Scene Still 4"
+    },
+    {
+      "url": "https://image.tmdb.org/t/p/w500/d8IKBDXQvj3d6clsjqydT4xcw14.jpg",
+      "caption": "Blade Runner 2099 — Official Theatrical Poster"
+    },
+    {
+      "url": "https://image.tmdb.org/t/p/w780/d8IKBDXQvj3d6clsjqydT4xcw14.jpg",
+      "caption": "Blade Runner 2099 — Alternate Poster 1"
+    }
+  ],
+  "featured": false,
+  "trending": false,
+  "views": 15742,
+  "updatedAt": "2026-12-04T16:07:54.093Z"
+}
