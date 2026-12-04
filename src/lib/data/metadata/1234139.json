@@ -1,0 +1,213 @@
+{
+  "id": "tmdb-movie-1234139",
+  "tmdbId": 1234139,
+  "mediaType": "movie",
+  "type": "movie",
+  "title": "Jailer 2",
+  "year": 2026,
+  "releaseDate": "2026-10-14",
+  "rating": "PG-13",
+  "imdbId": "tt33318732",
+  "imdbRating": 7.7,
+  "imdbVotes": 23221,
+  "duration": "2h 45m",
+  "genres": [
+    "Action",
+    "Comedy",
+    "Drama"
+  ],
+  "director": "Nelson",
+  "directorProfileUrl": "https://image.tmdb.org/t/p/w185/n0T7BQnWXPr4yhezpVzoqklxwTe.jpg",
+  "cast": [
+    "Rajinikanth",
+    "S. J. Suryah",
+    "Suraj Venjaramoodu",
+    "Ramya Krishnan",
+    "Vidya Balan",
+    "Namo Narayana",
+    "Yogi Babu",
+    "Mirnaa"
+  ],
+  "castMembers": [
+    {
+      "id": 91555,
+      "name": "Rajinikanth",
+      "character": "Muthuvel 'Tiger' Pandian",
+      "profileUrl": "https://image.tmdb.org/t/p/w185/cQBcrXqcQPfXOQfNfgO3slJM2xi.jpg"
+    },
+    {
+      "id": 292250,
+      "name": "S. J. Suryah",
+      "character": "Bodhi Kalpak",
+      "profileUrl": "https://image.tmdb.org/t/p/w185/7Q8510XwxPU1193cteaFQsiq2rv.jpg"
+    },
+    {
+      "id": 930731,
+      "name": "Suraj Venjaramoodu",
+      "character": "Dileep",
+      "profileUrl": "https://image.tmdb.org/t/p/w185/2FUs0wmR3eHBd8g4GVbCmhkUzeI.jpg"
+    },
+    {
+      "id": 141701,
+      "name": "Ramya Krishnan",
+      "character": "Vijayalakshmi 'Viji' Pandian",
+      "profileUrl": "https://image.tmdb.org/t/p/w185/7C1bj7z3XhqxjDIGoCs6MFJdSVa.jpg"
+    },
+    {
+      "id": 35068,
+      "name": "Vidya Balan",
+      "character": "Kantha Kalpak",
+      "profileUrl": "https://image.tmdb.org/t/p/w185/m4bnX5VQs2DfvQsLmfbKbBxUkC9.jpg"
+    },
+    {
+      "id": 583960,
+      "name": "Namo Narayana",
+      "character": "Moorthi",
+      "profileUrl": "https://image.tmdb.org/t/p/w185/jE3oslL16GYDBjmER7zkdeTVyK8.jpg"
+    },
+    {
+      "id": 1540764,
+      "name": "Yogi Babu",
+      "character": "Vimal",
+      "profileUrl": "https://image.tmdb.org/t/p/w185/4UMOPd8NqGfKp19VQHsnIzlSRUl.jpg"
+    },
+    {
+      "id": 1251828,
+      "name": "Mirnaa",
+      "character": "Swetha Pandian",
+      "profileUrl": "https://image.tmdb.org/t/p/w185/l4bmtLBuBPEE2Pg3qh5NTdmKFYP.jpg"
+    },
+    {
+      "id": 3590962,
+      "name": "Rithvik",
+      "character": "Rithvik 'Rithu' Pandian",
+      "profileUrl": "https://image.tmdb.org/t/p/w185/9j9GPeTCDcqBW5TMDoQwz30usT7.jpg"
+    },
+    {
+      "id": 2298643,
+      "name": "Hakkim Shajahan",
+      "character": "Sharva Kalpak",
+      "profileUrl": "https://image.tmdb.org/t/p/w185/reEowrr3Gw4vKFfVUOhIT4EM4Es.jpg"
+    },
+    {
+      "id": 1529105,
+      "name": "Jatin Sarna",
+      "character": "Ved Kalpak",
+      "profileUrl": "https://image.tmdb.org/t/p/w185/bnKqppKcRxSiEPiq2Fmbriibf5N.jpg"
+    },
+    {
+      "id": 85450,
+      "name": "Mithun Chakraborty",
+      "character": "Chakri Kalpak",
+      "profileUrl": "https://image.tmdb.org/t/p/w185/4z8c5YAe0TCkEZNHXWlKxNTD8sV.jpg"
+    },
+    {
+      "id": 591095,
+      "name": "Kottayam Nazeer",
+      "character": "Ameer",
+      "profileUrl": "https://image.tmdb.org/t/p/w185/vN0cHxgDIE5DKUeL2F0nmIhTIoZ.jpg"
+    },
+    {
+      "id": 1825223,
+      "name": "Anna Reshma Rajan",
+      "character": "Dileep's Wife",
+      "profileUrl": "https://image.tmdb.org/t/p/w185/6dJG4WqnAWuzdpfT1C7xerKvKxe.jpg"
+    },
+    {
+      "id": 1128068,
+      "name": "Bagavathi Perumal",
+      "character": "Bhaskar",
+      "profileUrl": "https://image.tmdb.org/t/p/w185/ixK5bTpLOIXc8oJVE1IVMzcJrB2.jpg"
+    },
+    {
+      "id": 1162629,
+      "name": "Sunil Sukhada",
+      "character": "Benjamin",
+      "profileUrl": "https://image.tmdb.org/t/p/w185/qgamc1v6ROT3zn6bSMs2vS6U7ht.jpg"
+    }
+  ],
+  "staffMembers": [
+    {
+      "id": 1378577,
+      "name": "Nelson",
+      "role": "Director",
+      "profileUrl": "https://image.tmdb.org/t/p/w185/n0T7BQnWXPr4yhezpVzoqklxwTe.jpg"
+    },
+    {
+      "id": 1378577,
+      "name": "Nelson",
+      "role": "Writer",
+      "profileUrl": "https://image.tmdb.org/t/p/w185/n0T7BQnWXPr4yhezpVzoqklxwTe.jpg"
+    },
+    {
+      "id": 1081464,
+      "name": "Anirudh Ravichander",
+      "role": "Original Music Composer",
+      "profileUrl": "https://image.tmdb.org/t/p/w185/xKvlrZpRaXkm2K2ZiXpqgrEedUU.jpg"
+    },
+    {
+      "id": 1540734,
+      "name": "Vijay Kartik Kannan",
+      "role": "Director of Photography",
+      "profileUrl": "https://image.tmdb.org/t/p/w185/qJkifKa9Ag4Y170WW5QtPSahGvC.jpg"
+    },
+    {
+      "id": 1666862,
+      "name": "Kalanithi Maran",
+      "role": "Producer",
+      "profileUrl": "https://image.tmdb.org/t/p/w185/7zMuusP8W6lEL94C0rqwOGCnd5.jpg"
+    }
+  ],
+  "posterUrl": "https://image.tmdb.org/t/p/w500/upwdEyhhYZ7pT2hD535fr2MGfpx.jpg",
+  "backdropUrl": "https://image.tmdb.org/t/p/original/uxGoKyTnXylK5M4z1hyyaWbmBV7.jpg",
+  "logoUrl": "https://image.tmdb.org/t/p/w500/u8hrzttxVgcoCbO8kNZDi0t21ZA.png",
+  "invertLogo": false,
+  "trailerId": "3vkHWYL2JmA",
+  "sinhalaSubtitleStatus": "Available",
+  "subtitleTranslator": "Team CineAsia",
+  "synopsis": "When a dangerous syndicate threatens his family, retired jailer Tiger Muthuvel Pandian goes undercover as a driver to battle enemies from the shadows.",
+  "highlights": [
+    {
+      "label": "Genre Profile",
+      "value": "Blends Action, Comedy, Drama storytelling."
+    },
+    {
+      "label": "Production Scope",
+      "value": "2h 45m runtime • Released (TA)."
+    },
+    {
+      "label": "Audience Reception",
+      "value": "Rated 7.7/10 on IMDb across 23,221 IMDb votes."
+    }
+  ],
+  "gallery": [
+    {
+      "url": "https://image.tmdb.org/t/p/original/uxGoKyTnXylK5M4z1hyyaWbmBV7.jpg",
+      "caption": "Jailer 2 — Scene Still 1"
+    },
+    {
+      "url": "https://image.tmdb.org/t/p/original/kq1RXPwt90xx8hVKmTv0Ee0H1Jc.jpg",
+      "caption": "Jailer 2 — Scene Still 2"
+    },
+    {
+      "url": "https://image.tmdb.org/t/p/original/gDWrAgh4sRWLdskok8FwBYrEfIw.jpg",
+      "caption": "Jailer 2 — Scene Still 3"
+    },
+    {
+      "url": "https://image.tmdb.org/t/p/original/m0ks2o59mOAz6WdCybJ5FAUNTOU.jpg",
+      "caption": "Jailer 2 — Scene Still 4"
+    },
+    {
+      "url": "https://image.tmdb.org/t/p/w500/upwdEyhhYZ7pT2hD535fr2MGfpx.jpg",
+      "caption": "Jailer 2 — Official Theatrical Poster"
+    },
+    {
+      "url": "https://image.tmdb.org/t/p/w780/3Zgr2ksOrehFTzjSKNADvU37CCZ.jpg",
+      "caption": "Jailer 2 — Alternate Poster 1"
+    }
+  ],
+  "featured": false,
+  "trending": false,
+  "views": 3916,
+  "updatedAt": "2026-12-04T05:42:06.045Z"
+}
