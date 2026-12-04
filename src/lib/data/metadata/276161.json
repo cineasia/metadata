@@ -1,0 +1,152 @@
+{
+  "id": "tmdb-tv-276161",
+  "tmdbId": 276161,
+  "mediaType": "tv",
+  "type": "tv",
+  "title": "Teach You a Lesson",
+  "year": 2026,
+  "releaseDate": "2026-06-05",
+  "rating": "TV-MA",
+  "imdbId": "tt34809853",
+  "imdbRating": 8.4,
+  "imdbVotes": 23116,
+  "duration": "1 Season",
+  "genres": [
+    "Action",
+    "Drama",
+    "Comedy"
+  ],
+  "director": "Chae Yong-taek",
+  "directorProfileUrl": "https://image.tmdb.org/t/p/w185/9yNq77bzQaxdBsLDBwzf7LEnn8P.jpg",
+  "cast": [
+    "Kim Moo-yul",
+    "Lee Sung-min",
+    "Jin Ki-joo",
+    "P.O"
+  ],
+  "castMembers": [
+    {
+      "id": 84788,
+      "name": "Kim Moo-yul",
+      "character": "Na Hwa-jin",
+      "profileUrl": "https://image.tmdb.org/t/p/w185/wLuVca9icDLjUkOG84IlEmfP52b.jpg"
+    },
+    {
+      "id": 141548,
+      "name": "Lee Sung-min",
+      "character": "Choi Kang-seok",
+      "profileUrl": "https://image.tmdb.org/t/p/w185/p71yyyIQmHbrOZHU2lphMvjlVIk.jpg"
+    },
+    {
+      "id": 1564175,
+      "name": "Jin Ki-joo",
+      "character": "Im Han-rim",
+      "profileUrl": "https://image.tmdb.org/t/p/w185/xwhR8nrFKxalOjmADxJPTouxE0g.jpg"
+    },
+    {
+      "id": 1878886,
+      "name": "P.O",
+      "character": "Bong Geun-dae",
+      "profileUrl": "https://image.tmdb.org/t/p/w185/rg2fuaF8yRmKBgyGWdpvEmtCBmU.jpg"
+    }
+  ],
+  "staffMembers": [
+    {
+      "id": 2932270,
+      "name": "Chae Yong-taek",
+      "role": "Creator",
+      "profileUrl": "https://image.tmdb.org/t/p/w185/9yNq77bzQaxdBsLDBwzf7LEnn8P.jpg"
+    },
+    {
+      "id": 5182347,
+      "name": "Han Ga-ram",
+      "role": "Creator",
+      "profileUrl": "https://image.tmdb.org/t/p/w185/itCvVFRePlQmg5svBMX1F85mpfR.jpg"
+    },
+    {
+      "id": 1856374,
+      "name": "Hong Jong-chan",
+      "role": "Director",
+      "profileUrl": "https://image.tmdb.org/t/p/w185/uOFfEaWRxrlWcefcmZP1tBv15Mh.jpg"
+    },
+    {
+      "id": 1296091,
+      "name": "Lee Nam-kyu",
+      "role": "Screenplay",
+      "profileUrl": "https://image.tmdb.org/t/p/w185/xRyEwXszGWKL3L00i7nIz1Vs81q.jpg"
+    },
+    {
+      "id": 4305953,
+      "name": "Kim Da-hee",
+      "role": "Screenplay"
+    },
+    {
+      "id": 6289594,
+      "name": "Moon Jong-ho",
+      "role": "Screenplay"
+    },
+    {
+      "id": 1299507,
+      "name": "Kim Tae-seong",
+      "role": "Original Music Composer",
+      "profileUrl": "https://image.tmdb.org/t/p/w185/xhgqPP53RXquNeqcZA3CcfhZsn9.jpg"
+    },
+    {
+      "id": 1294063,
+      "name": "Yun Ju-hwan",
+      "role": "Director of Photography"
+    }
+  ],
+  "posterUrl": "https://image.tmdb.org/t/p/w500/fMECSPrTmRClSViMsXFYmiYIcWP.jpg",
+  "backdropUrl": "https://image.tmdb.org/t/p/original/sGitHICLzIQQBiwE67lZLy6W67u.jpg",
+  "logoUrl": "https://image.tmdb.org/t/p/w500/vWwzp7VAGikY94f9KlEQtNrcIzS.png",
+  "invertLogo": false,
+  "trailerId": "LdezlX84py0",
+  "sinhalaSubtitleStatus": "Available",
+  "subtitleTranslator": "Team CineAsia",
+  "synopsis": "An inspector from the Educational Rights Protection Bureau (ERPB) who is authorized by the government to use physical intervention and unconventional methods to discipline delinquent students and reform the educational system.",
+  "highlights": [
+    {
+      "label": "Official Tagline",
+      "value": "\"Let us protect you!\""
+    },
+    {
+      "label": "Series Run",
+      "value": "1 Season • 10 Episodes (Ended)."
+    },
+    {
+      "label": "Audience Reception",
+      "value": "Rated 8.4/10 on IMDb across 23,116 IMDb votes."
+    }
+  ],
+  "gallery": [
+    {
+      "url": "https://image.tmdb.org/t/p/original/sGitHICLzIQQBiwE67lZLy6W67u.jpg",
+      "caption": "Teach You a Lesson — Scene Still 1"
+    },
+    {
+      "url": "https://image.tmdb.org/t/p/original/vyG93jhmPL7tBIhRtCLa5mdBKob.jpg",
+      "caption": "Teach You a Lesson — Scene Still 2"
+    },
+    {
+      "url": "https://image.tmdb.org/t/p/original/fOV6dJGG6EghbeXkU7RVQpDhFyp.jpg",
+      "caption": "Teach You a Lesson — Scene Still 3"
+    },
+    {
+      "url": "https://image.tmdb.org/t/p/original/59RxNAp2OOQu01OQM1rjkdNECT8.jpg",
+      "caption": "Teach You a Lesson — Scene Still 4"
+    },
+    {
+      "url": "https://image.tmdb.org/t/p/w500/fMECSPrTmRClSViMsXFYmiYIcWP.jpg",
+      "caption": "Teach You a Lesson — Official Theatrical Poster"
+    },
+    {
+      "url": "https://image.tmdb.org/t/p/w780/fMECSPrTmRClSViMsXFYmiYIcWP.jpg",
+      "caption": "Teach You a Lesson — Alternate Poster 1"
+    }
+  ],
+  "featured": false,
+  "trending": false,
+  "views": 3671,
+  "updatedAt": "2026-12-04T08:27:16.721Z"
+}
