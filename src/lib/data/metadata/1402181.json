@@ -169,7 +169,7 @@
   "backdropUrl": "https://image.tmdb.org/t/p/original/vSZYVmxI810mMdDMCfksI0ZRNVN.jpg",
   "logoUrl": "https://image.tmdb.org/t/p/w500/1163bJ32ptjPVyZo7hgnvAQQhBP.png",
   "invertLogo": false,
-  "trailerId": "",
+  "trailerId": "_nuRAflabx8",
   "sinhalaSubtitleStatus": "Available",
   "subtitleTranslator": "Team CineAsia",
   "quality": "1080p Full HD",
@@ -217,5 +217,5 @@
   "featured": false,
   "trending": false,
   "views": 4193,
-  "updatedAt": "2026-12-04T05:33:12.290Z"
+  "updatedAt": "2026-12-04T05:36:06.972Z"
 }
