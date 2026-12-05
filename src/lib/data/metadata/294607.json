@@ -1,0 +1,163 @@
+{
+  "id": "tmdb-tv-294607",
+  "tmdbId": 294607,
+  "mediaType": "tv",
+  "type": "tv",
+  "title": "Trinity",
+  "year": 2026,
+  "releaseDate": "2026-12-01",
+  "rating": "TV-MA",
+  "imdbId": "tt37433759",
+  "imdbRating": 5,
+  "imdbVotes": 1909,
+  "duration": "1 Season",
+  "genres": [
+    "War",
+    "Drama",
+    "Crime"
+  ],
+  "director": "Jed Mercurio",
+  "directorProfileUrl": "https://image.tmdb.org/t/p/w185/odQB8KQxGw59NSkJYIy96B9vzUj.jpg",
+  "cast": [
+    "Gugu Mbatha-Raw",
+    "Richard Madden",
+    "J. D. Pardo",
+    "Marcia Gay Harden"
+  ],
+  "castMembers": [
+    {
+      "id": 1216606,
+      "name": "Gugu Mbatha-Raw",
+      "character": "Commander Katherine Decker",
+      "profileUrl": "https://image.tmdb.org/t/p/w185/sHAnv0kw5JHzWBOP7gAezwqgl8J.jpg"
+    },
+    {
+      "id": 512991,
+      "name": "Richard Madden",
+      "character": "Secretary of Defense Webb Preston",
+      "profileUrl": "https://image.tmdb.org/t/p/w185/9QQFfVZ6PLe3WVmOL56wGNOnbGL.jpg"
+    },
+    {
+      "id": 81391,
+      "name": "J. D. Pardo",
+      "character": "Tom Reyes",
+      "profileUrl": "https://image.tmdb.org/t/p/w185/uS616imhPsa4kt8veloLGQffx6f.jpg"
+    },
+    {
+      "id": 4726,
+      "name": "Marcia Gay Harden",
+      "character": "Margaret Vandenburg",
+      "profileUrl": "https://image.tmdb.org/t/p/w185/5vxcHIHABJxqhweAsTiXVOhT4SE.jpg"
+    }
+  ],
+  "staffMembers": [
+    {
+      "id": 30076,
+      "name": "Jed Mercurio",
+      "role": "Creator",
+      "profileUrl": "https://image.tmdb.org/t/p/w185/odQB8KQxGw59NSkJYIy96B9vzUj.jpg"
+    },
+    {
+      "id": 1090864,
+      "name": "Sean Callery",
+      "role": "Original Music Composer"
+    },
+    {
+      "id": 2123788,
+      "name": "Sara Barone",
+      "role": "Original Music Composer"
+    },
+    {
+      "id": 30076,
+      "name": "Jed Mercurio",
+      "role": "Executive Producer",
+      "profileUrl": "https://image.tmdb.org/t/p/w185/odQB8KQxGw59NSkJYIy96B9vzUj.jpg"
+    },
+    {
+      "id": 197567,
+      "name": "Jimmy Mulville",
+      "role": "Executive Producer",
+      "profileUrl": "https://image.tmdb.org/t/p/w185/oa6lq7HV5VSjB04kY0bc6Ffkxs4.jpg"
+    },
+    {
+      "id": 1371443,
+      "name": "Wendy Mericle",
+      "role": "Executive Producer",
+      "profileUrl": "https://image.tmdb.org/t/p/w185/lYcnwMVlpTEJR9bVEdxCI5hqYHi.jpg"
+    },
+    {
+      "id": 3898969,
+      "name": "Bradley Gardner",
+      "role": "Executive Producer"
+    },
+    {
+      "id": 84931,
+      "name": "Michael Cuesta",
+      "role": "Executive Producer",
+      "profileUrl": "https://image.tmdb.org/t/p/w185/6P49lCnJAj8koyUCgiXfe2ZxeBc.jpg"
+    },
+    {
+      "id": 1841563,
+      "name": "Matt Fennell",
+      "role": "Producer",
+      "profileUrl": "https://image.tmdb.org/t/p/w185/8JjiTwwTqS6At0MMTe7IzXG0rIs.jpg"
+    },
+    {
+      "id": 2651642,
+      "name": "Emanuel Fidalgo",
+      "role": "Producer"
+    }
+  ],
+  "posterUrl": "https://image.tmdb.org/t/p/w500/d5n8wccPZ9UVr4Qx8SpYvXCER4R.jpg",
+  "backdropUrl": "https://image.tmdb.org/t/p/original/mlOTB1YfrXxDBxlZLwJWF5CG1GM.jpg",
+  "logoUrl": "https://image.tmdb.org/t/p/w500/sPehxroMGCSpcaGJbMgZCe7uCrA.png",
+  "invertLogo": false,
+  "trailerId": "oMeVvhr7GZw",
+  "sinhalaSubtitleStatus": "Available",
+  "subtitleTranslator": "Team CineAsia",
+  "synopsis": "A heroic naval officer's newfound connection to the secretary of defense leads her to uncover a trail of secrets that may tie him to a global threat.",
+  "highlights": [
+    {
+      "label": "Genre Profile",
+      "value": "Blends War, Drama, Crime storytelling."
+    },
+    {
+      "label": "Series Run",
+      "value": "1 Season • 7 Episodes (Returning Series)."
+    },
+    {
+      "label": "Audience Reception",
+      "value": "Rated 5.0/10 on IMDb across 1,909 IMDb votes."
+    }
+  ],
+  "gallery": [
+    {
+      "url": "https://image.tmdb.org/t/p/original/mlOTB1YfrXxDBxlZLwJWF5CG1GM.jpg",
+      "caption": "Trinity — Scene Still 1"
+    },
+    {
+      "url": "https://image.tmdb.org/t/p/original/d6t09reR7JH0EUQfACa2846REo8.jpg",
+      "caption": "Trinity — Scene Still 2"
+    },
+    {
+      "url": "https://image.tmdb.org/t/p/original/k2wfgfa1pAfegSnbGObFuibLIZH.jpg",
+      "caption": "Trinity — Scene Still 3"
+    },
+    {
+      "url": "https://image.tmdb.org/t/p/original/lyYLcT34iNaLZgcDFXptnmsfKxw.jpg",
+      "caption": "Trinity — Scene Still 4"
+    },
+    {
+      "url": "https://image.tmdb.org/t/p/w500/d5n8wccPZ9UVr4Qx8SpYvXCER4R.jpg",
+      "caption": "Trinity — Official Theatrical Poster"
+    },
+    {
+      "url": "https://image.tmdb.org/t/p/w780/d5n8wccPZ9UVr4Qx8SpYvXCER4R.jpg",
+      "caption": "Trinity — Alternate Poster 1"
+    }
+  ],
+  "featured": false,
+  "trending": false,
+  "views": 11537,
+  "updatedAt": "2026-12-05T01:23:43.941Z"
+}
