@@ -1,0 +1,193 @@
+{
+  "id": "tmdb-tv-73223",
+  "tmdbId": 73223,
+  "mediaType": "tv",
+  "type": "anime",
+  "title": "Black Clover",
+  "year": 2017,
+  "releaseDate": "2017-10-03",
+  "rating": "TV-MA",
+  "imdbId": "tt7441658",
+  "imdbRating": 8.3,
+  "imdbVotes": 71041,
+  "duration": "2 Seasons",
+  "genres": [
+    "Animation",
+    "Action",
+    "Sci-Fi"
+  ],
+  "director": "Series Creator",
+  "cast": [
+    "Gakuto Kajiwara",
+    "Nobunaga Shimazaki",
+    "Kana Yuuki",
+    "Junichi Suwabe",
+    "Genki Muro",
+    "Ayumu Murase",
+    "Jun Fukuyama",
+    "Satoshi Hino"
+  ],
+  "castMembers": [
+    {
+      "id": 1919881,
+      "name": "Gakuto Kajiwara",
+      "character": "Asta (voice)",
+      "profileUrl": "https://image.tmdb.org/t/p/w185/kUer38jXf7vTD2TGGxJMZVYL5Te.jpg"
+    },
+    {
+      "id": 1210634,
+      "name": "Nobunaga Shimazaki",
+      "character": "Yuno (voice)",
+      "profileUrl": "https://image.tmdb.org/t/p/w185/qke5rZusHsjSlvB0NKlJ5dQF5D.jpg"
+    },
+    {
+      "id": 1919889,
+      "name": "Kana Yuuki",
+      "character": "Noelle Silva (voice)",
+      "profileUrl": "https://image.tmdb.org/t/p/w185/gnKY83EbfaJWi1y47dgOtiRegAK.jpg"
+    },
+    {
+      "id": 9721,
+      "name": "Junichi Suwabe",
+      "character": "Yami Sukehiro (voice)",
+      "profileUrl": "https://image.tmdb.org/t/p/w185/4S7c3n3r07A83HvkLrnWZGVhiHg.jpg"
+    },
+    {
+      "id": 1324588,
+      "name": "Genki Muro",
+      "character": "Magna Swing (voice)",
+      "profileUrl": "https://image.tmdb.org/t/p/w185/6YF881kJuP2HaSb5PXRO4hWTZA.jpg"
+    },
+    {
+      "id": 1325230,
+      "name": "Ayumu Murase",
+      "character": "Luck Voltia (voice)",
+      "profileUrl": "https://image.tmdb.org/t/p/w185/3aGM6KpcCIEKOXP9510tzaKc8uw.jpg"
+    },
+    {
+      "id": 131563,
+      "name": "Jun Fukuyama",
+      "character": "Finral Roulacase (voice)",
+      "profileUrl": "https://image.tmdb.org/t/p/w185/eT9eloyIaIkTvTqMmpcsAleP2hM.jpg"
+    },
+    {
+      "id": 224413,
+      "name": "Satoshi Hino",
+      "character": "Gauche Adlai (voice)",
+      "profileUrl": "https://image.tmdb.org/t/p/w185/8ZJIiwIVF2zDyyFr7oXewj0eEuu.jpg"
+    },
+    {
+      "id": 1301491,
+      "name": "Kiyono Yasuno",
+      "character": "Charmy Papittoson (voice)",
+      "profileUrl": "https://image.tmdb.org/t/p/w185/n9TvLOSIqi6Pi4GlvH3fddNNsEG.jpg"
+    },
+    {
+      "id": 24651,
+      "name": "Nana Mizuki",
+      "character": "Vanessa Enoteca (voice)",
+      "profileUrl": "https://image.tmdb.org/t/p/w185/rQBo7HyjTIqeB7hIofb7uJFhiVs.jpg"
+    },
+    {
+      "id": 1795137,
+      "name": "Minami Takahashi",
+      "character": "Grey (voice)",
+      "profileUrl": "https://image.tmdb.org/t/p/w185/9SRX6yrHGtGEJxcnLyGFhOZkXSH.jpg"
+    },
+    {
+      "id": 2318578,
+      "name": "Masayuki Akasaka",
+      "character": "Grey, Transformed (voice)",
+      "profileUrl": "https://image.tmdb.org/t/p/w185/bl7NzF6LzE2CrIr4gB06YCmeLJM.jpg"
+    },
+    {
+      "id": 1264226,
+      "name": "Kenichirou Matsuda",
+      "character": "Gordon Agrippa (voice)",
+      "profileUrl": "https://image.tmdb.org/t/p/w185/YCEXgyl763zg62qhsjhWHRzGkL.jpg"
+    },
+    {
+      "id": 122726,
+      "name": "Hikaru Midorikawa",
+      "character": "Zora Ideale (voice)",
+      "profileUrl": "https://image.tmdb.org/t/p/w185/pvzfUDE9UruEhRBrONVFk83o6Zh.jpg"
+    },
+    {
+      "id": 222350,
+      "name": "Takuma Terashima",
+      "character": "Klaus Lunette (voice)",
+      "profileUrl": "https://image.tmdb.org/t/p/w185/n5uCihb318AzQCT9gieMlI2ueYL.jpg"
+    },
+    {
+      "id": 1517175,
+      "name": "Asuka Nishi",
+      "character": "Mimosa Vermillion (voice)",
+      "profileUrl": "https://image.tmdb.org/t/p/w185/lmwim3ioUuvGCH93kJFth5BXxbi.jpg"
+    }
+  ],
+  "staffMembers": [
+    {
+      "id": 2022611,
+      "name": "Minako Seki",
+      "role": "Original Music Composer"
+    },
+    {
+      "id": 1544696,
+      "name": "Keisuke Nozawa",
+      "role": "Director of Photography"
+    }
+  ],
+  "posterUrl": "https://image.tmdb.org/t/p/w500/uZUtoVChBGhNj9OfrM2LYpwBm8E.jpg",
+  "backdropUrl": "https://image.tmdb.org/t/p/original/AsaEmDMgrt9MCCTXxUzY9PtFZko.jpg",
+  "logoUrl": "https://image.tmdb.org/t/p/w500/j9ZZ7WV5pwLLXbbebyGdMUxbqrc.png",
+  "invertLogo": false,
+  "trailerId": "QwNWY6z93O4",
+  "sinhalaSubtitleStatus": "Available",
+  "subtitleTranslator": "Team CineAsia",
+  "synopsis": "Asta and Yuno are two orphans who want the same thing: to become the Wizard King. Locked in a friendly rivalry, they work hard towards their goal. While Yuno excels at magic, Asta has a problem uncommon in this world: he has no powers! But, on the day they receive their grimoires, they surprise everyone. To reach their goal, they’ll each find their own path to greatness—with or without magic.",
+  "englishOverview": "Asta and Yuno are two orphans who want the same thing: to become the Wizard King. Locked in a friendly rivalry, they work hard towards their goal. While Yuno excels at magic, Asta has a problem uncommon in this world: he has no powers! But, on the day they receive their grimoires, they surprise everyone. To reach their goal, they’ll each find their own path to greatness—with or without magic.",
+  "highlights": [
+    {
+      "label": "Genre Profile",
+      "value": "Blends Animation, Action, Sci-Fi storytelling."
+    },
+    {
+      "label": "Series Run",
+      "value": "2 Seasons • 196 Episodes (Returning Series)."
+    },
+    {
+      "label": "Audience Reception",
+      "value": "Rated 8.3/10 on IMDb across 71,041 IMDb votes."
+    }
+  ],
+  "gallery": [
+    {
+      "url": "https://image.tmdb.org/t/p/original/mNadS5wd6Co7rUsWWY7jXUkYoP1.jpg",
+      "caption": "Black Clover — Scene Still 1"
+    },
+    {
+      "url": "https://image.tmdb.org/t/p/original/AsaEmDMgrt9MCCTXxUzY9PtFZko.jpg",
+      "caption": "Black Clover — Scene Still 2"
+    },
+    {
+      "url": "https://image.tmdb.org/t/p/original/AgdCexenwV8pVNkw9zuDffgJKFp.jpg",
+      "caption": "Black Clover — Scene Still 3"
+    },
+    {
+      "url": "https://image.tmdb.org/t/p/original/7bGvtyA2m16jcCTCdhoiiFF7ibe.jpg",
+      "caption": "Black Clover — Scene Still 4"
+    },
+    {
+      "url": "https://image.tmdb.org/t/p/w500/uZUtoVChBGhNj9OfrM2LYpwBm8E.jpg",
+      "caption": "Black Clover — Official Theatrical Poster"
+    },
+    {
+      "url": "https://image.tmdb.org/t/p/w780/uZUtoVChBGhNj9OfrM2LYpwBm8E.jpg",
+      "caption": "Black Clover — Alternate Poster 1"
+    }
+  ],
+  "featured": false,
+  "trending": false,
+  "views": 5165,
+  "updatedAt": "2026-12-05T16:39:03.691Z"
+}
