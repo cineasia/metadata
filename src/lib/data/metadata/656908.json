@@ -1,0 +1,234 @@
+{
+  "id": "tmdb-movie-656908",
+  "tmdbId": 656908,
+  "mediaType": "movie",
+  "type": "movie",
+  "title": "Ramayana: Rise of a Legend",
+  "year": 2026,
+  "releaseDate": "2026-11-05",
+  "rating": "PG-13",
+  "imdbId": "tt27988879",
+  "imdbRating": 8.2,
+  "imdbVotes": 47288,
+  "duration": "3h 13m",
+  "genres": [
+    "Action",
+    "Adventure",
+    "Drama"
+  ],
+  "director": "Nitesh Tiwari",
+  "directorProfileUrl": "https://image.tmdb.org/t/p/w185/h80yPI8rDKlUk29dWFFl6Is8J0P.jpg",
+  "cast": [
+    "Ranbir Kapoor",
+    "Yash",
+    "Sai Pallavi",
+    "Ravi Dubey",
+    "Arun Govil",
+    "Shobana",
+    "Lara Dutta",
+    "Rakul Preet Singh"
+  ],
+  "castMembers": [
+    {
+      "id": 85034,
+      "name": "Ranbir Kapoor",
+      "character": "Rama / Parashurama",
+      "profileUrl": "https://image.tmdb.org/t/p/w185/ymYNHV9luwgyrw17NXHqbOWTQkg.jpg"
+    },
+    {
+      "id": 1293681,
+      "name": "Yash",
+      "character": "Dashanan Ravana",
+      "profileUrl": "https://image.tmdb.org/t/p/w185/es8St0vl9otL1XAAZJKYmNpL3Wy.jpg"
+    },
+    {
+      "id": 1473119,
+      "name": "Sai Pallavi",
+      "character": "Sita",
+      "profileUrl": "https://image.tmdb.org/t/p/w185/qAPdGKUIUEzLibdgVCey7oKvvME.jpg"
+    },
+    {
+      "id": 1252841,
+      "name": "Ravi Dubey",
+      "character": "Lakshmana",
+      "profileUrl": "https://image.tmdb.org/t/p/w185/dUhZ0E8nchBkjYV0okWfj4BLxy2.jpg"
+    },
+    {
+      "id": 1228593,
+      "name": "Arun Govil",
+      "character": "King Dashrath",
+      "profileUrl": "https://image.tmdb.org/t/p/w185/xgefRNWurCiwyLSlpnDGgfMIF7H.jpg"
+    },
+    {
+      "id": 110298,
+      "name": "Shobana",
+      "character": "Kaikesi",
+      "profileUrl": "https://image.tmdb.org/t/p/w185/t6niRFC3xCV6hJSuyC9ACWLSVXu.jpg"
+    },
+    {
+      "id": 55063,
+      "name": "Lara Dutta",
+      "character": "Kaikeyi",
+      "profileUrl": "https://image.tmdb.org/t/p/w185/tt0qUlMx7tlDa8XyhBm6OQPurG0.jpg"
+    },
+    {
+      "id": 1143308,
+      "name": "Rakul Preet Singh",
+      "character": "Surpanakha",
+      "profileUrl": "https://image.tmdb.org/t/p/w185/4n4MmOFNyxKc4qMfzyapglvDDlF.jpg"
+    },
+    {
+      "id": 85668,
+      "name": "Vivek Oberoi",
+      "character": "Vidyutjihva",
+      "profileUrl": "https://image.tmdb.org/t/p/w185/60T3Q8CsxF4kF6RIHZ1yis2Q0wA.jpg"
+    },
+    {
+      "id": 1682080,
+      "name": "Adinath Kothare",
+      "character": "Bharata",
+      "profileUrl": "https://image.tmdb.org/t/p/w185/mqvDNAFiy2kkFZZUJCyIgM46nm1.jpg"
+    },
+    {
+      "id": 5567248,
+      "name": "Nitish Sharma",
+      "character": "Shatrughna",
+      "profileUrl": "https://image.tmdb.org/t/p/w185/rOJuahpVwaRt3caFjC5jGUC0M5S.jpg"
+    },
+    {
+      "id": 1255589,
+      "name": "Indira Krishnan",
+      "character": "Kaushalya",
+      "profileUrl": "https://image.tmdb.org/t/p/w185/fbN5eUSX9UjizTfotFh8Ka6NyqV.jpg"
+    },
+    {
+      "id": 1246534,
+      "name": "Sonal Jha",
+      "character": "Sumitra",
+      "profileUrl": "https://image.tmdb.org/t/p/w185/buTWA0SHsB9ZQwBrgSxotNle0Rf.jpg"
+    },
+    {
+      "id": 113809,
+      "name": "Kajal Aggarwal",
+      "character": "Mandodari",
+      "profileUrl": "https://image.tmdb.org/t/p/w185/wDzYjnDRNzyigCPBEwc9gf1hZ0Q.jpg"
+    },
+    {
+      "id": 6217,
+      "name": "Anupam Kher",
+      "character": "Jatayu (voice)",
+      "profileUrl": "https://image.tmdb.org/t/p/w185/kgU5Ap1Kf9RnicB5DMcXEZqed2f.jpg"
+    },
+    {
+      "id": 1103227,
+      "name": "Harish Uthaman",
+      "character": "Vibhishana",
+      "profileUrl": "https://image.tmdb.org/t/p/w185/eR3Ua6CxacxPnfUijasCEKhNqAt.jpg"
+    }
+  ],
+  "staffMembers": [
+    {
+      "id": 1042010,
+      "name": "Nitesh Tiwari",
+      "role": "Director",
+      "profileUrl": "https://image.tmdb.org/t/p/w185/h80yPI8rDKlUk29dWFFl6Is8J0P.jpg"
+    },
+    {
+      "id": 85443,
+      "name": "Shridhar Raghavan",
+      "role": "Screenplay"
+    },
+    {
+      "id": 1042010,
+      "name": "Nitesh Tiwari",
+      "role": "Screenplay",
+      "profileUrl": "https://image.tmdb.org/t/p/w185/h80yPI8rDKlUk29dWFFl6Is8J0P.jpg"
+    },
+    {
+      "id": 1323093,
+      "name": "Valmiki",
+      "role": "Original Story",
+      "profileUrl": "https://image.tmdb.org/t/p/w185/kL3uA1dMmQmXX9atSV8pv4rK0PH.jpg"
+    },
+    {
+      "id": 947,
+      "name": "Hans Zimmer",
+      "role": "Original Music Composer",
+      "profileUrl": "https://image.tmdb.org/t/p/w185/tpQnDeHY15szIXvpnhlprufz4d.jpg"
+    },
+    {
+      "id": 5288,
+      "name": "A.R. Rahman",
+      "role": "Original Music Composer",
+      "profileUrl": "https://image.tmdb.org/t/p/w185/3po8IwdtONY72BuXr7ZhZZ0ugxQ.jpg"
+    },
+    {
+      "id": 1756104,
+      "name": "Pankaj Kumar",
+      "role": "Director of Photography"
+    },
+    {
+      "id": 1431944,
+      "name": "Mahesh Limaye",
+      "role": "Director of Photography"
+    },
+    {
+      "id": 3348438,
+      "name": "Namit Malhotra",
+      "role": "Producer",
+      "profileUrl": "https://image.tmdb.org/t/p/w185/uAMUDrZlkSruuSnXcdO9K5Mf6xU.jpg"
+    }
+  ],
+  "posterUrl": "https://image.tmdb.org/t/p/w500/vBQ7wks68OhJKlb3RnXSl2yXBXK.jpg",
+  "backdropUrl": "https://image.tmdb.org/t/p/original/prbMZ3DPf8taS6JYQd6igPnm2mA.jpg",
+  "logoUrl": "https://image.tmdb.org/t/p/w500/xsMGmNELfdLQrzbCcgaGgbBYv7B.png",
+  "invertLogo": false,
+  "trailerId": "AYkPRN874m8",
+  "sinhalaSubtitleStatus": "Available",
+  "subtitleTranslator": "Team CineAsia",
+  "synopsis": "An ancient epic follows a young prince and princess whose marriage and subsequent exile mark the beginning of a legendary journey. Their story of love, duty and destiny sets the stage for greater challenges ahead.",
+  "highlights": [
+    {
+      "label": "Official Tagline",
+      "value": "\"Our truth. Our history\""
+    },
+    {
+      "label": "Production Scope",
+      "value": "3h 13m runtime • Released (HI)."
+    },
+    {
+      "label": "Audience Reception",
+      "value": "Rated 8.2/10 on IMDb across 47,288 IMDb votes."
+    }
+  ],
+  "gallery": [
+    {
+      "url": "https://image.tmdb.org/t/p/original/prbMZ3DPf8taS6JYQd6igPnm2mA.jpg",
+      "caption": "Ramayana: Rise of a Legend — Scene Still 1"
+    },
+    {
+      "url": "https://image.tmdb.org/t/p/original/yHVZncPRZr63mezRX20IyKLrSkv.jpg",
+      "caption": "Ramayana: Rise of a Legend — Scene Still 2"
+    },
+    {
+      "url": "https://image.tmdb.org/t/p/original/o8PMOYYbVRMXUmBoVOMuhzMmRpb.jpg",
+      "caption": "Ramayana: Rise of a Legend — Scene Still 3"
+    },
+    {
+      "url": "https://image.tmdb.org/t/p/original/ks72NqTPhpupk207NXiqmZIQQVI.jpg",
+      "caption": "Ramayana: Rise of a Legend — Scene Still 4"
+    },
+    {
+      "url": "https://image.tmdb.org/t/p/w500/vBQ7wks68OhJKlb3RnXSl2yXBXK.jpg",
+      "caption": "Ramayana: Rise of a Legend — Official Theatrical Poster"
+    },
+    {
+      "url": "https://image.tmdb.org/t/p/w780/vBQ7wks68OhJKlb3RnXSl2yXBXK.jpg",
+      "caption": "Ramayana: Rise of a Legend — Alternate Poster 1"
+    }
+  ],
+  "featured": false,
+  "trending": false,
+  "views": 6782,
+  "updatedAt": "2026-12-05T02:04:09.166Z"
+}
