@@ -1,0 +1,239 @@
+{
+  "id": "tmdb-movie-1538497",
+  "tmdbId": 1538497,
+  "mediaType": "movie",
+  "type": "movie",
+  "title": "Hexed",
+  "year": 2026,
+  "releaseDate": "2026-11-25",
+  "rating": "PG-13",
+  "imdbId": "tt38077943",
+  "imdbRating": 6.6,
+  "imdbVotes": 3954,
+  "duration": "1h 43m",
+  "genres": [
+    "Animation",
+    "Adventure",
+    "Fantasy",
+    "Family"
+  ],
+  "director": "Jason Hand",
+  "directorProfileUrl": "https://image.tmdb.org/t/p/w185/gepbkgavGdDXdNbQzdFaxayTpoH.jpg",
+  "cast": [
+    "Hailee Steinfeld",
+    "Rashida Jones",
+    "Jodie Foster",
+    "Walton Goggins",
+    "Henry Winkler",
+    "Dan Stevens",
+    "Brett Gelman",
+    "Tracey Ullman"
+  ],
+  "castMembers": [
+    {
+      "id": 130640,
+      "name": "Hailee Steinfeld",
+      "character": "Billie Doe (voice)",
+      "profileUrl": "https://image.tmdb.org/t/p/w185/fItdOWdrHNRGGRRD9NFQWtO5L1t.jpg"
+    },
+    {
+      "id": 80591,
+      "name": "Rashida Jones",
+      "character": "Alice Doe (voice)",
+      "profileUrl": "https://image.tmdb.org/t/p/w185/cgWGm9eYCretBWeljPVtpRV7n6V.jpg"
+    },
+    {
+      "id": 1038,
+      "name": "Jodie Foster",
+      "character": "Queen Celeste (voice)",
+      "profileUrl": "https://image.tmdb.org/t/p/w185/5emVgsLFlU6SmeBIFsF2Y7aqwtG.jpg"
+    },
+    {
+      "id": 27740,
+      "name": "Walton Goggins",
+      "character": "Beef Roger Crummchuk (voice)",
+      "profileUrl": "https://image.tmdb.org/t/p/w185/5lcVMJbWrNDFiWa1WxK4oR8zwev.jpg"
+    },
+    {
+      "id": 31903,
+      "name": "Henry Winkler",
+      "character": "Nigel (voice)",
+      "profileUrl": "https://image.tmdb.org/t/p/w185/c35LVOjB1gbY5iYzhN9PGIXUHWt.jpg"
+    },
+    {
+      "id": 221018,
+      "name": "Dan Stevens",
+      "character": "Hieronymous / Crystal Ball Greeter (voice)",
+      "profileUrl": "https://image.tmdb.org/t/p/w185/fFsgginZKH527o38ZfdDxuzx7Ew.jpg"
+    },
+    {
+      "id": 224197,
+      "name": "Brett Gelman",
+      "character": "Principal Huggins (voice)",
+      "profileUrl": "https://image.tmdb.org/t/p/w185/ub2IuMWFNQGYghHTPq0lpmn2Ue0.jpg"
+    },
+    {
+      "id": 30364,
+      "name": "Tracey Ullman",
+      "character": "Quill (voice)",
+      "profileUrl": "https://image.tmdb.org/t/p/w185/cmug3uUXKBo9fhCcJk3pkgt1nvM.jpg"
+    },
+    {
+      "id": 11275,
+      "name": "Stephen Fry",
+      "character": "Quire (voice)",
+      "profileUrl": "https://image.tmdb.org/t/p/w185/dH7GuUZ8QPM9RN99ak9KKOkSkdS.jpg"
+    },
+    {
+      "id": 1346535,
+      "name": "Samson Kayo",
+      "character": "Constable Beans (voice)",
+      "profileUrl": "https://image.tmdb.org/t/p/w185/jyGT8cgl6MEANOpRKoHgXaC1yp6.jpg"
+    },
+    {
+      "id": 1468779,
+      "name": "Jimmy O. Yang",
+      "character": "Wizard Steve (voice)",
+      "profileUrl": "https://image.tmdb.org/t/p/w185/1QfCVmdNo4AqBdN54kc9DTBx84X.jpg"
+    },
+    {
+      "id": 1260038,
+      "name": "Ron Funches",
+      "character": "Wizard Francis (voice)",
+      "profileUrl": "https://image.tmdb.org/t/p/w185/DtULMxPvAlOKfrwISxdEffIKlk.jpg"
+    },
+    {
+      "id": 569590,
+      "name": "Andrew Galloway",
+      "character": "Moon Hype McInmoon (voice)",
+      "profileUrl": "https://image.tmdb.org/t/p/w185/o3YQ9x4E4xTBcPJJ4a5dMcE1PbF.jpg"
+    },
+    {
+      "id": 6696487,
+      "name": "Kaylee Palau-Stayman",
+      "character": "Baby Billie (voice)"
+    },
+    {
+      "id": 6696489,
+      "name": "Kina Green",
+      "character": "Young Alice (voice)"
+    },
+    {
+      "id": 4318724,
+      "name": "Jaxson Tagami",
+      "character": "Bodie (voice)"
+    }
+  ],
+  "staffMembers": [
+    {
+      "id": 1461394,
+      "name": "Jason Hand",
+      "role": "Director",
+      "profileUrl": "https://image.tmdb.org/t/p/w185/gepbkgavGdDXdNbQzdFaxayTpoH.jpg"
+    },
+    {
+      "id": 2375591,
+      "name": "Fawn Veerasunthorn",
+      "role": "Director",
+      "profileUrl": "https://image.tmdb.org/t/p/w185/xk9R1RsUOcckKRgcqVqZNbxv12P.jpg"
+    },
+    {
+      "id": 1318201,
+      "name": "Jared Bush",
+      "role": "Screenplay",
+      "profileUrl": "https://image.tmdb.org/t/p/w185/50XtrC5NMcqiYMXNmuNVY5tUl34.jpg"
+    },
+    {
+      "id": 1513971,
+      "name": "Dana Ledoux Miller",
+      "role": "Screenplay",
+      "profileUrl": "https://image.tmdb.org/t/p/w185/1I3PoFUABjxIxuPQKI9zAaoyMj3.jpg"
+    },
+    {
+      "id": 1447307,
+      "name": "Josie Trinidad",
+      "role": "Story",
+      "profileUrl": "https://image.tmdb.org/t/p/w185/rMwIL53SKwZJu7WFW1fcYIVTxhP.jpg"
+    },
+    {
+      "id": 567562,
+      "name": "Phil Johnston",
+      "role": "Story",
+      "profileUrl": "https://image.tmdb.org/t/p/w185/vJyBKru0qi8YKiTPSxaZj08mkOS.jpg"
+    },
+    {
+      "id": 1318201,
+      "name": "Jared Bush",
+      "role": "Story",
+      "profileUrl": "https://image.tmdb.org/t/p/w185/50XtrC5NMcqiYMXNmuNVY5tUl34.jpg"
+    },
+    {
+      "id": 1802871,
+      "name": "Kris Bowers",
+      "role": "Original Music Composer",
+      "profileUrl": "https://image.tmdb.org/t/p/w185/qL0TnImRmCRIcoQy1d3GjTPKCLn.jpg"
+    },
+    {
+      "id": 1785903,
+      "name": "Nathan Warner",
+      "role": "Director of Photography"
+    },
+    {
+      "id": 1995037,
+      "name": "Amol Sathe",
+      "role": "Director of Photography"
+    }
+  ],
+  "posterUrl": "https://image.tmdb.org/t/p/w500/yykeYKbDBM9eUMJUucaaDo2mi1p.jpg",
+  "backdropUrl": "https://image.tmdb.org/t/p/original/wdjW11Tp4w9EfDBxbjyBJvDVHDA.jpg",
+  "logoUrl": "https://image.tmdb.org/t/p/w500/fn0hr7tnQ3pobVeUfr00nvaDWya.png",
+  "invertLogo": false,
+  "trailerId": "9ke5KSOUl-U",
+  "sinhalaSubtitleStatus": "Available",
+  "subtitleTranslator": "Team CineAsia",
+  "synopsis": "An impulsive and unconventional teenage girl named Billie discovers secret magical abilities which, once unleashed, hurtle her into a spectacle-filled journey out of suburbia and into a vast witch realm called Hexe. Forced to team up with her cautious mother, Alice, they uncover family mysteries that could change the world of witches forever.",
+  "highlights": [
+    {
+      "label": "Official Tagline",
+      "value": "\"Something is happening to Billie...\""
+    },
+    {
+      "label": "Production Scope",
+      "value": "1h 43m runtime • Released (EN)."
+    },
+    {
+      "label": "Audience Reception",
+      "value": "Rated 6.6/10 on IMDb across 3,954 IMDb votes."
+    }
+  ],
+  "gallery": [
+    {
+      "url": "https://image.tmdb.org/t/p/original/gZfQ5bhbxUnsaURCiIsiCHrRtmX.jpg",
+      "caption": "Hexed — Scene Still 1"
+    },
+    {
+      "url": "https://image.tmdb.org/t/p/original/wdjW11Tp4w9EfDBxbjyBJvDVHDA.jpg",
+      "caption": "Hexed — Scene Still 2"
+    },
+    {
+      "url": "https://image.tmdb.org/t/p/original/eMcrgrIyeAgMHS5R9LltDnuxB5R.jpg",
+      "caption": "Hexed — Scene Still 3"
+    },
+    {
+      "url": "https://image.tmdb.org/t/p/original/wZ9Me7OndzgBOEAa8nSBNPu3Sl4.jpg",
+      "caption": "Hexed — Scene Still 4"
+    },
+    {
+      "url": "https://image.tmdb.org/t/p/w500/yykeYKbDBM9eUMJUucaaDo2mi1p.jpg",
+      "caption": "Hexed — Official Theatrical Poster"
+    },
+    {
+      "url": "https://image.tmdb.org/t/p/w780/yykeYKbDBM9eUMJUucaaDo2mi1p.jpg",
+      "caption": "Hexed — Alternate Poster 1"
+    }
+  ],
+  "featured": false,
+  "trending": false,
+  "views": 10279,
+  "updatedAt": "2026-12-05T00:54:35.614Z"
+}
