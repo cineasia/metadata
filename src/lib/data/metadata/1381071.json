@@ -1,0 +1,237 @@
+{
+  "id": "tmdb-movie-1381071",
+  "tmdbId": 1381071,
+  "mediaType": "movie",
+  "type": "movie",
+  "title": "Godzilla Minus Zero",
+  "year": 2026,
+  "releaseDate": "2026-11-03",
+  "rating": "PG-13",
+  "imdbId": "tt34384661",
+  "imdbRating": 7.8,
+  "imdbVotes": 35112,
+  "duration": "2h 15m",
+  "genres": [
+    "Sci-Fi",
+    "Horror",
+    "Action"
+  ],
+  "director": "Takashi Yamazaki",
+  "directorProfileUrl": "https://image.tmdb.org/t/p/w185/uMBvVGGHRupMpnkdveXdWA0oZwC.jpg",
+  "cast": [
+    "Ryunosuke Kamiki",
+    "Minami Hamabe",
+    "Hidetaka Yoshioka",
+    "Min Tanaka",
+    "Masami Nagasawa",
+    "Yuki Yamada",
+    "Kuranosuke Sasaki",
+    "Sakura Ando"
+  ],
+  "castMembers": [
+    {
+      "id": 225730,
+      "name": "Ryunosuke Kamiki",
+      "character": "Kōichi Shikishima",
+      "profileUrl": "https://image.tmdb.org/t/p/w185/ut7ewXjdgUmgkhJ1EtbOo9tbc7s.jpg"
+    },
+    {
+      "id": 1516266,
+      "name": "Minami Hamabe",
+      "character": "Noriko Shikishima",
+      "profileUrl": "https://image.tmdb.org/t/p/w185/eQN8N2chINckvQDiNqzDXI0v9vN.jpg"
+    },
+    {
+      "id": 111691,
+      "name": "Hidetaka Yoshioka",
+      "character": "Kenji Noda",
+      "profileUrl": "https://image.tmdb.org/t/p/w185/xWNS6qStVthhWoxmKDfNS729BjJ.jpg"
+    },
+    {
+      "id": 136191,
+      "name": "Min Tanaka",
+      "character": "Kanji Murakami",
+      "profileUrl": "https://image.tmdb.org/t/p/w185/bXmBnejA48Da7LzLdJqTKSVPCwd.jpg"
+    },
+    {
+      "id": 87637,
+      "name": "Masami Nagasawa",
+      "character": "Makoto Aoyama",
+      "profileUrl": "https://image.tmdb.org/t/p/w185/yvHhfDOral1DeyBRSzpxsoHz60t.jpg"
+    },
+    {
+      "id": 1161474,
+      "name": "Yuki Yamada",
+      "character": "Shiro Mizushima",
+      "profileUrl": "https://image.tmdb.org/t/p/w185/1oRe8UYddBYzyqAjlSwMTIFgg4K.jpg"
+    },
+    {
+      "id": 121716,
+      "name": "Kuranosuke Sasaki",
+      "character": "Seiji Akitsu",
+      "profileUrl": "https://image.tmdb.org/t/p/w185/lPDKfLKIKDCBdqig3uhYnPjwY5h.jpg"
+    },
+    {
+      "id": 100766,
+      "name": "Sakura Ando",
+      "character": "Sumiko Ōta",
+      "profileUrl": "https://image.tmdb.org/t/p/w185/k2R2ryEFEuUe2f3Dsd5yH8aRdqV.jpg"
+    },
+    {
+      "id": 2541,
+      "name": "Jun Kunimura",
+      "character": "Dr. Ogata",
+      "profileUrl": "https://image.tmdb.org/t/p/w185/zC0GbuXQGPur7i8AkdPUWedmDKz.jpg"
+    },
+    {
+      "id": 2430993,
+      "name": "Miou Tanaka",
+      "character": "Captain Tatsuo Hotta",
+      "profileUrl": "https://image.tmdb.org/t/p/w185/4dXKZqcF1K6n6yVAGVVRlsc1RU0.jpg"
+    },
+    {
+      "id": 4389435,
+      "name": "Sae Nagatani",
+      "character": "Akiko Shikishima",
+      "profileUrl": "https://image.tmdb.org/t/p/w185/tfHWenV2BLQ7qfr6mbHIeFrETFT.jpg"
+    },
+    {
+      "id": 111640,
+      "name": "Munetaka Aoki",
+      "character": "Sosaku Tachibana",
+      "profileUrl": "https://image.tmdb.org/t/p/w185/l5GdFPBBz717Kiimyqp5ieaglVo.jpg"
+    },
+    {
+      "id": 2090099,
+      "name": "Kou Maehara",
+      "character": "Akira Hagiwara",
+      "profileUrl": "https://image.tmdb.org/t/p/w185/fpcOA4a1kJ5lFK8iUaWIEhoenhk.jpg"
+    },
+    {
+      "id": 43667,
+      "name": "Kisuke Iida",
+      "character": "Akio Itagaki",
+      "profileUrl": "https://image.tmdb.org/t/p/w185/iPz9FYCpT1XdUtBCE7qTiOD9dFx.jpg"
+    },
+    {
+      "id": 79006,
+      "name": "Kenji Mizuhashi",
+      "character": "Kunio Tsuruno",
+      "profileUrl": "https://image.tmdb.org/t/p/w185/2ydE4b4j3gFmx7kPPrGOuVyM4DX.jpg"
+    },
+    {
+      "id": 1168936,
+      "name": "Eita Okuno",
+      "character": "Heikichi Tokiwa",
+      "profileUrl": "https://image.tmdb.org/t/p/w185/fgtXphm3vU3MYulHbmTTObJQQON.jpg"
+    }
+  ],
+  "staffMembers": [
+    {
+      "id": 43652,
+      "name": "Takashi Yamazaki",
+      "role": "Director",
+      "profileUrl": "https://image.tmdb.org/t/p/w185/uMBvVGGHRupMpnkdveXdWA0oZwC.jpg"
+    },
+    {
+      "id": 43652,
+      "name": "Takashi Yamazaki",
+      "role": "Writer",
+      "profileUrl": "https://image.tmdb.org/t/p/w185/uMBvVGGHRupMpnkdveXdWA0oZwC.jpg"
+    },
+    {
+      "id": 1537405,
+      "name": "Naoki Sato",
+      "role": "Original Music Composer"
+    },
+    {
+      "id": 425396,
+      "name": "Akira Ifukube",
+      "role": "Music",
+      "profileUrl": "https://image.tmdb.org/t/p/w185/bBc4rGqkN0OBHcw3DRa9jlMvje3.jpg"
+    },
+    {
+      "id": 43659,
+      "name": "Kōzō Shibazaki",
+      "role": "Director of Photography"
+    },
+    {
+      "id": 1029281,
+      "name": "Minami Ichikawa",
+      "role": "Executive Producer",
+      "profileUrl": "https://image.tmdb.org/t/p/w185/hbLwY27J83U0FFTPqYvfFXpBRco.jpg"
+    },
+    {
+      "id": 1537404,
+      "name": "Taichi Ueda",
+      "role": "Executive Producer"
+    },
+    {
+      "id": 2257815,
+      "name": "Kazuaki Kishida",
+      "role": "Producer"
+    },
+    {
+      "id": 1367199,
+      "name": "Keichiiro Moriya",
+      "role": "Producer"
+    },
+    {
+      "id": 2161698,
+      "name": "Go Abe",
+      "role": "Producer"
+    }
+  ],
+  "posterUrl": "https://image.tmdb.org/t/p/w500/hSmIJluOJmTWvJs4d7kHRxjc8s8.jpg",
+  "backdropUrl": "https://image.tmdb.org/t/p/original/oqrYIDH4tvfEzPe1yqT4jzmAWHQ.jpg",
+  "logoUrl": "https://image.tmdb.org/t/p/w500/gbRhHaFY4LluvoOXWYIBU5w5HhM.png",
+  "invertLogo": false,
+  "trailerId": "XbWoyfA44qA",
+  "sinhalaSubtitleStatus": "Available",
+  "subtitleTranslator": "Team CineAsia",
+  "synopsis": "War reduced Japan to zero, and Godzilla plunged it into minus. Two years have passed since then, and the country has faced agonizing struggles to achieve recovery and finally reclaim its daily life. Just as humanity managed to cling to a hard-won peace, a new threat strikes, crushing hope in an instant. There is no third time. Everything ends here.",
+  "highlights": [
+    {
+      "label": "Official Tagline",
+      "value": "\"There is no third time. Everything ends here.\""
+    },
+    {
+      "label": "Production Scope",
+      "value": "2h 15m runtime • Released (JA)."
+    },
+    {
+      "label": "Audience Reception",
+      "value": "Rated 7.8/10 on IMDb across 35,112 IMDb votes."
+    }
+  ],
+  "gallery": [
+    {
+      "url": "https://image.tmdb.org/t/p/original/oqrYIDH4tvfEzPe1yqT4jzmAWHQ.jpg",
+      "caption": "Godzilla Minus Zero — Scene Still 1"
+    },
+    {
+      "url": "https://image.tmdb.org/t/p/original/rV6aarXKIRU5Nk5RfJdbrOLw05a.jpg",
+      "caption": "Godzilla Minus Zero — Scene Still 2"
+    },
+    {
+      "url": "https://image.tmdb.org/t/p/original/drSQQgzsgXt9NIO9I2n6Bp4lBci.jpg",
+      "caption": "Godzilla Minus Zero — Scene Still 3"
+    },
+    {
+      "url": "https://image.tmdb.org/t/p/original/oiL12oK3fiWCV6lA8zslI3H6zRK.jpg",
+      "caption": "Godzilla Minus Zero — Scene Still 4"
+    },
+    {
+      "url": "https://image.tmdb.org/t/p/w500/hSmIJluOJmTWvJs4d7kHRxjc8s8.jpg",
+      "caption": "Godzilla Minus Zero — Official Theatrical Poster"
+    },
+    {
+      "url": "https://image.tmdb.org/t/p/w780/hSmIJluOJmTWvJs4d7kHRxjc8s8.jpg",
+      "caption": "Godzilla Minus Zero — Alternate Poster 1"
+    }
+  ],
+  "featured": false,
+  "trending": false,
+  "views": 5452,
+  "updatedAt": "2026-12-05T01:21:30.746Z"
+}
