@@ -1,0 +1,185 @@
+{
+  "id": "tmdb-movie-1431738",
+  "tmdbId": 1431738,
+  "mediaType": "movie",
+  "type": "movie",
+  "title": "Anbil Avan",
+  "year": 2026,
+  "releaseDate": "2026-10-02",
+  "rating": "PG-13",
+  "imdbId": "tt35682855",
+  "imdbRating": 7.1,
+  "imdbVotes": 3204,
+  "duration": "2h 38m",
+  "genres": [
+    "Romance",
+    "Thriller"
+  ],
+  "director": "R. Kaarthikeyan",
+  "cast": [
+    "Ashok Selvan",
+    "Preity Mukhundhan",
+    "Sabumon Abdusamad",
+    "Kathiravan Balu",
+    "Revathi",
+    "Mahadevan Ganesh",
+    "Jawahar Sakthi",
+    "Aakash Murugan"
+  ],
+  "castMembers": [
+    {
+      "id": 1187398,
+      "name": "Ashok Selvan",
+      "character": "Surya",
+      "profileUrl": "https://image.tmdb.org/t/p/w185/qA8w8hRmyw7IWxIuM64s7aPwqbe.jpg"
+    },
+    {
+      "id": 4550863,
+      "name": "Preity Mukhundhan",
+      "character": "Iyal",
+      "profileUrl": "https://image.tmdb.org/t/p/w185/m3qGm6zD2MIye4PB0OaeaS6wc9v.jpg"
+    },
+    {
+      "id": 1382642,
+      "name": "Sabumon Abdusamad",
+      "character": "Lawyer Martin",
+      "profileUrl": "https://image.tmdb.org/t/p/w185/mI81jD0mykZh84e0k8X0TPb11Sj.jpg"
+    },
+    {
+      "id": 2872074,
+      "name": "Kathiravan Balu",
+      "character": "MLA Rajanayagam",
+      "profileUrl": "https://image.tmdb.org/t/p/w185/kOCUvy4jQKnwWGzcjj3Vck4I2mr.jpg"
+    },
+    {
+      "id": 584324,
+      "name": "Revathi",
+      "character": "Raani Padmini",
+      "profileUrl": "https://image.tmdb.org/t/p/w185/sXS4erG255VJlP7XYAduNBNPyDL.jpg"
+    },
+    {
+      "id": 1543588,
+      "name": "Mahadevan Ganesh",
+      "character": "Inspector Thavasi"
+    },
+    {
+      "id": 4900390,
+      "name": "Jawahar Sakthi",
+      "profileUrl": "https://image.tmdb.org/t/p/w185/tujqtpUT92SDeo2AuUJiJGKBfYp.jpg"
+    },
+    {
+      "id": 6692913,
+      "name": "Aakash Murugan",
+      "character": "Nagaraj"
+    }
+  ],
+  "staffMembers": [
+    {
+      "id": 6406793,
+      "name": "R. Kaarthikeyan",
+      "role": "Director"
+    },
+    {
+      "id": 1739170,
+      "name": "Vignesh Raja",
+      "role": "Screenplay",
+      "profileUrl": "https://image.tmdb.org/t/p/w185/aUaNkljAVaAAve5UC7jMBXT3zwP.jpg"
+    },
+    {
+      "id": 6406793,
+      "name": "R. Kaarthikeyan",
+      "role": "Screenplay"
+    },
+    {
+      "id": 1187398,
+      "name": "Ashok Selvan",
+      "role": "Screenplay",
+      "profileUrl": "https://image.tmdb.org/t/p/w185/qA8w8hRmyw7IWxIuM64s7aPwqbe.jpg"
+    },
+    {
+      "id": 5338951,
+      "name": "Ashameera Aiyappan",
+      "role": "Screenplay"
+    },
+    {
+      "id": 1739170,
+      "name": "Vignesh Raja",
+      "role": "Story",
+      "profileUrl": "https://image.tmdb.org/t/p/w185/aUaNkljAVaAAve5UC7jMBXT3zwP.jpg"
+    },
+    {
+      "id": 1882390,
+      "name": "Govindh Vasantha",
+      "role": "Original Music Composer",
+      "profileUrl": "https://image.tmdb.org/t/p/w185/cAOql1dIlJdDtv5MuNAg54qHkez.jpg"
+    },
+    {
+      "id": 1833898,
+      "name": "Gautham Rajendran",
+      "role": "Director of Photography"
+    },
+    {
+      "id": 2256723,
+      "name": "S. Sethuramalingam",
+      "role": "Executive Producer"
+    },
+    {
+      "id": 2539059,
+      "name": "Abhinaya Selvam",
+      "role": "Producer"
+    }
+  ],
+  "posterUrl": "https://image.tmdb.org/t/p/w500/4sMOtNG5oMNfBOc3WwWYzEJ3tnw.jpg",
+  "backdropUrl": "https://image.tmdb.org/t/p/original/uHSlzN0WbaNMgmmgkpQlod9hWje.jpg",
+  "logoUrl": "",
+  "invertLogo": false,
+  "trailerId": "h5UFAz7LsSo",
+  "sinhalaSubtitleStatus": "Available",
+  "subtitleTranslator": "Team CineAsia",
+  "synopsis": "A married couple attempts to start a good life together, but unexpected trouble traps them in an unsettling situation that forces them to fight back for their survival.",
+  "englishOverview": "A married couple attempts to start a good life together, but unexpected trouble traps them in an unsettling situation that forces them to fight back for their survival.",
+  "highlights": [
+    {
+      "label": "Genre Profile",
+      "value": "Blends Romance, Thriller storytelling."
+    },
+    {
+      "label": "Production Scope",
+      "value": "2h 38m runtime • Released (TA)."
+    },
+    {
+      "label": "Audience Reception",
+      "value": "Rated 7.1/10 on IMDb across 3,204 IMDb votes."
+    }
+  ],
+  "gallery": [
+    {
+      "url": "https://image.tmdb.org/t/p/original/uHSlzN0WbaNMgmmgkpQlod9hWje.jpg",
+      "caption": "Anbil Avan — Scene Still 1"
+    },
+    {
+      "url": "https://image.tmdb.org/t/p/original/iCgVCobzswqqgcM4lURc5cMW1JX.jpg",
+      "caption": "Anbil Avan — Scene Still 2"
+    },
+    {
+      "url": "https://image.tmdb.org/t/p/original/dpiAiva00gR8LGx01ycMmq9QId1.jpg",
+      "caption": "Anbil Avan — Scene Still 3"
+    },
+    {
+      "url": "https://image.tmdb.org/t/p/original/llrqJtfqxAtkLcqlp3mVBw90cRp.jpg",
+      "caption": "Anbil Avan — Scene Still 4"
+    },
+    {
+      "url": "https://image.tmdb.org/t/p/w500/4sMOtNG5oMNfBOc3WwWYzEJ3tnw.jpg",
+      "caption": "Anbil Avan — Official Theatrical Poster"
+    },
+    {
+      "url": "https://image.tmdb.org/t/p/w780/4sMOtNG5oMNfBOc3WwWYzEJ3tnw.jpg",
+      "caption": "Anbil Avan — Alternate Poster 1"
+    }
+  ],
+  "featured": false,
+  "trending": false,
+  "views": 411,
+  "updatedAt": "2026-12-05T05:51:15.042Z"
+}
