@@ -1,0 +1,200 @@
+{
+  "id": "tmdb-movie-27205",
+  "tmdbId": 27205,
+  "mediaType": "movie",
+  "type": "movie",
+  "title": "Inception",
+  "year": 2010,
+  "releaseDate": "2010",
+  "rating": "PG-13",
+  "imdbId": "tt1375666",
+  "imdbRating": 8.8,
+  "imdbVotes": 2895105,
+  "duration": "Feature Film",
+  "genres": [
+    "Cinema"
+  ],
+  "director": "Acclaimed Filmmaker",
+  "directorProfileUrl": "https://image.tmdb.org/t/p/w185/xuAIuYSmsUzKlUMBFGVZaWsY3DZ.jpg",
+  "cast": [
+    "Leonardo DiCaprio",
+    "Joseph Gordon-Levitt",
+    "Ken Watanabe",
+    "Tom Hardy",
+    "Elliot Page",
+    "Dileep Rao",
+    "Cillian Murphy",
+    "Tom Berenger"
+  ],
+  "castMembers": [
+    {
+      "id": 6193,
+      "name": "Leonardo DiCaprio",
+      "character": "Dom Cobb",
+      "profileUrl": "https://image.tmdb.org/t/p/w185/wo2hJpn04vbtmh0B9utCFdsQhxM.jpg"
+    },
+    {
+      "id": 24045,
+      "name": "Joseph Gordon-Levitt",
+      "character": "Arthur",
+      "profileUrl": "https://image.tmdb.org/t/p/w185/z2FA8js799xqtfiFjBTicFYdfk.jpg"
+    },
+    {
+      "id": 3899,
+      "name": "Ken Watanabe",
+      "character": "Saito",
+      "profileUrl": "https://image.tmdb.org/t/p/w185/AqK1DSCibb8VuMO6t5qH1LVMIYG.jpg"
+    },
+    {
+      "id": 2524,
+      "name": "Tom Hardy",
+      "character": "Eames",
+      "profileUrl": "https://image.tmdb.org/t/p/w185/d81K0RH8UX7tZj49tZaQhZ9ewH.jpg"
+    },
+    {
+      "id": 27578,
+      "name": "Elliot Page",
+      "character": "Ariadne",
+      "profileUrl": "https://image.tmdb.org/t/p/w185/nXO8DE4biVXY4UDYP0NdIY1zvXS.jpg"
+    },
+    {
+      "id": 95697,
+      "name": "Dileep Rao",
+      "character": "Yusuf",
+      "profileUrl": "https://image.tmdb.org/t/p/w185/jRNn8SZqFXuI5wOOlHwYsWh0hXs.jpg"
+    },
+    {
+      "id": 2037,
+      "name": "Cillian Murphy",
+      "character": "Robert Fischer, Jr.",
+      "profileUrl": "https://image.tmdb.org/t/p/w185/2lKs67r7FI4bPu0AXxMUJZxmUXn.jpg"
+    },
+    {
+      "id": 13022,
+      "name": "Tom Berenger",
+      "character": "Peter Browning",
+      "profileUrl": "https://image.tmdb.org/t/p/w185/8PSsSsFI1EpEvxifq8rPe3412iv.jpg"
+    },
+    {
+      "id": 8293,
+      "name": "Marion Cotillard",
+      "character": "Mal Cobb",
+      "profileUrl": "https://image.tmdb.org/t/p/w185/biitzOF0GffIqFYLyOPkoiaOngQ.jpg"
+    },
+    {
+      "id": 4935,
+      "name": "Pete Postlethwaite",
+      "character": "Maurice Fischer",
+      "profileUrl": "https://image.tmdb.org/t/p/w185/2gpa75Ci4y2OKmOc8WXnaeGgyKF.jpg"
+    },
+    {
+      "id": 3895,
+      "name": "Michael Caine",
+      "character": "Stephen Miles",
+      "profileUrl": "https://image.tmdb.org/t/p/w185/bVZRMlpjTAO2pJK6v90buFgVbSW.jpg"
+    },
+    {
+      "id": 526,
+      "name": "Lukas Haas",
+      "character": "Nash",
+      "profileUrl": "https://image.tmdb.org/t/p/w185/vabZQXlAhyW2GxQfDM1PhKURA8.jpg"
+    },
+    {
+      "id": 66441,
+      "name": "Talulah Riley",
+      "character": "Blonde",
+      "profileUrl": "https://image.tmdb.org/t/p/w185/fyfrZQOHNiOcPs2SZTajfXpX17A.jpg"
+    },
+    {
+      "id": 173212,
+      "name": "Tohoru Masamune",
+      "character": "Japanese Security Guard",
+      "profileUrl": "https://image.tmdb.org/t/p/w185/7rNjiFzY8KAf4kiZBJK1nBWOz8G.jpg"
+    },
+    {
+      "id": 967376,
+      "name": "Taylor Geare",
+      "character": "Phillipa (5 years)",
+      "profileUrl": "https://image.tmdb.org/t/p/w185/av6jHo6Sn9H0Bklb4oiJHO3OUy4.jpg"
+    },
+    {
+      "id": 973135,
+      "name": "Claire Geare",
+      "character": "Phillipa (3 years)",
+      "profileUrl": "https://image.tmdb.org/t/p/w185/5vlQTxzcDOlfwDB2I9zlfswfofJ.jpg"
+    }
+  ],
+  "staffMembers": [
+    {
+      "id": 525,
+      "name": "Christopher Nolan",
+      "role": "Director",
+      "profileUrl": "https://image.tmdb.org/t/p/w185/xuAIuYSmsUzKlUMBFGVZaWsY3DZ.jpg"
+    },
+    {
+      "id": 525,
+      "name": "Christopher Nolan",
+      "role": "Writer",
+      "profileUrl": "https://image.tmdb.org/t/p/w185/xuAIuYSmsUzKlUMBFGVZaWsY3DZ.jpg"
+    },
+    {
+      "id": 947,
+      "name": "Hans Zimmer",
+      "role": "Original Music Composer",
+      "profileUrl": "https://image.tmdb.org/t/p/w185/tpQnDeHY15szIXvpnhlprufz4d.jpg"
+    },
+    {
+      "id": 559,
+      "name": "Wally Pfister",
+      "role": "Director of Photography",
+      "profileUrl": "https://image.tmdb.org/t/p/w185/uyWeYsERTTLjpjkE79QeSETLIoA.jpg"
+    },
+    {
+      "id": 41018,
+      "name": "Chris Brigham",
+      "role": "Executive Producer"
+    },
+    {
+      "id": 54211,
+      "name": "Thomas Tull",
+      "role": "Executive Producer",
+      "profileUrl": "https://image.tmdb.org/t/p/w185/gRvTHmNKEqzyt2sGvpjrAvmloy0.jpg"
+    },
+    {
+      "id": 525,
+      "name": "Christopher Nolan",
+      "role": "Producer",
+      "profileUrl": "https://image.tmdb.org/t/p/w185/xuAIuYSmsUzKlUMBFGVZaWsY3DZ.jpg"
+    },
+    {
+      "id": 556,
+      "name": "Emma Thomas",
+      "role": "Producer",
+      "profileUrl": "https://image.tmdb.org/t/p/w185/utc1PS6WVWR5tknzTJqXtnD0kBp.jpg"
+    },
+    {
+      "id": 2027976,
+      "name": "Kanjiro Sakura",
+      "role": "Producer"
+    },
+    {
+      "id": 2157775,
+      "name": "Yoshikuni Taki",
+      "role": "Producer"
+    }
+  ],
+  "posterUrl": "",
+  "backdropUrl": "",
+  "logoUrl": "",
+  "invertLogo": false,
+  "trailerId": "",
+  "sinhalaSubtitleStatus": "Available",
+  "subtitleTranslator": "Team CineAsia",
+  "synopsis": "<h2>කතා සාරාංශය</h2><p>ඩොම් කොබ් යනු සිහින තුළට පිවිස රහස් සොරකම් කරන දක්ෂ සොරෙකි.</p>",
+  "highlights": [],
+  "gallery": [],
+  "featured": false,
+  "trending": false,
+  "views": 0,
+  "updatedAt": "2026-12-05T03:07:30.664Z"
+}
