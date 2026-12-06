@@ -1,0 +1,213 @@
+{
+  "id": "tmdb-movie-1828693",
+  "tmdbId": 1828693,
+  "mediaType": "tv",
+  "type": "anime",
+  "title": "Black Clover: Spade Kingdom Raid Arc",
+  "year": 2026,
+  "releaseDate": "2026-10-03",
+  "rating": "PG-13",
+  "imdbRating": 0.5,
+  "duration": "13h 0m",
+  "genres": [
+    "Action",
+    "Animation",
+    "Adventure"
+  ],
+  "director": "Ayataka Tanemura",
+  "directorProfileUrl": "https://image.tmdb.org/t/p/w185/tfyTFj3gQQhxfRvQ2eGjLIYClSk.jpg",
+  "cast": [
+    "Gakuto Kajiwara",
+    "Nobunaga Shimazaki",
+    "Kana Yuuki",
+    "Junichi Suwabe",
+    "Hiro Shimono",
+    "Tatsuhisa Suzuki",
+    "Yui Ogura",
+    "Rikiya Koyama"
+  ],
+  "castMembers": [
+    {
+      "id": 1919881,
+      "name": "Gakuto Kajiwara",
+      "character": "Asta (voice)",
+      "profileUrl": "https://image.tmdb.org/t/p/w185/kUer38jXf7vTD2TGGxJMZVYL5Te.jpg"
+    },
+    {
+      "id": 1210634,
+      "name": "Nobunaga Shimazaki",
+      "character": "Yuno (voice)",
+      "profileUrl": "https://image.tmdb.org/t/p/w185/qke5rZusHsjSlvB0NKlJ5dQF5D.jpg"
+    },
+    {
+      "id": 1919889,
+      "name": "Kana Yuuki",
+      "character": "Noelle Silva (voice)",
+      "profileUrl": "https://image.tmdb.org/t/p/w185/gnKY83EbfaJWi1y47dgOtiRegAK.jpg"
+    },
+    {
+      "id": 9721,
+      "name": "Junichi Suwabe",
+      "character": "Yami Sukehiro (voice)",
+      "profileUrl": "https://image.tmdb.org/t/p/w185/4S7c3n3r07A83HvkLrnWZGVhiHg.jpg"
+    },
+    {
+      "id": 119145,
+      "name": "Hiro Shimono",
+      "character": "Nacht Faust (voice)",
+      "profileUrl": "https://image.tmdb.org/t/p/w185/yrSDcgFefHtWkFmLnTrcw2t0MV.jpg"
+    },
+    {
+      "id": 1154452,
+      "name": "Tatsuhisa Suzuki",
+      "character": "Zenon (voice)",
+      "profileUrl": "https://image.tmdb.org/t/p/w185/foytL2OreKzQcTNftz2qMgClKKg.jpg"
+    },
+    {
+      "id": 1057990,
+      "name": "Yui Ogura",
+      "character": "Vanica (voice)",
+      "profileUrl": "https://image.tmdb.org/t/p/w185/vUuyLWde2CEd5G0oqeEzzFE6qqA.jpg"
+    },
+    {
+      "id": 237076,
+      "name": "Rikiya Koyama",
+      "character": "Dante (voice)",
+      "profileUrl": "https://image.tmdb.org/t/p/w185/hsZm87BORLpzhaycBaWOD5xpjVC.jpg"
+    },
+    {
+      "id": 1245094,
+      "name": "Nobuhiko Okamoto",
+      "character": "Liebe (voice)",
+      "profileUrl": "https://image.tmdb.org/t/p/w185/7s1K2yQVF5iIWILaOfG7QrMZkXA.jpg"
+    },
+    {
+      "id": 228234,
+      "name": "Junko Minagawa",
+      "character": "Mereoleona Vermillion (voice)",
+      "profileUrl": "https://image.tmdb.org/t/p/w185/vylNOlXVmYFW8TJgq3Dvgoq1dy5.jpg"
+    },
+    {
+      "id": 1325230,
+      "name": "Ayumu Murase",
+      "character": "Luck (voice)",
+      "profileUrl": "https://image.tmdb.org/t/p/w185/3aGM6KpcCIEKOXP9510tzaKc8uw.jpg"
+    },
+    {
+      "id": 992869,
+      "name": "Ayane Sakura",
+      "character": "Nero (voice)",
+      "profileUrl": "https://image.tmdb.org/t/p/w185/yPbTmntASE9psPIMhNGU5oo6vIH.jpg"
+    },
+    {
+      "id": 9706,
+      "name": "Toshiyuki Morikawa",
+      "character": "Julius Novachrono (voice)",
+      "profileUrl": "https://image.tmdb.org/t/p/w185/hrzGBe4nokgkBNFekNo5hlXB2Bv.jpg"
+    },
+    {
+      "id": 1301491,
+      "name": "Kiyono Yasuno",
+      "character": "Charmy (voice)",
+      "profileUrl": "https://image.tmdb.org/t/p/w185/n9TvLOSIqi6Pi4GlvH3fddNNsEG.jpg"
+    },
+    {
+      "id": 122726,
+      "name": "Hikaru Midorikawa",
+      "character": "Zora (voice)",
+      "profileUrl": "https://image.tmdb.org/t/p/w185/pvzfUDE9UruEhRBrONVFk83o6Zh.jpg"
+    },
+    {
+      "id": 1517175,
+      "name": "Asuka Nishi",
+      "character": "Mimosa Vermillion (voice)",
+      "profileUrl": "https://image.tmdb.org/t/p/w185/lmwim3ioUuvGCH93kJFth5BXxbi.jpg"
+    }
+  ],
+  "staffMembers": [
+    {
+      "id": 2358333,
+      "name": "Ayataka Tanemura",
+      "role": "Director",
+      "profileUrl": "https://image.tmdb.org/t/p/w185/tfyTFj3gQQhxfRvQ2eGjLIYClSk.jpg"
+    },
+    {
+      "id": 2022611,
+      "name": "Minako Seki",
+      "role": "Music"
+    },
+    {
+      "id": 1544696,
+      "name": "Keisuke Nozawa",
+      "role": "Director of Photography"
+    },
+    {
+      "id": 6670553,
+      "name": "Chiharu Funoki",
+      "role": "Producer"
+    },
+    {
+      "id": 3924127,
+      "name": "Hatsuo Nara",
+      "role": "Producer"
+    },
+    {
+      "id": 2022613,
+      "name": "Maiko Isogai",
+      "role": "Producer"
+    }
+  ],
+  "posterUrl": "https://image.tmdb.org/t/p/w500/bRyn2eZhxMWHQveNx5FKXoNPwEj.jpg",
+  "backdropUrl": "https://image.tmdb.org/t/p/original/jOixJrjv9KJZZDxfJ97ZIDVlJjb.jpg",
+  "logoUrl": "",
+  "invertLogo": false,
+  "trailerId": "",
+  "sinhalaSubtitleStatus": "Available",
+  "subtitleTranslator": "Team CineAsia",
+  "synopsis": "Led by Nacht Faust and the Clover Kingdom Magic Knights, the alliance infiltrates the Spade Kingdom to stop the Dark Triad's Qliphoth Tree ritual, rescue captured captains Yami Sukehiro and William Vangeance, and prevent the underworld's supreme devils from entering the human world.",
+  "englishOverview": "Led by Nacht Faust and the Clover Kingdom Magic Knights, the alliance infiltrates the Spade Kingdom to stop the Dark Triad's Qliphoth Tree ritual, rescue captured captains Yami Sukehiro and William Vangeance, and prevent the underworld's supreme devils from entering the human world.",
+  "highlights": [
+    {
+      "label": "Official Tagline",
+      "value": "\"Surpass your limits.\""
+    },
+    {
+      "label": "Production Scope",
+      "value": "13h 0m runtime • Released (JA)."
+    },
+    {
+      "label": "Audience Reception",
+      "value": "Rated 0.5/10 across 1 verified TMDB community votes."
+    }
+  ],
+  "gallery": [
+    {
+      "url": "https://image.tmdb.org/t/p/original/jOixJrjv9KJZZDxfJ97ZIDVlJjb.jpg",
+      "caption": "Black Clover: Spade Kingdom Raid Arc — Scene Still 1"
+    },
+    {
+      "url": "https://image.tmdb.org/t/p/original/cDimWgHUXFAqhZvafsljVLoyJf3.jpg",
+      "caption": "Black Clover: Spade Kingdom Raid Arc — Scene Still 2"
+    },
+    {
+      "url": "https://image.tmdb.org/t/p/original/gg6p0drK8CovWslHSIKrgWZ8K5R.jpg",
+      "caption": "Black Clover: Spade Kingdom Raid Arc — Scene Still 3"
+    },
+    {
+      "url": "https://image.tmdb.org/t/p/original/7KGc4bZcizRcgPzXhTHkI1B7IpX.jpg",
+      "caption": "Black Clover: Spade Kingdom Raid Arc — Scene Still 4"
+    },
+    {
+      "url": "https://image.tmdb.org/t/p/w500/bRyn2eZhxMWHQveNx5FKXoNPwEj.jpg",
+      "caption": "Black Clover: Spade Kingdom Raid Arc — Official Theatrical Poster"
+    },
+    {
+      "url": "https://image.tmdb.org/t/p/w780/bRyn2eZhxMWHQveNx5FKXoNPwEj.jpg",
+      "caption": "Black Clover: Spade Kingdom Raid Arc — Alternate Poster 1"
+    }
+  ],
+  "featured": false,
+  "trending": false,
+  "views": 248,
+  "updatedAt": "2026-12-06T08:35:26.997Z"
+}
