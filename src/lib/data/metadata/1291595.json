@@ -1,0 +1,240 @@
+{
+  "id": "tmdb-movie-1291595",
+  "tmdbId": 1291595,
+  "mediaType": "movie",
+  "type": "movie",
+  "title": "Insidious: Out of the Further",
+  "year": 2026,
+  "releaseDate": "2026-08-19",
+  "rating": "PG-13",
+  "imdbId": "tt32393988",
+  "imdbRating": 6,
+  "imdbVotes": 35236,
+  "duration": "1h 46m",
+  "genres": [
+    "Horror",
+    "Thriller"
+  ],
+  "director": "Jacob Chase",
+  "directorProfileUrl": "https://image.tmdb.org/t/p/w185/pp9aLBcpazVrT46a8yw18qMscfT.jpg",
+  "cast": [
+    "Amelia Eve",
+    "Island Austin",
+    "Brandon Perea",
+    "Lin Shaye",
+    "Maisie Richardson-Sellers",
+    "Sam Spruell",
+    "Joseph Lopez",
+    "Robina Beard"
+  ],
+  "castMembers": [
+    {
+      "id": 2769222,
+      "name": "Amelia Eve",
+      "character": "Gemma Hall",
+      "profileUrl": "https://image.tmdb.org/t/p/w185/Am54f1ys9nqZKuFDEkSwkqhRAuo.jpg"
+    },
+    {
+      "id": 5426738,
+      "name": "Island Austin",
+      "character": "Maya Hall",
+      "profileUrl": "https://image.tmdb.org/t/p/w185/663fMDrygvPYcV4L567iHVzEfXD.jpg"
+    },
+    {
+      "id": 1602972,
+      "name": "Brandon Perea",
+      "character": "Nick Mendoza",
+      "profileUrl": "https://image.tmdb.org/t/p/w185/hEzljVgsho0Uwd8tg7AGB5Uy3Lr.jpg"
+    },
+    {
+      "id": 7401,
+      "name": "Lin Shaye",
+      "character": "Elise Rainier",
+      "profileUrl": "https://image.tmdb.org/t/p/w185/aL87Za52elH81zMiXQn5C7AXAeg.jpg"
+    },
+    {
+      "id": 1399526,
+      "name": "Maisie Richardson-Sellers",
+      "character": "Clare",
+      "profileUrl": "https://image.tmdb.org/t/p/w185/7Rue8ZtZ8uLb1x0YC9viieunoC0.jpg"
+    },
+    {
+      "id": 55585,
+      "name": "Sam Spruell",
+      "character": "Cyrus Lam",
+      "profileUrl": "https://image.tmdb.org/t/p/w185/5xQOHz3uUy20zsUMABaIsAXKFcI.jpg"
+    },
+    {
+      "id": 2143439,
+      "name": "Joseph Lopez",
+      "character": "Lester",
+      "profileUrl": "https://image.tmdb.org/t/p/w185/tmhwEUByCT6iXlxmJvpTsX97Css.jpg"
+    },
+    {
+      "id": 1547432,
+      "name": "Robina Beard",
+      "character": "Edna",
+      "profileUrl": "https://image.tmdb.org/t/p/w185/meXi83rata9p6LqRiRhqI8MPLvj.jpg"
+    },
+    {
+      "id": 1507371,
+      "name": "Susan Gray",
+      "character": "Patsy"
+    },
+    {
+      "id": 187400,
+      "name": "Laura Gordon",
+      "character": "Ingrid Lilith Hall",
+      "profileUrl": "https://image.tmdb.org/t/p/w185/7Gro37r1iqm4Wiyf2QlvMPgSeza.jpg"
+    },
+    {
+      "id": 5415260,
+      "name": "Charli Penton",
+      "character": "Young Gemma",
+      "profileUrl": "https://image.tmdb.org/t/p/w185/1zHWlcfqZ8rwlNAb70k5XbitBUI.jpg"
+    },
+    {
+      "id": 1702244,
+      "name": "Zahra Newman",
+      "character": "Liz",
+      "profileUrl": "https://image.tmdb.org/t/p/w185/thH6sEYrM0aTkHZnGtirLZAk2nu.jpg"
+    },
+    {
+      "id": 78962,
+      "name": "Andy McPhee",
+      "character": "Mr. Sullivan",
+      "profileUrl": "https://image.tmdb.org/t/p/w185/uC0QWuaaOoIcLl6f5ebkFgTyF1r.jpg"
+    },
+    {
+      "id": 1225076,
+      "name": "Julie Nihill",
+      "character": "Mrs. Sullivan",
+      "profileUrl": "https://image.tmdb.org/t/p/w185/fI53s741uyiZQgNpSeXvyz1ZKx.jpg"
+    },
+    {
+      "id": 1538825,
+      "name": "Ben Keller",
+      "character": "Young Lester",
+      "profileUrl": "https://image.tmdb.org/t/p/w185/r6nRGBCYpJMa2iMJAhXCyyh16Xq.jpg"
+    },
+    {
+      "id": 6430374,
+      "name": "Emma Campbell",
+      "character": "Young Edna"
+    }
+  ],
+  "staffMembers": [
+    {
+      "id": 131873,
+      "name": "Jacob Chase",
+      "role": "Director",
+      "profileUrl": "https://image.tmdb.org/t/p/w185/pp9aLBcpazVrT46a8yw18qMscfT.jpg"
+    },
+    {
+      "id": 131873,
+      "name": "Jacob Chase",
+      "role": "Screenplay",
+      "profileUrl": "https://image.tmdb.org/t/p/w185/pp9aLBcpazVrT46a8yw18qMscfT.jpg"
+    },
+    {
+      "id": 131873,
+      "name": "Jacob Chase",
+      "role": "Story",
+      "profileUrl": "https://image.tmdb.org/t/p/w185/pp9aLBcpazVrT46a8yw18qMscfT.jpg"
+    },
+    {
+      "id": 142686,
+      "name": "David Leslie Johnson-McGoldrick",
+      "role": "Story",
+      "profileUrl": "https://image.tmdb.org/t/p/w185/4asz1xDkGKMferQ2L9Gexd9CPvs.jpg"
+    },
+    {
+      "id": 73417,
+      "name": "Joseph Bishara",
+      "role": "Original Music Composer",
+      "profileUrl": "https://image.tmdb.org/t/p/w185/jkFmkZcd16cEX2yGFNNAsNJyN5U.jpg"
+    },
+    {
+      "id": 1396749,
+      "name": "Dave Garbett",
+      "role": "Director of Photography"
+    },
+    {
+      "id": 999763,
+      "name": "Brian Kavanaugh-Jones",
+      "role": "Executive Producer",
+      "profileUrl": "https://image.tmdb.org/t/p/w185/tzuxnnZdOVEGl4Hc3qby6D1Wn6d.jpg"
+    },
+    {
+      "id": 995456,
+      "name": "Steven Schneider",
+      "role": "Executive Producer",
+      "profileUrl": "https://image.tmdb.org/t/p/w185/lKvFSqxjqB5l2Al6Z2mshDMILvO.jpg"
+    },
+    {
+      "id": 1453475,
+      "name": "Ryan Turek",
+      "role": "Executive Producer",
+      "profileUrl": "https://image.tmdb.org/t/p/w185/wg4gC4k106UUbZ0PVVIjs6lHc1X.jpg"
+    },
+    {
+      "id": 142686,
+      "name": "David Leslie Johnson-McGoldrick",
+      "role": "Executive Producer",
+      "profileUrl": "https://image.tmdb.org/t/p/w185/4asz1xDkGKMferQ2L9Gexd9CPvs.jpg"
+    }
+  ],
+  "posterUrl": "https://image.tmdb.org/t/p/w500/4tTrW9dXCByS5wt2pXVWb58zNjz.jpg",
+  "backdropUrl": "https://image.tmdb.org/t/p/original/p40lmrdI4blcAPZQMTPaiy5v5Ym.jpg",
+  "logoUrl": "https://image.tmdb.org/t/p/w500/f65DhAYFi98FsRi4RWHTKkFtChu.png",
+  "invertLogo": false,
+  "trailerId": "gXjurDkYnEM",
+  "sinhalaSubtitleStatus": "Available",
+  "subtitleTranslator": "Team CineAsia",
+  "synopsis": "Gemma, a young mother raising her daughter in the house she grew up in, discovers she can travel into The Further, where she possesses an ability to bring what lives there back to the real world.",
+  "englishOverview": "Gemma, a young mother raising her daughter in the house she grew up in, discovers she can travel into The Further, where she possesses an ability to bring what lives there back to the real world.",
+  "highlights": [
+    {
+      "label": "Official Tagline",
+      "value": "\"Evil found a way out.\""
+    },
+    {
+      "label": "Production Scope",
+      "value": "1h 46m runtime • Released (EN)."
+    },
+    {
+      "label": "Audience Reception",
+      "value": "Rated 6.0/10 on IMDb across 35,236 IMDb votes."
+    }
+  ],
+  "gallery": [
+    {
+      "url": "https://image.tmdb.org/t/p/original/prGSGD56ihQCaexXldXYpeESBeM.jpg",
+      "caption": "Insidious: Out of the Further — Scene Still 1"
+    },
+    {
+      "url": "https://image.tmdb.org/t/p/original/wb5aN4g09LFfsIWj5xyjM5t8mQi.jpg",
+      "caption": "Insidious: Out of the Further — Scene Still 2"
+    },
+    {
+      "url": "https://image.tmdb.org/t/p/original/p40lmrdI4blcAPZQMTPaiy5v5Ym.jpg",
+      "caption": "Insidious: Out of the Further — Scene Still 3"
+    },
+    {
+      "url": "https://image.tmdb.org/t/p/original/3KBNJDhN5SpcQxWCNHcvBS9IeXp.jpg",
+      "caption": "Insidious: Out of the Further — Scene Still 4"
+    },
+    {
+      "url": "https://image.tmdb.org/t/p/w500/4tTrW9dXCByS5wt2pXVWb58zNjz.jpg",
+      "caption": "Insidious: Out of the Further — Official Theatrical Poster"
+    },
+    {
+      "url": "https://image.tmdb.org/t/p/w780/4tTrW9dXCByS5wt2pXVWb58zNjz.jpg",
+      "caption": "Insidious: Out of the Further — Alternate Poster 1"
+    }
+  ],
+  "featured": false,
+  "trending": false,
+  "views": 3057,
+  "updatedAt": "2026-12-07T01:13:49.868Z"
+}
