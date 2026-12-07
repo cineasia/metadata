@@ -1,0 +1,242 @@
+{
+  "id": "tmdb-movie-1311031",
+  "tmdbId": 1311031,
+  "mediaType": "tv",
+  "type": "anime",
+  "title": "Demon Slayer: Kimetsu no Yaiba Infinity Castle",
+  "year": 2025,
+  "releaseDate": "2025-07-18",
+  "rating": "PG-13",
+  "imdbId": "tt32820897",
+  "imdbRating": 8.3,
+  "imdbVotes": 91869,
+  "duration": "2h 36m",
+  "genres": [
+    "Animation",
+    "Action",
+    "Fantasy"
+  ],
+  "director": "Haruo Sotozaki",
+  "directorProfileUrl": "https://image.tmdb.org/t/p/w185/ylaWAuJB1PyAzaefqENBDEAKTLI.jpg",
+  "cast": [
+    "Natsuki Hanae",
+    "Takahiro Sakurai",
+    "Akira Ishida",
+    "Hiro Shimono",
+    "Yoshimasa Hosoya",
+    "Saori Hayami",
+    "Mamoru Miyano",
+    "Reina Ueda"
+  ],
+  "castMembers": [
+    {
+      "id": 1256603,
+      "name": "Natsuki Hanae",
+      "character": "Tanjiro Kamado (voice)",
+      "profileUrl": "https://image.tmdb.org/t/p/w185/alTb0DlcPIbcwM08WSmxFai58sd.jpg"
+    },
+    {
+      "id": 9705,
+      "name": "Takahiro Sakurai",
+      "character": "Giyu Tomioka (voice)",
+      "profileUrl": "https://image.tmdb.org/t/p/w185/8s8owcKmpRAuhzEGjSdRpztthUg.jpg"
+    },
+    {
+      "id": 81244,
+      "name": "Akira Ishida",
+      "character": "Akaza (voice)",
+      "profileUrl": "https://image.tmdb.org/t/p/w185/jnW2Gn2NlR2uwOCeyOuzypnTmkH.jpg"
+    },
+    {
+      "id": 119145,
+      "name": "Hiro Shimono",
+      "character": "Zenitsu Agatsuma (voice)",
+      "profileUrl": "https://image.tmdb.org/t/p/w185/yrSDcgFefHtWkFmLnTrcw2t0MV.jpg"
+    },
+    {
+      "id": 1253008,
+      "name": "Yoshimasa Hosoya",
+      "character": "Kaigaku (voice)",
+      "profileUrl": "https://image.tmdb.org/t/p/w185/lUR5oN1LrqGgp25IOcI1qOH1Ud5.jpg"
+    },
+    {
+      "id": 221773,
+      "name": "Saori Hayami",
+      "character": "Shinobu Kocho (voice)",
+      "profileUrl": "https://image.tmdb.org/t/p/w185/gLv9lO7dlUbIsmyJUvgegqAAXki.jpg"
+    },
+    {
+      "id": 93803,
+      "name": "Mamoru Miyano",
+      "character": "Doma (voice)",
+      "profileUrl": "https://image.tmdb.org/t/p/w185/nuok8ueG7k9hPZ09Tpr8e7Qn0ah.jpg"
+    },
+    {
+      "id": 1452028,
+      "name": "Reina Ueda",
+      "character": "Kanao Tsuyuri (voice)",
+      "profileUrl": "https://image.tmdb.org/t/p/w185/2WV61uVU7y6XGYqNHLMpP0sApdu.jpg"
+    },
+    {
+      "id": 1221114,
+      "name": "Yuichi Nakamura",
+      "character": "Keizo (voice)",
+      "profileUrl": "https://image.tmdb.org/t/p/w185/wb8behVKjBHX9XXrEydvNINCYwH.jpg"
+    },
+    {
+      "id": 1691384,
+      "name": "Lynn",
+      "character": "Koyuki (voice)",
+      "profileUrl": "https://image.tmdb.org/t/p/w185/eJ2NqgzpnzNbT6Nt9EpDfzqNeZM.jpg"
+    },
+    {
+      "id": 90571,
+      "name": "Toshihiko Seki",
+      "character": "Muzan Kibutsuji (voice)",
+      "profileUrl": "https://image.tmdb.org/t/p/w185/7jUPvx4hxWZWZJgyiCwd8KxWuvI.jpg"
+    },
+    {
+      "id": 144655,
+      "name": "Tomokazu Sugita",
+      "character": "Gyomei Himejima (voice)",
+      "profileUrl": "https://image.tmdb.org/t/p/w185/cv5zuPZySNsHXu24pjKLYCRzJ2J.jpg"
+    },
+    {
+      "id": 1324472,
+      "name": "Kengo Kawanishi",
+      "character": "Muichiro Tokito (voice)",
+      "profileUrl": "https://image.tmdb.org/t/p/w185/s0CxrO6LixJBgqiHEUjKelAh8ei.jpg"
+    },
+    {
+      "id": 119143,
+      "name": "Kana Hanazawa",
+      "character": "Mitsuri Kanroji (voice)",
+      "profileUrl": "https://image.tmdb.org/t/p/w185/mXdG6dBVQPJE7c1bnN72DHigP6F.jpg"
+    },
+    {
+      "id": 9726,
+      "name": "Kenichi Suzumura",
+      "character": "Obanai Iguro (voice)",
+      "profileUrl": "https://image.tmdb.org/t/p/w185/vFqjmIjxfgBkh3ZmUin7QETV0sy.jpg"
+    },
+    {
+      "id": 1245094,
+      "name": "Nobuhiko Okamoto",
+      "character": "Genya Shinazugawa (voice)",
+      "profileUrl": "https://image.tmdb.org/t/p/w185/7s1K2yQVF5iIWILaOfG7QrMZkXA.jpg"
+    }
+  ],
+  "staffMembers": [
+    {
+      "id": 1283010,
+      "name": "Haruo Sotozaki",
+      "role": "Director",
+      "profileUrl": "https://image.tmdb.org/t/p/w185/ylaWAuJB1PyAzaefqENBDEAKTLI.jpg"
+    },
+    {
+      "id": 931823,
+      "name": "Hikaru Kondou",
+      "role": "Screenplay"
+    },
+    {
+      "id": 2282830,
+      "name": "Koyoharu Gotouge",
+      "role": "Screenplay",
+      "profileUrl": "https://image.tmdb.org/t/p/w185/5lrPjppKICkpDkxXdIOhSe2M7nq.jpg"
+    },
+    {
+      "id": 2282830,
+      "name": "Koyoharu Gotouge",
+      "role": "Original Story",
+      "profileUrl": "https://image.tmdb.org/t/p/w185/5lrPjppKICkpDkxXdIOhSe2M7nq.jpg"
+    },
+    {
+      "id": 89839,
+      "name": "Yuki Kajiura",
+      "role": "Original Music Composer",
+      "profileUrl": "https://image.tmdb.org/t/p/w185/mbT24RyUOjhoy8FP5K9mc8DEPwB.jpg"
+    },
+    {
+      "id": 1433681,
+      "name": "Go Shiina",
+      "role": "Original Music Composer",
+      "profileUrl": "https://image.tmdb.org/t/p/w185/rYorHyjbbAS39sOgbWIUY9xYGpp.jpg"
+    },
+    {
+      "id": 1918514,
+      "name": "Yuichi Terao",
+      "role": "Director of Photography",
+      "profileUrl": "https://image.tmdb.org/t/p/w185/r1G6PyEMXgrIbYCbZMy5dgCcNDB.jpg"
+    },
+    {
+      "id": 1817520,
+      "name": "Masanori Miyake",
+      "role": "Producer",
+      "profileUrl": "https://image.tmdb.org/t/p/w185/kr6vrmfERGuQTb9X8KKzSvlEsYh.jpg"
+    },
+    {
+      "id": 2652979,
+      "name": "Yuma Takahashi",
+      "role": "Producer",
+      "profileUrl": "https://image.tmdb.org/t/p/w185/asdAsIojiSQ0WQ6m315b6YF3rZt.jpg"
+    },
+    {
+      "id": 3286707,
+      "name": "Tatsuro Hayashi",
+      "role": "Producer"
+    }
+  ],
+  "posterUrl": "https://image.tmdb.org/t/p/w500/fWVSwgjpT2D78VUh6X8UBd2rorW.jpg",
+  "backdropUrl": "https://image.tmdb.org/t/p/original/1RgPyOhN4DRs225BGTlHJqCudII.jpg",
+  "logoUrl": "https://image.tmdb.org/t/p/w500/w3H7PDwwss5SLuMQ8UBrAProasG.png",
+  "invertLogo": false,
+  "trailerId": "EpAlHmuA2YM",
+  "sinhalaSubtitleStatus": "Available",
+  "subtitleTranslator": "Team CineAsia",
+  "synopsis": "The Demon Slayer Corps are drawn into the Infinity Castle, where Tanjiro, Nezuko, and the Hashira face terrifying Upper Rank demons in a desperate fight as the final battle against Muzan Kibutsuji begins.",
+  "englishOverview": "The Demon Slayer Corps are drawn into the Infinity Castle, where Tanjiro, Nezuko, and the Hashira face terrifying Upper Rank demons in a desperate fight as the final battle against Muzan Kibutsuji begins.",
+  "highlights": [
+    {
+      "label": "Official Tagline",
+      "value": "\"It's time to have some fun.\""
+    },
+    {
+      "label": "Production Scope",
+      "value": "2h 36m runtime • Released (JA)."
+    },
+    {
+      "label": "Audience Reception",
+      "value": "Rated 8.3/10 on IMDb across 91,869 IMDb votes."
+    }
+  ],
+  "gallery": [
+    {
+      "url": "https://image.tmdb.org/t/p/original/1RgPyOhN4DRs225BGTlHJqCudII.jpg",
+      "caption": "Demon Slayer: Kimetsu no Yaiba Infinity Castle — Scene Still 1"
+    },
+    {
+      "url": "https://image.tmdb.org/t/p/original/j7MKdRIwfJejNlJQG1hzjFJmtlH.jpg",
+      "caption": "Demon Slayer: Kimetsu no Yaiba Infinity Castle — Scene Still 2"
+    },
+    {
+      "url": "https://image.tmdb.org/t/p/original/sIIReU1XPmHRioFKSQyAejVFyJN.jpg",
+      "caption": "Demon Slayer: Kimetsu no Yaiba Infinity Castle — Scene Still 3"
+    },
+    {
+      "url": "https://image.tmdb.org/t/p/original/A0yQAvkDmy6xaNOZF7WPwvjqGdt.jpg",
+      "caption": "Demon Slayer: Kimetsu no Yaiba Infinity Castle — Scene Still 4"
+    },
+    {
+      "url": "https://image.tmdb.org/t/p/w500/fWVSwgjpT2D78VUh6X8UBd2rorW.jpg",
+      "caption": "Demon Slayer: Kimetsu no Yaiba Infinity Castle — Official Theatrical Poster"
+    },
+    {
+      "url": "https://image.tmdb.org/t/p/w780/fWVSwgjpT2D78VUh6X8UBd2rorW.jpg",
+      "caption": "Demon Slayer: Kimetsu no Yaiba Infinity Castle — Alternate Poster 1"
+    }
+  ],
+  "featured": false,
+  "trending": false,
+  "views": 3349,
+  "updatedAt": "2026-12-07T04:23:48.337Z"
+}
