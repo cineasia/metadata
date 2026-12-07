@@ -1,0 +1,158 @@
+{
+  "id": "tmdb-tv-7225",
+  "tmdbId": 7225,
+  "mediaType": "tv",
+  "type": "tv",
+  "title": "Merlin",
+  "year": 2008,
+  "releaseDate": "2008-09-20",
+  "rating": "TV-MA",
+  "imdbId": "tt1199099",
+  "imdbRating": 7.9,
+  "imdbVotes": 95282,
+  "duration": "5 Seasons",
+  "genres": [
+    "Action",
+    "Drama",
+    "Sci-Fi"
+  ],
+  "director": "Jake Michie",
+  "directorProfileUrl": "https://image.tmdb.org/t/p/w185/orGjWKafE7reCs3WQRWccRsmtkT.jpg",
+  "cast": [
+    "Colin Morgan",
+    "Angel Coulby",
+    "Bradley James",
+    "Katie McGrath",
+    "Richard Wilson",
+    "John Hurt",
+    "Tom Hopper",
+    "Rupert Young"
+  ],
+  "castMembers": [
+    {
+      "id": 228866,
+      "name": "Colin Morgan",
+      "character": "Merlin",
+      "profileUrl": "https://image.tmdb.org/t/p/w185/jeSLhhfUIZR3UQGGhtYTk0J2I5.jpg"
+    },
+    {
+      "id": 289370,
+      "name": "Angel Coulby",
+      "character": "Gwen",
+      "profileUrl": "https://image.tmdb.org/t/p/w185/n3msev0hkMMptGUW4WOfLEktFDA.jpg"
+    },
+    {
+      "id": 154689,
+      "name": "Bradley James",
+      "character": "Arthur Pendragon",
+      "profileUrl": "https://image.tmdb.org/t/p/w185/djYjl9kE2VPSO3qLnC8Jo3aD8d2.jpg"
+    },
+    {
+      "id": 150587,
+      "name": "Katie McGrath",
+      "character": "Morgana",
+      "profileUrl": "https://image.tmdb.org/t/p/w185/x6t5YamBlK8NlqXKu6zKaW0gRrh.jpg"
+    },
+    {
+      "id": 47874,
+      "name": "Richard Wilson",
+      "character": "Gaius",
+      "profileUrl": "https://image.tmdb.org/t/p/w185/e0W6gWfmNOTiHPmxGWyjsQTrUHF.jpg"
+    },
+    {
+      "id": 5049,
+      "name": "John Hurt",
+      "character": "Kilgharrah (voice)",
+      "profileUrl": "https://image.tmdb.org/t/p/w185/bjNSzt1d7uK3q5PbtFXUJrRt4qg.jpg"
+    },
+    {
+      "id": 1017294,
+      "name": "Tom Hopper",
+      "character": "Percival",
+      "profileUrl": "https://image.tmdb.org/t/p/w185/4Bx09xFBXIWIhptQ10yJEPbB1HI.jpg"
+    },
+    {
+      "id": 1017301,
+      "name": "Rupert Young",
+      "character": "Leon",
+      "profileUrl": "https://image.tmdb.org/t/p/w185/yKjMqhMVizk7ExpuJkh1SgwUhBT.jpg"
+    }
+  ],
+  "staffMembers": [
+    {
+      "id": 1240479,
+      "name": "Jake Michie",
+      "role": "Creator",
+      "profileUrl": "https://image.tmdb.org/t/p/w185/orGjWKafE7reCs3WQRWccRsmtkT.jpg"
+    },
+    {
+      "id": 1240480,
+      "name": "Johnny Capps",
+      "role": "Creator"
+    },
+    {
+      "id": 1240481,
+      "name": "Julian Murphy",
+      "role": "Creator"
+    },
+    {
+      "id": 1178161,
+      "name": "Julian Jones",
+      "role": "Creator",
+      "profileUrl": "https://image.tmdb.org/t/p/w185/te9NPJHZjvCLlsftZriyAZOxlZz.jpg"
+    }
+  ],
+  "posterUrl": "https://image.tmdb.org/t/p/w500/8eR5Jg7CxsuCOEBU5wW0opObxpi.jpg",
+  "backdropUrl": "https://image.tmdb.org/t/p/original/tt1fr3oW9MDDCHNJWyBpf2VbsO2.jpg",
+  "logoUrl": "https://image.tmdb.org/t/p/w500/jruFxS2v0OS5s6y0a6sGxsTnKyW.png",
+  "invertLogo": false,
+  "trailerId": "iPxq3myiQF0",
+  "sinhalaSubtitleStatus": "Available",
+  "subtitleTranslator": "Team CineAsia",
+  "synopsis": "The unlikely friendship between Merlin, a young man gifted with extraordinary magical powers, and Prince Arthur, heir to the crown of Camelot.",
+  "englishOverview": "The unlikely friendship between Merlin, a young man gifted with extraordinary magical powers, and Prince Arthur, heir to the crown of Camelot.",
+  "highlights": [
+    {
+      "label": "Official Tagline",
+      "value": "\"Magic is his destiny.\""
+    },
+    {
+      "label": "Series Run",
+      "value": "5 Seasons • 65 Episodes (Ended)."
+    },
+    {
+      "label": "Audience Reception",
+      "value": "Rated 7.9/10 on IMDb across 95,282 IMDb votes."
+    }
+  ],
+  "gallery": [
+    {
+      "url": "https://image.tmdb.org/t/p/original/fbcDU9kQWGSokFQnmYMIIhE4cFR.jpg",
+      "caption": "Merlin — Scene Still 1"
+    },
+    {
+      "url": "https://image.tmdb.org/t/p/original/tt1fr3oW9MDDCHNJWyBpf2VbsO2.jpg",
+      "caption": "Merlin — Scene Still 2"
+    },
+    {
+      "url": "https://image.tmdb.org/t/p/original/Ast1yAVp6shrWeC6KCtayWgZGcM.jpg",
+      "caption": "Merlin — Scene Still 3"
+    },
+    {
+      "url": "https://image.tmdb.org/t/p/original/kzw0HcXzhXAdfh0RIiJqx1xlF4Z.jpg",
+      "caption": "Merlin — Scene Still 4"
+    },
+    {
+      "url": "https://image.tmdb.org/t/p/w500/8eR5Jg7CxsuCOEBU5wW0opObxpi.jpg",
+      "caption": "Merlin — Official Theatrical Poster"
+    },
+    {
+      "url": "https://image.tmdb.org/t/p/w780/8eR5Jg7CxsuCOEBU5wW0opObxpi.jpg",
+      "caption": "Merlin — Alternate Poster 1"
+    }
+  ],
+  "featured": false,
+  "trending": false,
+  "views": 4709,
+  "updatedAt": "2026-12-07T02:11:56.967Z"
+}
